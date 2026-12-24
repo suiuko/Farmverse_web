@@ -2,7 +2,7 @@
 
 [Explore FarmVerse](https://suiuko.github.io/Farmverse_web/?lang=en) · [中文版](https://suiuko.github.io/Farmverse_web/?lang=zh)
 
-[![FarmVerse concept illustration of a rover on a farm track](assets/scene/sun.webp)](https://suiuko.github.io/Farmverse_web/)
+[![Isaac Sim render of the FarmVerse rover at Rothamsted](assets/scene/rothamsted.jpg)](https://suiuko.github.io/Farmverse_web/)
 
 FarmVerse is an agricultural robotics simulation project. The interactive atlas covers ten farm sites in England. A recorded patrol follows a four-wheel rover from wheat rows to a pasture in NVIDIA Isaac Sim.
 
@@ -10,7 +10,11 @@ FarmVerse is an agricultural robotics simulation project. The interactive atlas 
 - [Field mission](https://suiuko.github.io/Farmverse_web/#mission) — Watch a continuous 528 m simulated patrol at 9× speed. Switch between chase, onboard colour and depth cameras at the same point on the route.
 - [Gallery](https://suiuko.github.io/Farmverse_web/#gallery) — Browse Isaac Sim renders of crops, livestock and farm machinery.
 
-The cover shows AI-generated concept illustrations. The atlas uses simplified meshes sampled at 2 m intervals from 1 m terrain grids. Vertical relief is exaggerated 2.25×. The elevation readout uses the original survey values. Buildings and vegetation are illustrative. Simulated animals, crops, weather and activities do not describe the current use of the named sites.
+The homepage loops slow-motion footage rendered in NVIDIA Isaac Sim 4.5 from two recorded drives at Rothamsted. Clear skies and rain use the dry and muddy track replays respectively. Morning fog and sunset reuse the dry trajectory with different atmospheric settings. The pause button freezes the scene. With reduced motion enabled the page starts with a still frame.
+
+The patrol combines original footage with an Isaac Sim replay from the approach to the pasture onward. The replay follows the recorded rover positions and headings, with height and tilt derived from the terrain. Updated models of 18 sheep and six cattle follow their recorded movements. All three views share the same timeline. The replay illustrates the existing run and does not report a new navigation test.
+
+The atlas uses simplified meshes sampled at 2 m intervals from 1 m terrain grids. Vertical relief is exaggerated 2.25×. The elevation readout uses the original survey values. Buildings and vegetation are illustrative. Simulated animals, crops, weather and activities do not describe the current use of the named sites.
 
 ## Credits
 

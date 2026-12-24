@@ -8,15 +8,16 @@
   <meta name="description" content="Explore 3D terrain from ten English farms and follow a robot through wheat fields and pasture in NVIDIA Isaac Sim.">
   <meta property="og:title" content="FarmVerse — Agricultural Robotics Simulation">
   <meta property="og:description" content="Ten English farm sites, mapped in 3D. A continuous robot patrol from wheat rows to pasture.">
-  <meta property="og:image" content="https://suiuko.github.io/Farmverse_web/assets/scene/sun.webp">
+  <meta property="og:image" content="https://suiuko.github.io/Farmverse_web/assets/scene/rothamsted.jpg">
+  <meta property="og:image:alt" content="An Isaac Sim render of the FarmVerse rover beside a wheat field at Rothamsted">
   <meta property="og:type" content="website">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/scene/sun.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/scene/rothamsted-sun.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script defer src="assets/farms/index.js"></script>
   <script defer src="terrain.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -24,6 +25,7 @@
     <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4.8Q6 2.8 8 4l13 7q1.5 1 0 2L8 20q-2 1-2-1Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2.6M12 20.4V23M1 12h2.6m16.8 0H23M4.2 4.2l1.9 1.9m11.8 11.8 1.9 1.9m0-15.6-1.9 1.9M6.1 17.9l-1.9 1.9"/></symbol>
@@ -64,7 +66,9 @@
   </header>
   <main>
     <section id="overview" aria-labelledby="title">
-      <div class="art" aria-hidden="true"><img src="assets/scene/sun.webp" fetchpriority="high" alt="" class="shown" data-sky="sun"></div>
+      <div class="art" aria-hidden="true">
+        <video id="cover" muted loop playsinline preload="none" poster="assets/scene/rothamsted-sun.webp"></video>
+      </div>
       <div class="hero-text wide">
         <p class="eyebrow" data-zh="农业机器人仿真平台">Agricultural robotics simulation</p>
         <h1 id="title">FarmVerse</h1>
@@ -77,8 +81,10 @@
       <div class="hero-bottom wide">
         <a class="scroll" href="#atlas"><svg><use href="#mouse"/></svg><span data-zh="向下探索">Scroll to explore</span></a>
         <div class="weather">
-          <span class="weather-name" aria-live="polite"><small data-zh="概念场景">Concept scene</small><b id="condition"></b></span>
-          <div class="switches" role="group" aria-label="Change the illustrated weather" data-label="切换概念图天气"></div>
+          <span class="weather-name" aria-live="polite"><small><span>Rothamsted · </span>Isaac Sim</small><b id="condition"></b></span>
+          <div class="switches" role="group" aria-label="Background weather and playback" data-label="背景天气与播放控制">
+            <button id="motion" type="button" aria-label="Play background"><svg aria-hidden="true"><use href="#play"/></svg></button>
+          </div>
         </div>
       </div>
     </section>
@@ -131,14 +137,14 @@
         </div>
         <div class="story">
           <button class="poster" id="play-mission" aria-label="Watch the full patrol" data-label="播放完整巡检">
-            <img src="assets/mission/poster.webp" alt="" loading="lazy" width="640" height="360">
+            <img src="assets/mission/pasture.webp" alt="" loading="lazy" width="1280" height="720">
             <span class="play"><svg><use href="#play"/></svg></span>
             <span class="duration">01:06</span>
           </button>
           <div class="chapters">
             <h3 data-zh="选择巡检片段">Jump to a chapter</h3>
             <div id="chapter-list"></div>
-            <p class="note" data-zh="仿真录屏以 9 倍速播放。可在跟拍、车载彩色相机与深度图之间切换。">Recorded in simulation and played at 9× speed. Switch between chase, onboard RGB and depth views.</p>
+            <p class="note" data-zh="巡检以 9 倍速回放。切换跟拍、车载彩色和深度视角时，播放进度保持不变。">Watch at 9× speed. Switch between chase, onboard RGB and depth views without losing your place.</p>
           </div>
         </div>
       </div>
@@ -169,7 +175,7 @@
     <p class="eyebrow">FarmVerse</p>
     <h2 id="about-title" data-zh="关于项目">About the project</h2>
     <p data-zh="FarmVerse 在 NVIDIA Isaac Sim 中重建英格兰十处农场的地形，用来研究四轮机器人如何沿麦垄行驶、避让行人和农机，以及在牧场中观察牛羊。">FarmVerse uses NVIDIA Isaac Sim to study how a four-wheeled robot follows crop rows, yields to people and tractors, and observes livestock on terrain reconstructed from ten English farm sites.</p>
-    <p data-zh="首页为 AI 绘制的概念图。地图是简化的三维模型，图集和巡检视频来自仿真器。农作物、牲畜、交通及天气均为仿真设定，不代表当地实际生产情况。">The cover uses AI-generated concept art. The atlas shows simplified 3D models. The gallery and patrol footage come from the simulator. Crops, livestock, traffic and weather are simulated and do not describe current farm operations.</p>
+    <p data-zh="首页视频由 Isaac Sim 渲染，使用 Rothamsted 晴天和雨天的行驶记录。晨雾与黄昏使用晴天轨迹，改变雾效和光照。巡检的牧场段沿用原始运动记录，用新版模型重现了 18 只羊和 6 头牛的行走与采食。地图是简化的三维模型，图集来自仿真器。农作物、牲畜、交通及天气均为仿真设定，不代表当地实际生产情况。">The background videos show recorded rover motion at Rothamsted, rendered in Isaac Sim. Morning fog and sunset use the clear-weather trajectory with different lighting and fog settings. The pasture sequence replays the recorded motion of 18 sheep and six cattle with updated animal models. The atlas shows simplified 3D models. The gallery features renders from the simulator. Crops, livestock, traffic and weather are simulated and do not describe current farm operations.</p>
     <h3 data-zh="数据与素材来源">Data &amp; credits</h3>
     <p>© Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
     <p><a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">LiDAR DTM</a> · <a href="https://environment.data.gov.uk/dataset/df4e3ec3-315e-48aa-aaaf-b5ae74d7b2bb">LiDAR DSM</a> · <a href="https://environment.data.gov.uk/dataset/0903079b-35a2-47de-b805-77a0cc0c57bf">CROME 2024</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a></p>
@@ -181,7 +187,7 @@
       <button autofocus class="circle close" aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button>
     </div>
     <div class="video-frame">
-      <video id="movie" playsinline muted preload="none" poster="assets/mission/poster.webp" controls aria-label="Simulated robot patrol" data-label="机器人仿真巡检录像"></video>
+      <video id="movie" playsinline muted preload="none" poster="assets/mission/pasture.webp" controls aria-label="Simulated robot patrol" data-label="机器人仿真巡检录像"></video>
     </div>
     <div class="dialog-bar film-options">
       <div class="cameras" role="group" aria-label="Camera" data-label="切换视角">
@@ -189,7 +195,7 @@
         <button data-camera="rgb" data-zh="车载彩色">Onboard RGB</button>
         <button data-camera="depth" data-zh="深度图">Depth</button>
       </div>
-      <span data-zh="仿真录屏 · 9 倍速">Simulation · 9× speed</span>
+      <span data-zh="仿真回放 · 9 倍速">Simulation · 9× speed</span>
     </div>
   </dialog>
   <dialog id="lightbox" class="media-dialog dark" aria-labelledby="image-title">

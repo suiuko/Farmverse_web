@@ -70,37 +70,77 @@ function updateNav() {
 window.addEventListener('scroll', updateNav, {passive:true});
 window.addEventListener('resize', updateNav);
 
+const cover = $('#cover');
+const motion = $('#motion');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let wantsMotion = !reducedMotion.matches && !navigator.connection?.saveData;
+let onScreen = false;
+let skyRequest = sky;
 function displayWeather() {
   $('#condition').textContent = t(...skyLabels[sky]);
-  for (const button of $$('.switches button')) {
+  for (const button of $$('.switches [data-sky]')) {
     button.setAttribute('aria-pressed', button.dataset.sky === sky);
     button.title = t(...skyLabels[button.dataset.sky]);
     button.setAttribute('aria-label', button.title);
   }
+  motion.title = wantsMotion ? t('Pause background', '暂停背景视频') : t('Play background', '播放背景视频');
+  motion.setAttribute('aria-label', motion.title);
+  motion.querySelector('use').setAttribute('href', wantsMotion ? '#pause' : '#play');
 }
-let skyRequest;
+
+// Request only the selected replay, and keep the user's pause choice across
+// changes of weather, tab visibility and overlays.
+function syncCover() {
+  if (!wantsMotion || !onScreen || document.hidden || $('dialog[open]')) {
+    cover.pause();
+    return;
+  }
+  if (!cover.hasAttribute('src')) cover.src = 'assets/scene/rothamsted-' + sky + '.mp4';
+  cover.muted = true;
+  cover.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    wantsMotion = false;
+    displayWeather();
+  });
+}
+motion.onclick = () => {
+  wantsMotion = !wantsMotion;
+  displayWeather();
+  syncCover();
+};
+reducedMotion.addEventListener('change', event => {
+  wantsMotion = !event.matches && !navigator.connection?.saveData;
+  displayWeather();
+  syncCover();
+});
+new IntersectionObserver(([entry]) => {
+  onScreen = entry.isIntersecting;
+  syncCover();
+}, {rootMargin: '-70px 0px 0px'}).observe(cover);
+document.addEventListener('visibilitychange', syncCover);
+const dialogObserver = new MutationObserver(syncCover);
+for (const dialog of $$('dialog')) dialogObserver.observe(dialog, {attributeFilter:['open']});
+
 for (const id of Object.keys(skyLabels)) {
   const button = document.createElement('button');
   button.dataset.sky = id;
   button.innerHTML = icon(id);
   button.onclick = async () => {
     skyRequest = id;
-    let img = $('.art [data-sky="' + id + '"]');
-    if (!img) {
-      img = new Image();
-      img.alt = '';
-      img.dataset.sky = id;
-      img.src = 'assets/scene/' + id + '.webp';
-      $('.art').append(img);
-    }
-    try { await img.decode(); }
-    catch { img.remove(); return; }
+    if (sky === id) return;
+    const still = new Image();
+    still.src = 'assets/scene/rothamsted-' + id + '.webp';
+    try { await still.decode(); }
+    catch { return; }
     if (id !== skyRequest) return;
     sky = id;
-    for (const image of $$('.art img')) image.classList.toggle('shown', image === img);
+    cover.poster = still.src;
+    cover.removeAttribute('src');
+    cover.load();
     displayWeather();
+    syncCover();
   };
-  $('.switches').append(button);
+  motion.before(button);
 }
 
 // The terrain preview is kept out of the initial cover image request path.
@@ -143,7 +183,7 @@ function camera(view, time, play) {
     button.setAttribute('aria-pressed', button.dataset.camera === view);
   }
   movie.dataset.view = view;
-  movie.src = 'assets/mission/' + view + '.mp4';
+  movie.src = 'assets/mission/patrol-' + view + '.mp4';
   movie.preload = 'auto';
   movie.currentTime = time;
   if (play) movie.play().catch(() => {});

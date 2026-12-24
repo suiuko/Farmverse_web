@@ -47,10 +47,9 @@ nav a:hover,.lang-button:hover{color:var(--accent)}
 .about-button svg{width:18px;height:18px;stroke-width:2}
 .tools #toggle-nav{display:none}
 #overview{min-height:max(690px,100vh);min-height:max(690px,100svh);position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;color:white;background:#293927;overflow:hidden}
-.art,.art:after,.art img{position:absolute;inset:0;width:100%;height:100%}
+.art,.art:after,.art video{position:absolute;inset:0;width:100%;height:100%}
 .art{z-index:-1}
-.art img{object-fit:cover;object-position:73% 57%;opacity:0;transition:opacity .7s ease-in-out}
-.art img.shown{opacity:1}
+.art video{object-fit:cover;object-position:72% 55%}
 .art:after{content:"";background:linear-gradient(180deg,rgba(8,24,29,.52),rgba(7,21,19,.04) 24%,transparent 44%,transparent 72%,rgba(9,18,10,.51) 100%),linear-gradient(90deg,rgba(8,21,16,.7) 0%,rgba(12,26,17,.54) 24%,rgba(11,22,12,.23) 46%,transparent 70%)}
 .hero-text{padding:calc(var(--header) + 38px) 0 155px}
 .eyebrow,.scroll{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:680}
@@ -80,6 +79,9 @@ h1{font-size:clamp(84px,9.55vw,188px);line-height:1.06;letter-spacing:-.075em;fo
 .weather-name small{font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.15em;color:#ffffffd1}
 .switches{background:#14221961;backdrop-filter:blur(20px);border-radius:80px;padding:6px;gap:5px;border:1px solid #ffffff54}
 .switches button{display:grid;place-items:center;width:46px;height:46px;border-radius:50%}
+#motion{position:relative;margin-left:10px}
+#motion:before{content:"";position:absolute;left:-8px;width:1px;height:52%;background:#ffffff50}
+#motion svg{width:18px}
 .switches button:hover,.dark .circle:hover,.cameras button:hover{background:#ffffff30}
 .switches button[aria-pressed=true],.cameras button[aria-pressed=true]{color:var(--ink);background:var(--accent)}
 /* Atlas */
@@ -174,7 +176,7 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
 :lang(zh) .weather-name small{font-size:12px}
 .map{width:100%}
 @media(min-aspect-ratio:2/1) and (min-width:1240px){
-  .art img{object-position:60% 65%}
+  .art video{object-position:60% 65%}
   #overview{min-height:max(100svh,47.5vw)}
 }
 @media(max-width:1090px){
@@ -198,10 +200,9 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   nav{display:none;position:absolute;top:100%;left:0;right:0;align-items:flex-start;flex-direction:column;gap:6px;background:#102117fa;padding:10px var(--gutter) 32px}
   nav a{font-size:18px}
   .menu-open nav{display:flex}
-  .art img{object-position:68% 50%}
   .hero-text .intro{max-width:420px}
   .hero-text{padding-bottom:22vh}
-  .art img{object-position:78% 57%}
+  .art video{object-position:73% 57%}
   .atlas-layout,.story{grid-template-columns:minmax(0,1fr)}
   .map{aspect-ratio:1.7;min-height:0}
   .site-nav{float:right;margin-left:10px}
@@ -224,7 +225,7 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   .lang-button{font-size:13px;gap:5px}
   #overview{min-height:max(735px,100svh);justify-content:flex-start;background:#192f37}
   .art{background:linear-gradient(135deg,#142a31,#45657a 64%)}
-  .art img{top:auto;height:75%;object-position:85% 50%;mask-image:linear-gradient(transparent,#000 25%)}
+  .art video{top:auto;height:75%;object-position:76% 50%;mask-image:linear-gradient(transparent,#000 25%)}
   .art:after{background:linear-gradient(180deg,#172f3f55 0%,#142b38a8 30%,#1027208a 46%,transparent 65%,transparent 84%,#07130fd9)}
   .hero-text{margin:0 auto;padding:clamp(112px,16svh,205px) 0 0}
   #overview .eyebrow{font-size:clamp(10px,2.35vw,13px);letter-spacing:.13em;gap:10px}
@@ -237,9 +238,10 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   .pill svg{width:18px}
   .hero-bottom{bottom:max(22px,env(safe-area-inset-bottom))}
   .scroll{display:none}
-  .weather{justify-content:space-between;width:100%;gap:10px}
+  .weather{justify-content:space-between;width:100%;gap:8px}
   .weather-name{text-align:left}
-  .weather-name small{font-size:9px}
+  .weather-name small span{display:none}
+  .weather-name small,:lang(zh) .weather-name small{font-size:10px}
   .weather-name b{font-size:15px}
   .switches{padding:4px;gap:2px}
   .switches button{width:42px;height:42px}
@@ -293,7 +295,7 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   .tools{gap:12px}
   .menu-open .tools .about-button{display:flex;position:absolute;top:calc(100% + 10px);right:var(--gutter);height:38px}
   .hero-text{padding-top:clamp(105px,14.2svh,155px)}
-  .art img{height:72%;object-position:88.5% 50%}
+  .art video{height:72%;object-position:86% 50%}
   .photo:last-child:nth-child(odd){grid-column:span 2}
   .photo:last-child:nth-child(odd)>span{aspect-ratio:1.95}
 }
@@ -303,12 +305,14 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   .filters button,.cameras button{font-size:13px;padding:9px}
   .hero-text .intro,:lang(zh) .hero-text .intro{font-size:15px}
   .weather-name small{letter-spacing:.07em}
+  .switches button{width:clamp(34px,10.4vw,40px);height:40px}
+  .weather-name b{font-size:13px}
 }
 @media(max-height:560px) and (orientation:landscape){
   :root{--header:58px}
   .compact .bar{height:58px}
   #overview{min-height:max(100svh,450px)}
-  .art img{height:100%;mask-image:none;object-position:72% 63%}
+  .art video{height:100%;mask-image:none;object-position:72% 63%}
   .art:after{background:linear-gradient(90deg,#0a2014b5,transparent 70%),linear-gradient(#0a201452,transparent 60%,#0a201478)}
   .hero-text{margin:auto;padding:70px 0 85px}
   h1{font-size:min(10vw,82px)}
