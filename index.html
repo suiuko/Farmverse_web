@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#172820">
+  <title>FarmVerse — Agricultural Robotics Simulation</title>
+  <meta name="description" content="Explore 3D terrain from ten English farms and follow a robot through wheat fields and pasture in NVIDIA Isaac Sim.">
+  <meta property="og:title" content="FarmVerse — Agricultural Robotics Simulation">
+  <meta property="og:description" content="Ten English farm sites, mapped in 3D. A continuous robot patrol from wheat rows to pasture.">
+  <meta property="og:image" content="https://suiuko.github.io/Farmverse_web/assets/scene/sun.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/scene/sun.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/farms/index.js"></script>
+  <script defer src="terrain.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4.8Q6 2.8 8 4l13 7q1.5 1 0 2L8 20q-2 1-2-1Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2.6M12 20.4V23M1 12h2.6m16.8 0H23M4.2 4.2l1.9 1.9m11.8 11.8 1.9 1.9m0-15.6-1.9 1.9M6.1 17.9l-1.9 1.9"/></symbol>
+    <symbol id="rain" viewBox="0 0 24 24"><path d="M6 15a4.8 4.8 0 0 1-.3-9.5 6.3 6.3 0 0 1 12 1.7A4 4 0 0 1 19 15M10 13l-1 2.4M15 13l-1 2.4M7 18l-1 2.4m6-2.4-1 3.1m6-3.1-1 2.4"/></symbol>
+    <symbol id="fog" viewBox="0 0 24 24"><path d="M4 11a3.4 3.4 0 0 1 2-5.7A5.4 5.4 0 0 1 16 6.4a3.9 3.9 0 0 1 4.2 4.6M2 14h13m3 0h4M5 17.5h14M2 21h6m3 0h11"/></symbol>
+    <symbol id="dusk" viewBox="0 0 24 24"><path d="M1 17h22M5 21h14M6 17a6 6 0 0 1 12 0M2 9l2 2m18-2-2 2M12 1v7m-3-3 3 3 3-3"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M9 17c-4.2-.6-7-2.6-7-5.1C2 9 6.5 7 12 7s10 2 10 5-4.5 5-10 5m3 3-3-3 3-3"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7m-3 9H4v-6m0 6 7-7"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 32"><rect width="18" height="28" x="3" y="2" rx="9"/><path d="M12 9v5"/></symbol>
+  </svg>
+  <header id="header">
+    <div class="bar wide">
+      <a class="brand" href="#overview"><img src="mark.svg" alt="" width="42" height="39">FarmVerse</a>
+      <nav id="nav" aria-label="Main" data-label="页面导航">
+        <a href="#overview" aria-current="location" data-zh="首页">Overview</a>
+        <a href="#atlas" data-zh="农场地图">Farm atlas</a>
+        <a href="#mission" data-zh="田间巡检">Field mission</a>
+        <a href="#gallery" data-zh="场景图集">Gallery</a>
+      </nav>
+      <div class="tools">
+        <div class="language">
+          <button class="lang-button" aria-label="Language" data-label="切换语言" aria-expanded="false" aria-controls="languages">
+            <svg><use href="#globe"/></svg><span id="current-lang">EN</span><svg><use href="#chevron"/></svg>
+          </button>
+          <div id="languages" hidden>
+            <button lang="en" data-lang="en">English</button>
+            <button lang="zh-CN" data-lang="zh">简体中文</button>
+          </div>
+        </div>
+        <button class="about-button" data-open="about"><span data-zh="关于项目">About</span><svg class="ne"><use href="#arrow"/></svg></button>
+        <button id="toggle-nav" aria-label="Menu" data-label="菜单" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="overview" aria-labelledby="title">
+      <div class="art" aria-hidden="true"><img src="assets/scene/sun.webp" fetchpriority="high" alt="" class="shown" data-sky="sun"></div>
+      <div class="hero-text wide">
+        <p class="eyebrow" data-zh="农业机器人仿真平台">Agricultural robotics simulation</p>
+        <h1 id="title">FarmVerse</h1>
+        <p class="intro" data-zh="探索英格兰十处农场的真实地形，&#10;跟随机器人穿过仿真麦田，走进牧场。">Explore terrain from ten English farms and follow a rover from wheat rows to open pasture.</p>
+        <div class="actions">
+          <a class="pill primary" href="#atlas"><span data-zh="探索农场">Explore farms</span><svg><use href="#arrow"/></svg></a>
+          <button class="pill secondary" id="watch"><svg><use href="#play"/></svg><span data-zh="观看演示">Watch demo</span></button>
+        </div>
+      </div>
+      <div class="hero-bottom wide">
+        <a class="scroll" href="#atlas"><svg><use href="#mouse"/></svg><span data-zh="向下探索">Scroll to explore</span></a>
+        <div class="weather">
+          <span class="weather-name" aria-live="polite"><small data-zh="概念场景">Concept scene</small><b id="condition"></b></span>
+          <div class="switches" role="group" aria-label="Change the illustrated weather" data-label="切换概念图天气"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="atlas" class="block" aria-labelledby="atlas-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow" data-zh="仿真环境">Environments</p><h2 id="atlas-title" data-zh="农场地图">Farm atlas</h2></div>
+          <p data-zh="从德文郡的山坡到赫特福德郡的麦田，十处农场模型均基于分辨率为 1 米的激光雷达高程数据重建。">Explore ten sites across England, from Devon hillsides to Hertfordshire wheat fields. Each model starts with a one-metre LiDAR elevation grid.</p>
+        </div>
+        <div class="atlas-layout">
+          <div class="map" id="terrain">
+            <img id="still" alt="">
+            <canvas tabindex="0" aria-label="3D farm terrain. Drag or use the arrow keys to rotate." data-label="农场三维地形，拖动或使用方向键旋转。"></canvas>
+            <div class="map-caption"><svg><use href="#rotate"/></svg><span data-zh="拖动旋转">Drag to rotate</span></div>
+            <div class="map-buttons">
+              <button id="zoom-in" aria-label="Zoom in" data-label="放大"><svg><use href="#plus"/></svg></button>
+              <button id="zoom-out" aria-label="Zoom out" data-label="缩小"><svg><use href="#minus"/></svg></button>
+              <button id="reset" aria-label="Reset view" data-label="恢复初始视角"><svg><use href="#reset-icon"/></svg></button>
+            </div>
+          </div>
+          <div class="site-info">
+            <div class="site-nav"><span id="count"></span>
+              <div class="arrows">
+                <button id="prev-site" class="circle" aria-label="Previous farm" data-label="上一处农场"><svg class="left"><use href="#arrow"/></svg></button>
+                <button id="next-site" class="circle" aria-label="Next farm" data-label="下一处农场"><svg><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="site-picker">
+              <h3 id="site-name" aria-live="polite"></h3><svg><use href="#chevron"/></svg>
+              <select id="site" aria-label="Choose a farm" data-label="选择农场"></select>
+            </div>
+            <p class="county"><svg><use href="#location"/></svg><span id="county"></span></p>
+            <dl>
+              <div><dt data-zh="样区范围">Site dimensions</dt><dd id="dimensions"></dd></div>
+              <div><dt data-zh="海拔范围">Elevation</dt><dd id="elevation"></dd></div>
+              <div><dt data-zh="中心坐标">Coordinates</dt><dd id="coordinates"></dd></div>
+            </dl>
+            <p class="note" data-zh="为便于观察，地形起伏放大了 2.25 倍。植被和建筑为示意模型。">Relief is exaggerated 2.25× to show the slopes. Buildings and vegetation are illustrative.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="block dark" aria-labelledby="mission-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow">Rothamsted · Isaac Sim</p><h2 id="mission-title" data-zh="从麦田到牧场">From wheat to pasture</h2></div>
+          <p data-zh="在这段约 528 米的仿真巡检中，同一台机器人连续驶过四条麦垄，在路口让行，再穿过牧门观察牛羊。">Follow one continuous 528 m simulated patrol. The rover navigates four wheat rows, yields at crossings and passes through a gate to inspect cattle and sheep.</p>
+        </div>
+        <div class="story">
+          <button class="poster" id="play-mission" aria-label="Watch the full patrol" data-label="播放完整巡检">
+            <img src="assets/mission/poster.webp" alt="" loading="lazy" width="640" height="360">
+            <span class="play"><svg><use href="#play"/></svg></span>
+            <span class="duration">01:06</span>
+          </button>
+          <div class="chapters">
+            <h3 data-zh="选择巡检片段">Jump to a chapter</h3>
+            <div id="chapter-list"></div>
+            <p class="note" data-zh="仿真录屏以 9 倍速播放。可在跟拍、车载彩色相机与深度图之间切换。">Recorded in simulation and played at 9× speed. Switch between chase, onboard RGB and depth views.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="block" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow" data-zh="Isaac Sim 渲染">Isaac Sim renders</p><h2 id="gallery-title" data-zh="场景图集">Scene gallery</h2></div>
+          <div class="filters" role="group" aria-label="Filter scenes" data-label="筛选场景"></div>
+        </div>
+        <div id="pictures"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="foot-bar">
+        <a class="brand" href="#overview"><img src="mark.svg" width="38" height="35" alt="">FarmVerse</a>
+        <button data-open="about" data-zh="关于项目与数据来源">About &amp; data sources</button>
+        <a class="circle" href="#overview" aria-label="Back to top" data-label="回到顶部"><svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="credits">© Environment Agency 2022 · © Rural Payments Agency 2024 · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3.0</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · ODbL</div>
+    </div>
+  </footer>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="circle close" autofocus aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button>
+    <p class="eyebrow">FarmVerse</p>
+    <h2 id="about-title" data-zh="关于项目">About the project</h2>
+    <p data-zh="FarmVerse 在 NVIDIA Isaac Sim 中重建英格兰十处农场的地形，用来研究四轮机器人如何沿麦垄行驶、避让行人和农机，以及在牧场中观察牛羊。">FarmVerse uses NVIDIA Isaac Sim to study how a four-wheeled robot follows crop rows, yields to people and tractors, and observes livestock on terrain reconstructed from ten English farm sites.</p>
+    <p data-zh="首页为 AI 绘制的概念图。地图是简化的三维模型，图集和巡检视频来自仿真器。农作物、牲畜、交通及天气均为仿真设定，不代表当地实际生产情况。">The cover uses AI-generated concept art. The atlas shows simplified 3D models. The gallery and patrol footage come from the simulator. Crops, livestock, traffic and weather are simulated and do not describe current farm operations.</p>
+    <h3 data-zh="数据与素材来源">Data &amp; credits</h3>
+    <p>© Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+    <p><a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">LiDAR DTM</a> · <a href="https://environment.data.gov.uk/dataset/df4e3ec3-315e-48aa-aaaf-b5ae74d7b2bb">LiDAR DSM</a> · <a href="https://environment.data.gov.uk/dataset/0903079b-35a2-47de-b805-77a0cc0c57bf">CROME 2024</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a></p>
+    <p><span data-zh="场景素材">Scene assets</span> · Poly Haven, Grab3D &amp; Mint (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). <span data-zh="字体">Typeface</span> · DM Sans (<a href="assets/fonts/OFL.txt">OFL</a>).</p>
+  </dialog>
+  <dialog id="film" class="media-dialog dark" aria-labelledby="film-title">
+    <div class="dialog-bar">
+      <h3 id="film-title" data-zh="Rothamsted 农场巡检">Rothamsted patrol</h3>
+      <button autofocus class="circle close" aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button>
+    </div>
+    <div class="video-frame">
+      <video id="movie" playsinline muted preload="none" poster="assets/mission/poster.webp" controls aria-label="Simulated robot patrol" data-label="机器人仿真巡检录像"></video>
+    </div>
+    <div class="dialog-bar film-options">
+      <div class="cameras" role="group" aria-label="Camera" data-label="切换视角">
+        <button data-camera="chase" data-zh="跟拍">Chase</button>
+        <button data-camera="rgb" data-zh="车载彩色">Onboard RGB</button>
+        <button data-camera="depth" data-zh="深度图">Depth</button>
+      </div>
+      <span data-zh="仿真录屏 · 9 倍速">Simulation · 9× speed</span>
+    </div>
+  </dialog>
+  <dialog id="lightbox" class="media-dialog dark" aria-labelledby="image-title">
+    <div class="dialog-bar">
+      <h3 id="image-title"></h3>
+      <button autofocus class="circle close" aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button>
+    </div>
+    <img id="full-image" alt="">
+    <div class="dialog-bar">
+      <span id="image-label" aria-live="polite"></span>
+      <div class="arrows">
+        <button class="circle" id="prev-image" aria-label="Previous image" data-label="上一张"><svg class="left"><use href="#arrow"/></svg></button>
+        <button class="circle" id="next-image" aria-label="Next image" data-label="下一张"><svg><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
