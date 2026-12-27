@@ -103,6 +103,23 @@
           "winter"
         ]
       },
+      "quality": {
+        "site": "arborfield",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 28,
+        "height_default": 5,
+        "mapped_regular_gates": 6,
+        "inferred_crop_m2": 0,
+        "visual_woody_margin_m": 0,
+        "road_m": 4391.9,
+        "junctions": 18,
+        "joins": 2
+      },
       "trees": 640,
       "presets": {
         "spring": {
@@ -1124,6 +1141,23 @@
           "autumn",
           "winter"
         ]
+      },
+      "quality": {
+        "site": "askham",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 61,
+        "height_default": 12,
+        "mapped_regular_gates": 11,
+        "inferred_crop_m2": 3147,
+        "visual_woody_margin_m": 131.8,
+        "road_m": 11423.4,
+        "junctions": 71,
+        "joins": 5
       },
       "trees": 399,
       "presets": {
@@ -2157,6 +2191,23 @@
           "autumn",
           "winter"
         ]
+      },
+      "quality": {
+        "site": "cockle_park",
+        "grid_vertices": 669809,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 102017,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 33,
+        "height_default": 0,
+        "mapped_regular_gates": 0,
+        "inferred_crop_m2": 415,
+        "visual_woody_margin_m": 0,
+        "road_m": 1986.8,
+        "junctions": 12,
+        "joins": 4
       },
       "trees": 340,
       "presets": {
@@ -3200,6 +3251,23 @@
           "winter"
         ]
       },
+      "quality": {
+        "site": "coombeshead",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 16,
+        "height_default": 1,
+        "mapped_regular_gates": 0,
+        "inferred_crop_m2": 0,
+        "visual_woody_margin_m": 88.9,
+        "road_m": 4317.7,
+        "junctions": 12,
+        "joins": 5
+      },
       "trees": 138,
       "presets": {
         "spring": {
@@ -4213,6 +4281,23 @@
           "autumn",
           "winter"
         ]
+      },
+      "quality": {
+        "site": "harper",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 46,
+        "height_default": 1,
+        "mapped_regular_gates": 1,
+        "inferred_crop_m2": 3975,
+        "visual_woody_margin_m": 191.3,
+        "road_m": 4706.7,
+        "junctions": 47,
+        "joins": 12
       },
       "trees": 290,
       "presets": {
@@ -5265,6 +5350,23 @@
           "winter"
         ]
       },
+      "quality": {
+        "site": "lower_farm",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 27,
+        "height_default": 2,
+        "mapped_regular_gates": 13,
+        "inferred_crop_m2": 0,
+        "visual_woody_margin_m": 171.1,
+        "road_m": 6354.3,
+        "junctions": 46,
+        "joins": 1
+      },
       "trees": 535,
       "presets": {
         "spring": {
@@ -6296,6 +6398,23 @@
           "winter"
         ]
       },
+      "quality": {
+        "site": "nafferton",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 13,
+        "height_default": 2,
+        "mapped_regular_gates": 0,
+        "inferred_crop_m2": 3839,
+        "visual_woody_margin_m": 198.8,
+        "road_m": 4031.5,
+        "junctions": 20,
+        "joins": 6
+      },
       "trees": 144,
       "presets": {
         "spring": {
@@ -7320,6 +7439,23 @@
           "winter"
         ]
       },
+      "quality": {
+        "site": "north_wyke",
+        "grid_vertices": 1061905,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 90721,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 24,
+        "height_default": 1,
+        "mapped_regular_gates": 0,
+        "inferred_crop_m2": 0,
+        "visual_woody_margin_m": 81.8,
+        "road_m": 3487.0,
+        "junctions": 16,
+        "joins": 4
+      },
       "trees": 1308,
       "presets": {
         "spring": {
@@ -8340,6 +8476,23 @@
           "autumn",
           "winter"
         ]
+      },
+      "quality": {
+        "site": "rothamsted",
+        "grid_vertices": 821025,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 316545,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 30,
+        "height_default": 2,
+        "mapped_regular_gates": 1,
+        "inferred_crop_m2": 415,
+        "visual_woody_margin_m": 39.1,
+        "road_m": 6976.6,
+        "junctions": 35,
+        "joins": 7
       },
       "trees": 400,
       "presets": {
@@ -9393,6 +9546,23 @@
           "autumn",
           "winter"
         ]
+      },
+      "quality": {
+        "site": "sutton",
+        "grid_vertices": 689793,
+        "seasons": 4,
+        "usd_grid_max_axis_m": 0.0,
+        "usd_dtm_max_z_m": 0.0,
+        "overlap_vertices": 147201,
+        "overlap_max_z_m": 0.0,
+        "height_lidar": 24,
+        "height_default": 2,
+        "mapped_regular_gates": 2,
+        "inferred_crop_m2": 163,
+        "visual_woody_margin_m": 62.3,
+        "road_m": 3784.2,
+        "junctions": 18,
+        "joins": 4
       },
       "trees": 232,
       "presets": {
