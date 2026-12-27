@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#172820">
   <title>FarmVerse — Agricultural Robotics Simulation</title>
-  <meta name="description" content="Explore 3D terrain from ten English farms and follow a robot through wheat fields and pasture in NVIDIA Isaac Sim.">
+  <meta name="description" content="Explore 10 English farm sites in four seasons, rotate 3D models and download Isaac Sim scenes with RGB-D samples.">
   <meta property="og:title" content="FarmVerse — Agricultural Robotics Simulation">
-  <meta property="og:description" content="Ten English farm sites, mapped in 3D. A continuous robot patrol from wheat rows to pasture.">
+  <meta property="og:description" content="Four seasons, ten English farm sites and four sensor platforms. Browse 3D models and download Isaac Sim scenes.">
   <meta property="og:image" content="https://suiuko.github.io/Farmverse_web/assets/scene/rothamsted.jpg">
   <meta property="og:image:alt" content="An Isaac Sim render of the FarmVerse rover beside a wheat field at Rothamsted">
   <meta property="og:type" content="website">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/scene/rothamsted-sun.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script defer src="assets/farms/index.js"></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script defer src="assets/farms/index.js?v=5"></script>
   <script defer src="terrain.js"></script>
-  <script defer src="app.js?v=4"></script>
+  <script defer src="app.js?v=5"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -46,9 +46,10 @@
       <nav id="nav" aria-label="Main" data-label="页面导航">
         <a href="#overview" aria-current="location" data-zh="首页">Overview</a>
         <a href="#atlas" data-zh="农场地图">Farm atlas</a>
+        <a class="library-link" href="library.html" data-zh="资产图鉴">Asset library</a>
         <a href="#mission" data-zh="田间巡检">Field mission</a>
         <a href="#gallery" data-zh="场景图集">Gallery</a>
-        <a class="platform-link" href="platform.html" data-zh="地图与下载">Downloads</a>
+        <a class="platform-link" href="platform.html" data-zh="场景下载">Downloads</a>
       </nav>
       <div class="tools">
         <div class="language">
@@ -71,12 +72,13 @@
         <video id="cover" muted loop playsinline preload="none" poster="assets/scene/rothamsted-sun.webp"></video>
       </div>
       <div class="hero-text wide">
-        <p class="eyebrow" data-zh="农业机器人仿真平台">Agricultural robotics simulation</p>
+        <p class="eyebrow" data-zh="农业机器人仿真平台　/　第三版">Agricultural robotics　/　V3</p>
         <h1 id="title">FarmVerse</h1>
-        <p class="intro" data-zh="探索英格兰十处农场的真实地形，&#10;跟随机器人穿过仿真麦田，走进牧场。">Explore terrain from ten English farms and follow a rover from wheat rows to open pasture.</p>
+        <p class="intro" data-zh="在英格兰十处农场探索四季变化，&#10;从车载和空中视角观察麦田与牧场。">Explore ten English farm sites across four seasons. See fields and pastures from the ground and the air.</p>
         <div class="actions">
           <a class="pill primary" href="#atlas"><span data-zh="探索农场">Explore farms</span><svg><use href="#arrow"/></svg></a>
-          <button class="pill secondary" id="watch"><svg><use href="#play"/></svg><span data-zh="观看演示">Watch demo</span></button>
+          <a class="pill secondary library-link" href="library.html"><span data-zh="资产图鉴">Asset library</span><svg class="ne"><use href="#arrow"/></svg></a>
+          <button class="demo-link" id="watch"><svg><use href="#play"/></svg><span data-zh="观看演示">Watch demo</span></button>
         </div>
       </div>
       <div class="hero-bottom wide">
@@ -94,7 +96,7 @@
       <div class="wrap">
         <div class="section-intro">
           <div><p class="eyebrow" data-zh="仿真环境">Environments</p><h2 id="atlas-title" data-zh="农场地图">Farm atlas</h2></div>
-          <p data-zh="从德文郡的山坡到赫特福德郡的麦田，十处农场模型均基于分辨率为 1 米的激光雷达高程数据重建。">Explore ten sites across England, from Devon hillsides to Hertfordshire wheat fields. Each model starts with a one-metre LiDAR elevation grid.</p>
+          <p data-zh="十处核心样区覆盖 7.36 平方公里，地形来自 1 米激光雷达高程数据。切换地点可查看同一农场的四季和机器人视角。">Ten sites cover 7.36 km² of England, reconstructed from one-metre LiDAR elevation grids. Switch sites to explore the same farm across seasons and cameras.</p>
         </div>
         <div class="atlas-layout">
           <div class="map" id="terrain">
@@ -118,14 +120,57 @@
               <h3 id="site-name" aria-live="polite"></h3><svg><use href="#chevron"/></svg>
               <select id="site" aria-label="Choose a farm" data-label="选择农场"></select>
             </div>
-              <a id="to-platform" class="platform-link" href="platform.html" data-zh="查看图层与下载 Isaac Sim 场景 ↗">Map layers &amp; Isaac Sim download ↗</a>
+            <a id="to-platform" class="platform-link" href="platform.html" data-zh="查看图层与下载 Isaac Sim 场景 ↗">Map layers &amp; Isaac Sim download ↗</a>
             <p class="county"><svg><use href="#location"/></svg><span id="county"></span></p>
             <dl>
               <div><dt data-zh="样区范围">Site dimensions</dt><dd id="dimensions"></dd></div>
               <div><dt data-zh="海拔范围">Elevation</dt><dd id="elevation"></dd></div>
               <div><dt data-zh="中心坐标">Coordinates</dt><dd id="coordinates"></dd></div>
             </dl>
+            <p class="site-summary" id="site-summary"></p>
             <p class="note" data-zh="为便于观察，地形起伏放大了 2.25 倍。植被和建筑为示意模型。">Relief is exaggerated 2.25× to show the slopes. Buildings and vegetation are illustrative.</p>
+          </div>
+        </div>
+        <div class="farm-views" id="farm-views">
+          <div class="view-heading">
+            <h3 id="selected-farm"></h3>
+            <a class="platform-link" data-anchor="directory" href="platform.html#directory" data-zh="全部 47 个地理窗口 ↗">All 47 map windows ↗</a>
+          </div>
+          <div class="farm-cards">
+            <article>
+              <a class="platform-link farm-frame" data-anchor="images" id="season-frame" href="platform.html#images">
+                <img id="season-still" loading="lazy" alt="" width="1024" height="576">
+                <span data-zh="查看场景 ↗">Inspect scene ↗</span>
+              </a>
+              <div class="view-heading">
+                <h3 data-zh="作物与牧草">Crops &amp; pasture</h3>
+                <div class="filters" id="season-options" role="group" aria-label="Season" data-label="季节"></div>
+              </div>
+              <div class="farm-detail">
+                <button id="swap-crop"></button>
+                <a class="platform-link" data-anchor="calendar" href="platform.html#calendar" data-zh="比较 365 天放牧曲线 ↗">Compare 365 days of grazing ↗</a>
+              </div>
+            </article>
+            <article>
+              <a class="platform-link farm-frame" data-anchor="devices" id="device-frame" href="platform.html#devices">
+                <img id="device-still" loading="lazy" alt="" width="768" height="432">
+                <span data-zh="装配与参数 ↗">Inspect equipment ↗</span>
+              </a>
+              <div class="view-heading">
+                <h3 data-zh="机器人与工具">Robots &amp; tools</h3>
+                <div class="filters" id="robot-options" role="group" aria-label="Robot" data-label="机器人"></div>
+              </div>
+              <div class="farm-detail">
+                <div class="filters" id="sensor-options" role="group" aria-label="Camera" data-label="相机"></div>
+                <a class="library-link" data-extra="tab=files&amp;archive=sensors" href="library.html?tab=files&amp;archive=sensors" data-zh="80 对 RGB-D 与 IMU ↗">80 RGB-D pairs + IMU ↗</a>
+              </div>
+            </article>
+          </div>
+          <p class="note" data-zh="四季画面来自 Isaac Sim 预设。机器人画面采自夏季装配测试，Go2、G1 使用固定支架，无人机按设定姿态放置。">Seasonal views use Isaac Sim presets. Equipment views come from summer sensor checks, with the Go2 and G1 on stands and the drone in a fixed pose.</p>
+          <div class="data-shortcuts">
+            <a class="platform-link" data-anchor="images" data-view="summer_Frontage" href="platform.html#images" data-zh="建筑同机位对比 ↗">Compare building renders ↗</a>
+            <a class="platform-link" data-site="north_wyke" href="platform.html?site=north_wyke" data-zh="North Wyke 70 个实测点 ↗">70 North Wyke samples ↗</a>
+            <a class="library-link" data-extra="tab=images&amp;where=all" href="library.html?tab=images" data-zh="浏览 380 张画面 ↗">Browse 380 captures ↗</a>
           </div>
         </div>
       </div>
@@ -159,6 +204,16 @@
           <div class="filters" role="group" aria-label="Filter scenes" data-label="筛选场景"></div>
         </div>
         <div id="pictures"></div>
+        <div class="view-heading model-title">
+          <h3 data-zh="从场景到单个模型">Inside the scenes</h3>
+          <a class="library-link" href="library.html" data-zh="查看全部 21 个三维模型 ↗">Explore all 21 models ↗</a>
+        </div>
+        <div id="model-strip">
+          <a class="library-link" data-extra="model=hereford_cow" href="library.html?model=hereford_cow"><img loading="lazy" src="assets/models/hereford_cow.webp" width="680" height="480" alt=""><b data-zh="赫里福德牛">Hereford cow</b></a>
+          <a class="library-link" data-extra="model=sheep" href="library.html?model=sheep"><img loading="lazy" src="assets/models/sheep.webp" width="680" height="480" alt=""><b data-zh="黑脸绵羊">Blackface sheep</b></a>
+          <a class="library-link" data-extra="model=red_farm_tractor" href="library.html?model=red_farm_tractor"><img loading="lazy" src="assets/models/red_farm_tractor.webp" width="680" height="480" alt=""><b data-zh="红色拖拉机">Red tractor</b></a>
+          <a class="library-link" data-extra="model=copse0" href="library.html?model=copse0"><img loading="lazy" src="assets/models/copse0.webp" width="680" height="480" alt=""><b data-zh="树木">Tree</b></a>
+        </div>
       </div>
     </section>
   </main>
@@ -178,6 +233,7 @@
     <h2 id="about-title" data-zh="关于项目">About the project</h2>
     <p data-zh="FarmVerse 在 NVIDIA Isaac Sim 中重建英格兰十处农场的地形，用来研究四轮机器人如何沿麦垄行驶、避让行人和农机，以及在牧场中观察牛羊。">FarmVerse uses NVIDIA Isaac Sim to study how a four-wheeled robot follows crop rows, yields to people and tractors, and observes livestock on terrain reconstructed from ten English farm sites.</p>
     <p data-zh="首页视频由 Isaac Sim 渲染，使用 Rothamsted 晴天和雨天的行驶记录。晨雾与黄昏使用晴天轨迹，改变雾效和光照。巡检的牧场段沿用原始运动记录，用新版模型重现了 18 只羊和 6 头牛的行走与采食。地图是简化的三维模型，图集来自仿真器。农作物、牲畜、交通及天气均为仿真设定，不代表当地实际生产情况。">The background videos show recorded rover motion at Rothamsted, rendered in Isaac Sim. Morning fog and sunset use the clear-weather trajectory with different lighting and fog settings. The pasture sequence replays the recorded motion of 18 sheep and six cattle with updated animal models. The atlas shows simplified 3D models. The gallery features renders from the simulator. Crops, livestock, traffic and weather are simulated and do not describe current farm operations.</p>
+    <p><a class="library-link" data-extra="tab=files" href="library.html?tab=files" data-zh="查找场景包与传感器样本">Browse the public package files</a> · <a href="platform/SOURCES.md" data-zh="第三版地图来源">V3 sources</a> · <a href="platform/quality.csv" data-zh="地图核验 CSV">Map checks CSV</a></p>
     <h3 data-zh="数据与素材来源">Data &amp; credits</h3>
     <p>© Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
     <p><a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">LiDAR DTM</a> · <a href="https://environment.data.gov.uk/dataset/df4e3ec3-315e-48aa-aaaf-b5ae74d7b2bb">LiDAR DSM</a> · <a href="https://environment.data.gov.uk/dataset/0903079b-35a2-47de-b805-77a0cc0c57bf">CROME 2024</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a></p>

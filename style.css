@@ -340,3 +340,74 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
 
 #to-platform{display:inline-block;font-weight:650;font-size:14px;color:#255542;margin:0 0 12px}#to-platform:hover{text-decoration:underline}
 @media(min-width:950px) and (max-width:1280px){#nav{gap:18px}}
+
+/* Public library and site-specific season and sensor previews */
+.demo-link,.view-heading,.farm-detail,.data-shortcuts{display:flex;align-items:center}
+.demo-link{gap:6px;font-size:16px;font-weight:600;text-shadow:0 2px 8px #0007;padding:12px 4px}
+.demo-link svg{width:19px}
+.demo-link:hover{color:var(--accent)}
+.site-summary{font-size:14px;line-height:1.6;font-weight:600;margin:0 0 10px}
+.farm-views{margin-top:64px;border-top:1px solid var(--line);padding-top:34px}
+.view-heading,.farm-detail{flex-wrap:wrap;justify-content:space-between;gap:12px}
+.view-heading a,.farm-detail>a,.data-shortcuts a,.farm-detail>button{color:#285740;font-size:15px;font-weight:610}
+.view-heading a:hover,.farm-detail>a:hover,.data-shortcuts a:hover,.farm-detail>button:hover{text-decoration:underline;text-underline-offset:4px}
+.farm-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:24px 0}
+.farm-cards article{min-width:0}
+.farm-frame{display:block;position:relative;border-radius:19px;background:#e5e9dc;overflow:hidden}
+.farm-frame img{width:100%;height:auto;object-fit:cover;transition:transform .4s}
+.farm-frame:hover img{transform:scale(1.035)}
+.farm-frame span{position:absolute;bottom:16px;right:16px;background:#112315d9;padding:8px 13px;border-radius:24px;font-size:14px;color:white;font-weight:550}
+.farm-cards .view-heading{margin:20px 0 14px}
+.farm-cards h3{font-size:20px}
+.farm-cards .filters button{padding:8px 12px;font-size:14px}
+.farm-detail{min-height:38px}
+.farm-detail .filters{border:1px solid var(--line);border-radius:24px}
+.farm-detail .filters button{font-size:13px;padding:7px 10px}
+#swap-crop{border:1px solid #b3c2ae;padding:7px 15px;border-radius:25px;font-size:14px}
+#swap-crop:hover{background:#e5ebde;text-decoration:none}
+.data-shortcuts{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);gap:18px 38px;flex-wrap:wrap}
+.model-title{margin:62px 0 24px}
+#model-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+#model-strip a{background:#ecf0e7;border-radius:16px;overflow:hidden}
+#model-strip img{width:100%;height:auto;transition:transform .32s}
+#model-strip a:hover img{transform:scale(1.065)}
+#model-strip b{display:block;font-size:16px;padding:0 18px 17px;font-weight:600}
+#overview .actions{flex-wrap:wrap}
+@media(min-width:901px) and (max-width:1190px){
+  #nav{gap:15px}
+  #nav a{font-size:14px}
+  .tools{gap:16px}
+  .tools .about-button{display:none}
+}
+@media(min-width:1191px) and (max-width:1450px){#nav{gap:22px}}
+@media(max-width:1050px){
+  .farm-cards{gap:24px}
+  .farm-cards .view-heading{align-items:flex-start}
+  .farm-cards .filters button{padding:7px 10px}
+}
+@media(max-width:900px){
+  .menu-open nav{overflow:auto;max-height:calc(100svh - 68px);flex-wrap:nowrap}
+  .menu-open nav a{flex-shrink:0}
+  #overview .actions{max-width:530px}
+  .farm-cards{grid-template-columns:1fr;gap:34px}
+  .farm-views{margin-top:38px}
+  #model-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+}
+@media(max-width:700px),(max-aspect-ratio:4/5){
+  #overview .actions{gap:10px}
+  .demo-link{font-size:14px;padding:10px 0}
+  .demo-link svg{width:16px}
+  .farm-frame span{font-size:12px;bottom:12px;right:12px}
+  .farm-views,.model-title{margin-top:38px}
+  .view-heading h3{font-size:19px}
+  .view-heading a,.farm-detail>a,.data-shortcuts a{font-size:14px}
+  .farm-cards .filters button{font-size:13px;padding:8px 10px}
+  .farm-detail .filters button{padding:7px 9px}
+  #model-strip b{padding:0 12px 14px;font-size:14px}
+}
+@media(max-width:520px){#overview .demo-link{flex-basis:100%;padding:6px 0}}
+@media(max-width:370px){#overview .actions .pill{font-size:13px;padding:0 13px}}
+@media(max-height:560px) and (orientation:landscape){
+  .menu-open nav{flex-direction:row;flex-wrap:wrap;padding-bottom:14px;gap:8px 18px}
+  #overview .demo-link{flex-basis:auto}
+}

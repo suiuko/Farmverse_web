@@ -149,6 +149,61 @@ siteIndex = Math.max(0, sites.findIndex(s => s.id === query.get("site")));
 const picker = $('#site');
 let showTerrain;
 for (const site of sites) picker.add(new Option(site.name, site.id));
+const seasonNames = {
+  spring:['Spring','春'],summer:['Summer','夏'],autumn:['Autumn','秋'],winter:['Winter','冬']
+};
+const equipmentNames = {
+  rover:['Rover','小车'], go2:['Go2','Go2'], g1:['G1','G1'], drone:['Drone','无人机']
+};
+const cameraNames = {hardware:['Assembly','装配'],rgbd:['RGB','彩色'],rgbd_range:['Range','距离图']};
+let season = 'summer', crop = 'Crops', robot = 'go2', sensor = 'hardware';
+function switches(id, labels, value, set) {
+  const group = $(id);
+  if (!group.children.length) {
+    for (const key of Object.keys(labels)) {
+      const b=document.createElement('button');
+      b.dataset.key=key;
+      b.onclick=()=>{set(key);farmViews();};
+      group.append(b);
+    }
+  }
+  for (const button of group.children) {
+    button.textContent=t(...labels[button.dataset.key]);
+    button.setAttribute('aria-pressed',button.dataset.key===value);
+  }
+}
+function farmViews() {
+  const s = sites[siteIndex], lang = zh ? 'zh' : 'en';
+  const view = season+'_'+crop;
+  switches('#season-options',seasonNames,season,x=>season=x);
+  switches('#robot-options',equipmentNames,robot,x=>robot=x);
+  switches('#sensor-options',cameraNames,sensor,x=>sensor=x);
+  $('#selected-farm').textContent=s.name+' · Isaac Sim';
+  $('#swap-crop').textContent=crop==='Crops'?t('Show pasture','切到牧草'):t('Show crops','切到作物');
+  const seasonImage=$('#season-still'), rigImage=$('#device-still');
+  seasonImage.alt=[s.name,t(...seasonNames[season]),crop==='Crops'?t('Crops','作物'):t('Pasture','牧草')].join(' · ');
+  seasonImage.src='platform/images/'+s.id+'_'+view+'.jpg';
+  rigImage.alt=[s.name,t(...equipmentNames[robot]),t(...cameraNames[sensor])].join(' · ');
+  rigImage.src='platform/rigs/'+s.id+'_'+robot+'_'+sensor+(sensor.endsWith('range')?'.png':'.jpg');
+  for(const el of $$('.platform-link')) {
+    const {site,anchor,view:preferred} = el.dataset;
+    const params = new URLSearchParams({lang,site:site||s.id});
+    if(anchor==='images'||anchor==='calendar') params.set('view',preferred||view);
+    if(anchor==='devices') {
+      params.set('robot',robot);
+      if(sensor==='rgbd_range') params.set('depth','1');
+    }
+    el.href='platform.html?'+params+(anchor?'#'+anchor:'');
+  }
+  for(const el of $$('.library-link')) {
+    const params = new URLSearchParams(el.dataset.extra);
+    params.set('lang',lang);
+    params.set('site',s.id);
+    el.href='library.html?'+params;
+  }
+}
+$('#swap-crop').onclick=()=>{crop=crop==='Crops'?'Meadow':'Crops';farmViews();};
+
 function describeSite() {
   const s = sites[siteIndex];
   $('#count').textContent = pad(siteIndex + 1) + ' / ' + sites.length;
@@ -158,11 +213,19 @@ function describeSite() {
   $('#elevation').textContent = s.altitude.map(n => n.toFixed(1)).join(' – ') + ' m';
   $('#coordinates').textContent = s.location[0].toFixed(4) + '° N, ' + Math.abs(s.location[1]).toFixed(4) + '° W';
   picker.selectedIndex = siteIndex;
-  for(const el of $$('.platform-link')) el.href='platform.html?lang='+(zh?'zh':'en')+'&site='+s.id;
+  $('#site-summary').textContent = s.counts ? t(
+    s.counts.building+' building footprints · '+s.counts.road+' road segments · '+s.counts.opening+' mapped openings',
+    s.counts.building+' 处建筑轮廓 · '+s.counts.road+' 段道路 · '+s.counts.opening+' 处已标注开口') : '';
+  farmViews();
 }
 function chooseSite(i) {
   siteIndex = (i + sites.length) % sites.length;
   describeSite();
+  if (location.protocol!=='file:') {
+    const url = new URL(location.href);
+    url.searchParams.set('site', sites[siteIndex].id);
+    history.replaceState(null, '', url);
+  }
   showTerrain?.(sites[siteIndex]);
 }
 const atlasObserver = new IntersectionObserver(entries => {
@@ -237,10 +300,10 @@ for (const key of Object.keys(categories)) {
   const button = document.createElement('button');
   button.dataset.key = key;
   button.onclick = () => { category = key; renderGallery(); };
-  $('.filters').append(button);
+  $('#gallery .filters').append(button);
 }
 function renderGallery() {
-  for (const button of $$('.filters button')) {
+  for (const button of $$('#gallery .filters button')) {
     button.textContent = t(...categories[button.dataset.key]);
     button.setAttribute('aria-pressed', category === button.dataset.key);
   }

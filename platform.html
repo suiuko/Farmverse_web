@@ -1,6 +1,7 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#113d31">
 <title>FarmVerse · Farm atlas & Isaac Sim</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6f0;color:#17362c;font:15px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}a{color:#16664c;text-underline-offset:3px;text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{border:1px solid #d4ded5;border-radius:8px;font:inherit;color:inherit;background:#fff;max-width:100%;min-width:0;padding:8px 12px}button,select,label{cursor:pointer}button:hover,.on{background:#e6f2df;border-color:#97bf9d}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d6a344}
@@ -116,7 +117,7 @@ const fmt=a=>a.toFixed(2), mb=r=>(r.package.bytes/1e6).toFixed(1)+' MB'
 function nav(){
  const home='index.html?lang='+lang+(s.package?'&site='+s.site+'#atlas':'')
  $('home').href=home
- put('links',`<a href="${home}">${online?t('三维农场','3D atlas'):t('巡检回放','Replay')}</a><a href="#directory">${t('地点目录','Directory')}</a>${online?'':'<a href="gallery/index.html">'+t('资产图鉴','Assets')+'</a>'}<a href="#about">${t('数据来源','Sources')}</a><button id="lang">${en?'中文':'English'}</button>`)
+ put('links',`<a href="${home}">${online?t('三维农场','3D atlas'):t('巡检回放','Replay')}</a><a href="#directory">${t('地点目录','Directory')}</a><a href="${online?'library.html?lang='+lang+(s.package?'&site='+s.site:''):'gallery/index.html'}">${t('资产图鉴','Assets')}</a><a href="#about">${t('数据来源','Sources')}</a><button id="lang">${en?'中文':'English'}</button>`)
  $('lang').onclick=()=>{params.set('lang',en?'zh':'en');location.search=params.toString()}
 }
 
@@ -170,12 +171,16 @@ const names=en?['Grass','Wheat','Barley','Oats','Maize','Oilseed rape','Beans']:
 const phases={bare:'裸地',vegetative:'营养生长',flowering:'开花期',ripening:'成熟期',stubble:'收割留茬',emergence:'出苗',overwinter:'越冬'}
 const jobs=['rover','go2','g1','drone']
 const samplePack={"url":"https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-RGBD-IMU.zip","sha256":"9a3970c039379e286bd18b8d7e60d624a60ffc6649a4037d84680df893d2775e","bytes":104669605,"pairs":80}
-let depthMode=false
+let depthMode=params.get('depth')==='1'
 const duties=en?['Soil probe','Pasture disc','Crop inspection boom','Survey gimbal']:['土壤取样探杆','草高测量盘','作物巡检横杆','俯视测绘云台']
 let machine=Math.max(0,jobs.indexOf(params.get('robot')))
 function equipment(index){
  machine=index
  const id=jobs[index],r=s.rigs[id],cfg=r.spec,check=r.check
+ if(depthMode!==(params.get('depth')==='1')){
+  if(depthMode)params.set('depth','1');else params.delete('depth')
+  history.replaceState(null,'','?'+params.toString()+location.hash)
+ }
  if(params.get('robot')!==id&&(index||params.has('robot'))){
   params.set('robot',id)
   history.replaceState(null,'','?'+params.toString()+location.hash)
@@ -234,6 +239,10 @@ function cropInfo(key,cl){
 }
 
 function view(i){
+ if(views[i]!==params.get('view')&&(params.has('view')||i!==8)){
+  params.set('view',views[i])
+  history.replaceState(null,'','?'+params.toString()+location.hash)
+ }
  show=i;comparison(i);const key=views[i].split('_')[0],v=s.presets[key],cl=v.condition,m=v.daily
  $('day').value=cl.day_of_year;chart()
  const url='platform/images/'+s.site+'_'+views[i]+'.jpg'
@@ -302,5 +311,6 @@ put('about',`<h3>${t('地图依据和使用限制','Data sources and limitations
  <p class="muted">${t('木本带来自田界附近的激光雷达高差，不作实体围栏。建筑高度来自高程差估计或默认值。植被、屋顶、天气、牲畜和车辆均有仿真设定。道路开放状态和牧门通行条件未经实地核实。','LiDAR-supported margins are visual only. Heights are estimated or assumed. Roofs, vegetation, weather, livestock and vehicles include simulation assumptions. Access is unverified.')}</p>
  <a href="${online?'platform/SOURCES.md':'data/twins/README.md'}">${t('来源和许可','Sources and licences')} ↗</a>`)
 put('credits',`© Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. All rights reserved. Contains OS data © Crown copyright and database right 2026. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0. <a href="https://doi.org/10.5281/zenodo.11110206">UKFields, Bancroft & Wilkins (2024)</a> · CC BY 4.0. <a href="https://doi.org/10.23637/ihvddnpp">Jones et al. (2024)</a> · CC BY 4.0. <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo</a> · CC BY 4.0 · ERA5-Seamless, modified Copernicus Climate Change Service information (2025) · FarmVerse · CC0 assets from Poly Haven, Grab3D and Mint.`)
+if(views.includes(params.get('view')))show=views.indexOf(params.get('view'))
 choose(params.get('site'))
 </script></body></html>
