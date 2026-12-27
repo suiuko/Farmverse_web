@@ -24,4 +24,4 @@ Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://
 
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). UKFields © Bancroft & Wilkins (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Building geometry, seasonal vegetation, synthetic animals, lighting, approximate soil material and vehicle placement are for simulation.
 
-Grass scenarios use summary parameters from Jones et al. (2024), [North Wyke dry matter measurements](https://doi.org/10.23637/ihvddnpp), CC BY 4.0. The parameters have been converted to scenario inputs and extrapolated to other areas. They do not measure tyre friction. Open asset attributions and upstream links are included with the downloads.
+Grass scenarios use summary parameters from Jones et al. (2024), [North Wyke dry matter measurements](https://doi.org/10.23637/ihvddnpp), CC BY 4.0. The parameters have been converted to scenario inputs and extrapolated to other areas. They do not measure tyre friction. The asset library lists sources for each preview model.

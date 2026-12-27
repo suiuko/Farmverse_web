@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#13241b">
   <title>Asset library · FarmVerse</title>
-  <meta name="description" content="View livestock, crops and machinery from FarmVerse. Explore the public farm packages, Isaac Sim captures and RGB-D sensor samples.">
+  <meta name="description" content="View livestock, crops and machinery from FarmVerse. Preview farm scenes, Isaac Sim captures and RGB-D sensor views.">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=5">
-  <link rel="stylesheet" href="library.css?v=1">
-  <script defer src="assets/models/index.js?v=3"></script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="library.css?v=2">
+  <link rel="stylesheet" href="availability.css">
+  <script defer src="assets/models/index.js?v=4"></script>
   <script defer src="model-viewer.js?v=1"></script>
-  <script defer src="library.js?v=1"></script>
+  <script defer src="library.js?v=2"></script>
 </head>
 <body>
   <header class="dark">
@@ -26,10 +27,10 @@
       <div id="tabs" role="group" aria-label="Library" data-label="图鉴栏目">
         <button data-tab="models"><span data-zh="三维模型">3D models</span> <small></small></button>
         <button data-tab="images"><span data-zh="场景与传感器">Captures</span> <small></small></button>
-        <button data-tab="files"><span data-zh="包内文件">Files</span> <small></small></button>
+        <button data-tab="files"><span data-zh="文件清单">Files</span> <small></small></button>
       </div>
     </div>
-    <noscript>Enable JavaScript to browse previews. <a href="assets/models/files.csv">Download the file index</a>.</noscript>
+    <noscript>Enable JavaScript to explore the asset previews.</noscript>
     <section id="models" hidden>
       <div class="viewer-grid">
         <div id="model" data-state="loading">
@@ -60,8 +61,8 @@
             <div><dt data-zh="来源">Source</dt><dd><a id="source" target="_blank" rel="noopener"></a></dd></div>
           </dl>
           <label for="farm" id="locations"></label>
-          <div class="toolbar"><select id="farm"></select><a id="package" class="download"></a></div>
-          <p class="note" data-zh="下载完整场景包，在解压目录中按上方路径找到原始 USD。网页使用简化光照，仅展示静态外观。">Extract the full farm archive and follow the path above for the USD. Web previews show static geometry with simplified lighting.</p>
+          <div class="toolbar"><select id="farm"></select><button type="button" id="package" class="soon" disabled>Coming soon</button></div>
+          <p class="note" data-zh="可在线旋转查看模型。完整的 Isaac Sim 场景包暂未开放下载。">Rotate the model in your browser. Full Isaac Sim scene downloads are coming soon.</p>
         </div>
       </div>
       <div id="groups" class="filters" role="group" aria-label="Filter models" data-label="模型分类"></div>
@@ -79,22 +80,21 @@
       <div class="pager" id="image-pager"></div>
     </section>
     <section id="files" hidden>
-      <p class="lead" data-zh="搜索十个四季场景包和一份 RGB-D 与 IMU 样本包。每行对应一份包内文件。同一模型可能随多个农场发布。">Search ten seasonal farm archives and the RGB-D and IMU sample pack. Each row represents a file within a ZIP. Shared assets occur in several packages.</p>
+      <p class="lead" data-zh="浏览十个四季农场场景包和一份传感器样本包的文件清单。可以按农场、文件类型和路径筛选。">Explore the contents of ten seasonal farm scenes and one sensor collection. Filter by site, format or file path.</p>
       <div class="toolbar">
         <select id="archive" aria-label="Package" data-label="选择压缩包"></select>
         <select id="format" aria-label="File type" data-label="文件类型"></select>
         <input type="search" id="query" aria-label="Search file paths" data-label="搜索文件路径" placeholder="Search paths, e.g. go2 or twin_winter">
         <button class="link" id="clear" data-zh="重置">Reset</button>
-        <a href="assets/models/files.csv" download class="link" data-zh="全量清单 CSV ↓">Full index CSV ↓</a>
+        <div class="availability"><span data-zh="资产下载">Asset downloads</span><button class="soon" disabled>Coming soon</button></div>
       </div>
       <div id="file-count" role="status"></div>
       <div id="matches"></div>
       <div class="pager" id="file-pager"></div>
       <div class="file-notes">
-        <h3 data-zh="在 Isaac Sim 中打开">Using the archives</h3>
-        <p data-zh="下载按钮获取该行所在的完整 ZIP。解压全部文件，使用 Isaac Sim 4.5 打开 Open.usda 或对应机型的 Open-*.usda。保留资源相对路径。">Each download retrieves the entire ZIP containing the file. Extract it intact and open Open.usda or the relevant Open-*.usda in Isaac Sim 4.5. Keep relative paths intact.</p>
+        <h3 data-zh="场景与传感器">Scenes and sensors</h3>
+        <p data-zh="每行显示一份文件在场景包内的路径和大小。同一模型可能出现在多个场景中。">Each entry shows a file path and size. The same model can appear in several scenes.</p>
         <p data-zh="传感器包是 40 套夏季装配的 80 对 RGB 与径向距离图，附 IMU 快照。距离单位为米。场景包含静态牛羊，机器人装配用于检查传感器和挂点。">The sensor pack contains 80 RGB and radial distance pairs in metres, with IMU snapshots for 40 summer assemblies. The scenes use static livestock. Robot setups demonstrate sensors and tool mounts.</p>
-        <div class="toolbar"><a href="platform/SHA256SUMS" download>SHA256SUMS ↓</a><a href="platform/sensors.json" download data-zh="传感器包校验值 ↓">Sensor digest ↓</a><a href="https://github.com/suiuko/Farmverse_web/releases/tag/farms-v3" data-zh="全部发布文件 ↗">All release files ↗</a></div>
       </div>
     </section>
     <dialog id="frame" class="dark media-dialog">
@@ -111,10 +111,9 @@
     </dialog>
   </main>
   <footer class="wrap note">
-    <a href="https://github.com/suiuko/Farmverse_web/releases/tag/farms-v3">FarmVerse · farms-v3 ↗</a>
+    <span>FarmVerse · V3</span>
     <a href="platform/SOURCES.md" data-zh="来源与许可 ↗">Sources and licences ↗</a>
-    <a href="platform/windows.csv" download data-zh="47 个地理窗口 CSV ↓">47 map windows CSV ↓</a>
-    <p data-zh="依据公开场景包中的 USD 生成网页模型。CC0 基础素材来自 Poly Haven、Grab3D 和 Mint。Go2 与 G1 适用各自随包许可。">Web meshes derive from the published USD scenes. CC0 source assets by Poly Haven, Grab3D and Mint. The Go2 and G1 have separate licences in the archives.</p>
+    <p data-zh="网页预览由 USD 场景生成。CC0 基础素材来自 Poly Haven、Grab3D 和 Mint。Go2 与 G1 适用各自的许可。">Web previews use meshes from the USD scenes. CC0 source assets by Poly Haven, Grab3D and Mint. The Go2 and G1 have separate licences.</p>
     <p>© Environment Agency 2022 · © Rural Payments Agency 2024 · Contains OS data © Crown copyright and database right 2026 · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3.0</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a> · <a href="https://doi.org/10.5281/zenodo.11110206">UKFields, Bancroft &amp; Wilkins 2024, CC BY 4.0</a></p>
   </footer>
 </body>

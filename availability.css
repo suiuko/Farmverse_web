@@ -1,0 +1,28 @@
+/* Downloads are unavailable. These controls have no destination. */
+.availability,.asset-status{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.availability{font-size:14px;font-weight:550}
+button.soon:disabled{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  border:1px solid #d2dcd0;border-radius:32px;background:#edf1e9;color:#4e6352;
+  font:600 14px/1.4 "DM Sans",system-ui,sans-serif;padding:11px 17px;
+  white-space:nowrap;opacity:1;cursor:default;
+}
+.soon::before{
+  content:"";width:15px;height:15px;background:currentColor;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' stroke='black' fill='none' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='3.5' y='8' width='13' height='10.5' rx='2'/%3E%3Cpath d='M6 8V5.7a4 4 0 0 1 8 0V8m-4 4v2'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.asset-status{border-top:1px solid var(--line);margin-top:32px;padding-top:28px;gap:18px 28px}
+.asset-status div{margin-right:auto}
+.asset-status p{margin-top:6px}
+.asset-status a{color:#285740;font-size:15px;font-weight:610}
+.asset-status a:hover{text-decoration:underline;text-underline-offset:4px}
+#facts .availability,#setup .availability{margin:16px 0 8px;gap:8px 16px;justify-content:space-between}
+#setup .availability{justify-content:flex-start}
+#listing .soon{font-size:12px;padding:5px 11px;gap:6px}
+#listing .soon::before{width:12px;height:12px}
+@media(max-width:600px){
+  .asset-status{gap:16px;justify-content:space-between}
+  .asset-status div{width:100%}
+  .asset-status a{font-size:14px}
+  button.soon:disabled{font-size:13px;padding:10px 13px}
+}

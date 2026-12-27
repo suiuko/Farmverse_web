@@ -156,7 +156,7 @@ const equipmentNames = {
   rover:['Rover','小车'], go2:['Go2','Go2'], g1:['G1','G1'], drone:['Drone','无人机']
 };
 const cameraNames = {hardware:['Assembly','装配'],rgbd:['RGB','彩色'],rgbd_range:['Range','距离图']};
-let season = 'summer', crop = 'Crops', robot = 'go2', sensor = 'hardware';
+let season = 'summer', crop = 'Crops', robot = 'go2', sensor = 'hardware', downward = false;
 function switches(id, labels, value, set) {
   const group = $(id);
   if (!group.children.length) {
@@ -183,8 +183,15 @@ function farmViews() {
   const seasonImage=$('#season-still'), rigImage=$('#device-still');
   seasonImage.alt=[s.name,t(...seasonNames[season]),crop==='Crops'?t('Crops','作物'):t('Pasture','牧草')].join(' · ');
   seasonImage.src='platform/images/'+s.id+'_'+view+'.jpg';
-  rigImage.alt=[s.name,t(...equipmentNames[robot]),t(...cameraNames[sensor])].join(' · ');
-  rigImage.src='platform/rigs/'+s.id+'_'+robot+'_'+sensor+(sensor.endsWith('range')?'.png':'.jpg');
+  const assembled = sensor === 'hardware';
+  const direction = $('#sensor-direction');
+  direction.hidden = assembled;
+  $('#range-scale').hidden = sensor !== 'rgbd_range';
+  direction.textContent = downward ? t('Show front view','切到前视') : t('Show downward view','切到俯视');
+  const camera = downward ? sensor.replace('rgbd','ground') : sensor;
+  const angle = assembled ? '' : downward ? t('Downward','俯视') : t('Front','前视');
+  rigImage.alt=[s.name,t(...equipmentNames[robot]),angle,t(...cameraNames[sensor])].filter(Boolean).join(' · ');
+  rigImage.src='platform/rigs/'+s.id+'_'+robot+'_'+camera+(sensor.endsWith('range')?'.png':'.jpg');
   for(const el of $$('.platform-link')) {
     const {site,anchor,view:preferred} = el.dataset;
     const params = new URLSearchParams({lang,site:site||s.id});
@@ -202,6 +209,7 @@ function farmViews() {
     el.href='library.html?'+params;
   }
 }
+$('#sensor-direction').onclick=()=>{downward=!downward;farmViews();};
 $('#swap-crop').onclick=()=>{crop=crop==='Crops'?'Meadow':'Crops';farmViews();};
 
 function describeSite() {
@@ -280,6 +288,57 @@ function chapterMenu() {
   }
 }
 
+// One image sheet per patrol and camera mode. Each row is a synchronised
+// sample. Each marker stores centre x/y and diameter in %, then median depth (m).
+const moments = [
+  {seconds:14.4, animal:['Sheep','羊'], spring:[[73.05,36.11,16.41,6.8],[37.63,80.79,7.03,27.2]], summer:[[72.27,36.11,16.93,6.8],[37.24,80.09,7.29,27.2]]},
+  {seconds:32.0, animal:['Cow','牛'], spring:[[51.56,38.89,21.88,7.9],[49.35,51.62,9.64,25.6]], summer:[[45.57,33.8,23.44,7.3],[48.83,52.31,9.64,25.6]]},
+  {seconds:67.2, animal:['Cow','牛'], spring:[[54.69,37.96,16.67,5.8],[93.88,12.5,9.38,22.5]], summer:[[53.26,37.5,15.62,6.3],[93.1,11.81,9.11,22.5]]},
+  {seconds:92.8, animal:['Sheep','羊'], spring:[[81.12,47.45,17.97,5.6],[22.4,50.93,7.29,26.8]], summer:[[50.26,50.23,11.2,7.7],[21.88,50,6.77,26.8]]}
+];
+let patrol = 'spring', viewMode = 'rgb', momentIndex = 1;
+for (const button of $$('#pair-weather button')) {
+  button.onclick = () => { patrol = button.dataset.run; showPair(); };
+}
+for (const button of $$('#pair-mode button')) {
+  button.onclick = () => { viewMode = button.dataset.mode; showPair(); };
+}
+moments.forEach((moment, i) => {
+  const button = document.createElement('button');
+  button.innerHTML = '<span>' + moment.seconds.toFixed(1) + ' s</span><small></small>';
+  button.onclick = () => { momentIndex = i; showPair(); };
+  $('#pair-times').append(button);
+});
+function showPair() {
+  const moment = moments[momentIndex];
+  for (const button of $$('#pair-weather button')) {
+    button.setAttribute('aria-pressed', button.dataset.run === patrol);
+  }
+  for (const button of $$('#pair-mode button')) {
+    button.setAttribute('aria-pressed', button.dataset.mode === viewMode);
+  }
+  $$('#pair-times button').forEach((button, i) => {
+    button.setAttribute('aria-pressed', i === momentIndex);
+    button.querySelector('small').textContent = t(...moments[i].animal);
+  });
+  const sheet = 'assets/patrol/' + patrol + '-' + viewMode + '.webp';
+  $$('.pair-views figure').forEach((figure, i) => {
+    const [x, y, width, depth] = moment[patrol][i];
+    const image = figure.querySelector('img');
+    if (image.getAttribute('src') !== sheet) image.src = sheet;
+    image.style.transform = 'translate(' + (-50 * i) + '%, ' + (-25 * momentIndex) + '%)';
+    image.alt = [t(...moment.animal), moment.seconds.toFixed(1) + ' s',
+      $('#pair-weather [aria-pressed=true]').textContent, $('#pair-mode [aria-pressed=true]').textContent].join(' · ');
+    const ring = figure.querySelector('.focus-ring');
+    ring.style.left = x + '%';
+    ring.style.top = y + '%';
+    ring.style.width = width + '%';
+    figure.querySelector('.reading').textContent = depth.toFixed(1) + ' m';
+    figure.querySelector('.legend').hidden = viewMode !== 'depth';
+  });
+  $('#pair-site').href = 'platform.html?lang=' + t('en','zh') + '&site=vistaplot12_bng';
+}
+
 const lightbox = $('#lightbox');
 const visiblePictures = () => pictures.filter(p => category === 'all' || p[1] === category);
 function showPicture(i) {
@@ -347,6 +406,7 @@ function translate() {
   displayWeather();
   describeSite();
   chapterMenu();
+  showPair();
   renderGallery();
   updateNav();
 }

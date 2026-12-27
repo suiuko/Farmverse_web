@@ -1,4 +1,4 @@
-"""Build the public web catalog from the verified farm and sensor ZIP releases.
+"""Build the public web catalog from the verified farm and sensor archives.
 
 Usage: python tools/build_library.py PATH_TO_ZIPS
 Requires Python 3.11+, numpy and usd-core. No farm source checkout is required.
@@ -116,7 +116,7 @@ def main(folder):
     with tempfile.TemporaryDirectory() as tmp:
         directory = Path(tmp)
         for key, meta in archives.items():
-            name = meta['url'].split('/')[-1]
+            name = meta['name']
             archive = folder / name
             with archive.open('rb') as f:
                 if hashlib.file_digest(f, 'sha256').hexdigest() != meta['sha256']:
@@ -161,14 +161,13 @@ def main(folder):
             site = next(k for k in sites if path.stem.startswith(k + '_'))
             images.append([site, kind, path.name[len(site)+1:]])
     catalog = dict(version=registry['version'], sites=sites, models=models, images=images,
-                   archives=archives, files=files)
+                   files=files)
     (OUT / 'index.js').write_text('const FarmLibrary=' + js(catalog) + ';\n', encoding='utf-8')
     with (OUT / 'files.csv').open('w', newline='', encoding='utf-8-sig') as stream:
         writer = csv.writer(stream, lineterminator='\n')
-        writer.writerow(['archive', 'relative_path', 'bytes', 'url'])
+        writer.writerow(['archive', 'relative_path', 'bytes'])
         for key, path, size in files:
-            url = archives[key]['url']
-            writer.writerow([url.split('/')[-1], path, size, url])
+            writer.writerow([archives[key]['name'], path, size])
     print(len(sites), 'sites,', len(models), 'models,', len(images), 'images,', len(files), 'files')
 
 

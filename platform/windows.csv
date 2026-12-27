@@ -1,14 +1,14 @@
 ﻿site,name,width_m,height_m,origin_e,origin_n,origin_odn,grass_m2,buildings,roads,barriers,openings,ukfields,osm_landuse,archive,sha256
-arborfield,Arborfield,896,768,475031.5,168175.5,45.26499938964844,197236,33,32,15,7,11,12,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-arborfield.zip,fecafb8aeca610cb1af649c98737859688cead49159c5b63ca612d012a6daa1c
-askham,Askham Bryan,896,768,454873.5,447412.5,36.04899978637695,316253,73,80,39,16,18,15,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-askham.zip,4d01a2ddf17e579ca46583e3964d8ab5e8f5f6b716a51842d2c8b2b32cb646a5
-cockle_park,Cockle Park,928,720,419872.5,591480.5,80.93000030517578,237763,33,15,8,0,11,9,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-cockle_park.zip,d08ef5c7337f71c8ecc7df97a617c6064e22de8f9f0f3bf4006a7eb8de3ef9bb
-coombeshead,West Coombeshead,896,768,234871.5,73788.5,163.10699462890625,474785,17,20,1,0,12,0,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-coombeshead.zip,724d843e4cc644aabb6c8fee822fc70cd8d1543a278d1db5533a038cb796513f
-harper,Harper Adams,896,768,370772.5,320384.5,63.74599838256836,222126,47,48,3,1,17,7,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-harper.zip,f58b6f0fdef116dfca5371aa3695a56c7f2051ae551c830e21dceaa88dc69000
-lower_farm,Lower Farm,896,768,406932.5,200251.5,98.2800064086914,436447,29,53,82,15,17,5,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-lower_farm.zip,d1b01848c2e2a756e529c7eda67f6cbb1302844353fbbaf88b296a500fb7d4ec
-nafferton,Nafferton,896,768,406423.5,565683.5,113.12000274658203,421121,15,35,2,0,15,17,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-nafferton.zip,edebf850af7a63669988579bae8f20cd0e9c6ebc8bef191c91e1136d40d2cc67
-north_wyke,North Wyke,1104,960,265984.5,98136.5,185.01300048828125,620606,25,24,0,0,17,0,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-north_wyke.zip,7242f6c6d00bbe5b364acb79690af5c5c4969737326d8a2d944a62b40a6392ae
-rothamsted,Rothamsted,1024,800,512183.5,213613.5,129.58399963378906,148203,32,51,34,3,19,23,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-rothamsted.zip,7e8fd86f6a6eb5d05cdcde155e13b403e9287734974a2ae7dba819b8bcd583c3
-sutton,Sutton,896,768,450554.5,327052.5,37.774173736572266,133409,26,33,14,2,9,4,https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-sutton.zip,cb540ad846e3df8d7ffe27d00c4b356016e82baa2d61e6d7ee307f2849b0ef89
+arborfield,Arborfield,896,768,475031.5,168175.5,45.26499938964844,197236,33,32,15,7,11,12,FarmVerse-arborfield.zip,fecafb8aeca610cb1af649c98737859688cead49159c5b63ca612d012a6daa1c
+askham,Askham Bryan,896,768,454873.5,447412.5,36.04899978637695,316253,73,80,39,16,18,15,FarmVerse-askham.zip,4d01a2ddf17e579ca46583e3964d8ab5e8f5f6b716a51842d2c8b2b32cb646a5
+cockle_park,Cockle Park,928,720,419872.5,591480.5,80.93000030517578,237763,33,15,8,0,11,9,FarmVerse-cockle_park.zip,d08ef5c7337f71c8ecc7df97a617c6064e22de8f9f0f3bf4006a7eb8de3ef9bb
+coombeshead,West Coombeshead,896,768,234871.5,73788.5,163.10699462890625,474785,17,20,1,0,12,0,FarmVerse-coombeshead.zip,724d843e4cc644aabb6c8fee822fc70cd8d1543a278d1db5533a038cb796513f
+harper,Harper Adams,896,768,370772.5,320384.5,63.74599838256836,222126,47,48,3,1,17,7,FarmVerse-harper.zip,f58b6f0fdef116dfca5371aa3695a56c7f2051ae551c830e21dceaa88dc69000
+lower_farm,Lower Farm,896,768,406932.5,200251.5,98.2800064086914,436447,29,53,82,15,17,5,FarmVerse-lower_farm.zip,d1b01848c2e2a756e529c7eda67f6cbb1302844353fbbaf88b296a500fb7d4ec
+nafferton,Nafferton,896,768,406423.5,565683.5,113.12000274658203,421121,15,35,2,0,15,17,FarmVerse-nafferton.zip,edebf850af7a63669988579bae8f20cd0e9c6ebc8bef191c91e1136d40d2cc67
+north_wyke,North Wyke,1104,960,265984.5,98136.5,185.01300048828125,620606,25,24,0,0,17,0,FarmVerse-north_wyke.zip,7242f6c6d00bbe5b364acb79690af5c5c4969737326d8a2d944a62b40a6392ae
+rothamsted,Rothamsted,1024,800,512183.5,213613.5,129.58399963378906,148203,32,51,34,3,19,23,FarmVerse-rothamsted.zip,7e8fd86f6a6eb5d05cdcde155e13b403e9287734974a2ae7dba819b8bcd583c3
+sutton,Sutton,896,768,450554.5,327052.5,37.774173736572266,133409,26,33,14,2,9,4,FarmVerse-sutton.zip,cb540ad846e3df8d7ffe27d00c4b356016e82baa2d61e6d7ee307f2849b0ef89
 boat_field,Boat Field · Colchester,512,416,600382.5,226714.5,23.940000534057617,88832,,,,,,,,
 bowland_bng,Bowland,240,240,360510.5,453240.5,241.07899475097656,57600,,,,,,,,
 broadbalk,"Rothamsted · Broadbalk, Harpenden",384,224,512263.5,213565.5,129.26199340820312,10771,,,,,,,,

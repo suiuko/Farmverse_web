@@ -1,4 +1,4 @@
-const {sites, archives, models, images, files} = FarmLibrary;
+const {sites, models, images, files} = FarmLibrary;
 const get = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
 const zh = (query.get('lang') || navigator.language).toLowerCase().startsWith('zh');
@@ -19,12 +19,6 @@ function options(id, names, selected) {
   const select = get(id);
   select.replaceChildren(...Object.entries(names).map(([key, label]) => new Option(label,key)));
   if (selected && Object.hasOwn(names,selected)) select.value = selected;
-}
-function download(link, key) {
-  const pack = archives[key];
-  link.href = pack.url;
-  link.textContent = 'ZIP ↓ ' + size(pack.bytes);
-  link.title = pack.url.split('/').pop();
 }
 const names = Object.fromEntries(Object.entries(sites).map(([id,s])=>[id, s.name]));
 const siteName = key => key==='sensors' ? 'RGB-D + IMU' : names[key];
@@ -85,9 +79,8 @@ function selectModel(model) {
   get('source').href = model.source;
   text('source',(bark?t('Bark · ','树皮 · '):'') + new URL(model.source).hostname.replace('www.','')+' ↗');
   get('fallback').alt = modelName(model);
-  text('locations', t('Included in '+model.sites.length+' farm packs','包含此模型的场景包，共 '+model.sites.length+' 处'));
+  text('locations', t('Farm scenes · '+model.sites.length,'所在农场 · '+model.sites.length+' 处'));
   options('farm',Object.fromEntries(model.sites.map(s=>[s,names[s]])),site);
-  download(get('package'),get('farm').value);
   for (const el of get('tiles').children) el.setAttribute('aria-pressed', el.dataset.model===model.id);
   save({model:model.id});
   viewer ??= createModelViewer(get('model'));
@@ -95,7 +88,7 @@ function selectModel(model) {
 }
 get('farm').onchange = () => {
   site = get('farm').value;
-  save({site}); header(); download(get('package'),site);
+  save({site}); header();
 };
 function drawModels() {
   subset = models.filter(m=>groupKey==='all' || group(m)===groupKey);
@@ -222,15 +215,14 @@ function listFiles(page=0) {
   const rows=files.filter(([key,path])=>(archive==='all'||archive===key)&&(format==='all'||suffix(path)===format)
       && (key+' '+path+' '+siteName(key)).toLowerCase().includes(q));
   const limit=20;
-  text('file-count',number(rows.length)+t(' files · Uncompressed sizes on the left. Links download the full ZIP.',' 个文件 · 文件名旁显示解压后大小，下载链接指向完整 ZIP。'));
+  text('file-count',number(rows.length)+t(' files · Preview only',' 个文件 · 仅供预览'));
   get('matches').replaceChildren(...rows.slice(filePage*limit,(filePage+1)*limit).map(([key,path,bytes])=>{
     const r=document.createElement('div');
     r.className='result';
-    r.innerHTML='<strong></strong><code></code><small></small><a class="link"></a>';
+    r.innerHTML='<strong></strong><code></code><small></small>';
     r.children[0].textContent=siteName(key);
     r.children[1].textContent=path;
     r.children[2].textContent=size(bytes);
-    download(r.lastElementChild,key);
     return r;
   }));
   if (!rows.length) get('matches').innerHTML='<p class="empty">'+t('No matching files. Try clearing the filters.','没有匹配的文件，请调整筛选条件。')+'</p>';
