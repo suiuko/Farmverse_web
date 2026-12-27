@@ -2,10 +2,10 @@
   "arborfield": {
     "site": "arborfield",
     "name": "FarmVerse-arborfield.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-arborfield.zip",
-    "sha256": "f8fba0516ac769613b5c66f24b655b5fceed39371e00921df6def6a089355cf3",
-    "bytes": 57491110,
-    "files": 91,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-arborfield.zip",
+    "sha256": "fecafb8aeca610cb1af649c98737859688cead49159c5b63ca612d012a6daa1c",
+    "bytes": 95734313,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -16,10 +16,10 @@
   "askham": {
     "site": "askham",
     "name": "FarmVerse-askham.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-askham.zip",
-    "sha256": "ced0dad4f2e6f2cc4ea9d70801e8cfb02c9d5dfcc0fec08bad3bdc5ead1a14c9",
-    "bytes": 58080201,
-    "files": 91,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-askham.zip",
+    "sha256": "4d01a2ddf17e579ca46583e3964d8ab5e8f5f6b716a51842d2c8b2b32cb646a5",
+    "bytes": 98177986,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -30,10 +30,10 @@
   "cockle_park": {
     "site": "cockle_park",
     "name": "FarmVerse-cockle_park.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-cockle_park.zip",
-    "sha256": "250a2d646debfbbef651fba650feeace935c0d7c6e080fc082183df479f94068",
-    "bytes": 78475494,
-    "files": 90,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-cockle_park.zip",
+    "sha256": "d08ef5c7337f71c8ecc7df97a617c6064e22de8f9f0f3bf4006a7eb8de3ef9bb",
+    "bytes": 92235637,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -44,10 +44,10 @@
   "coombeshead": {
     "site": "coombeshead",
     "name": "FarmVerse-coombeshead.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-coombeshead.zip",
-    "sha256": "09ee64dafcdc609332363d2083b3ea78dd4e8f163865a44e9264be35ab842645",
-    "bytes": 56021753,
-    "files": 84,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-coombeshead.zip",
+    "sha256": "724d843e4cc644aabb6c8fee822fc70cd8d1543a278d1db5533a038cb796513f",
+    "bytes": 94821070,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -58,10 +58,10 @@
   "harper": {
     "site": "harper",
     "name": "FarmVerse-harper.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-harper.zip",
-    "sha256": "db7fe7c1112c0b5f6e6e425d393ee0c9196cb544daebe204a7f2c82eadab7d1e",
-    "bytes": 55418486,
-    "files": 84,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-harper.zip",
+    "sha256": "f58b6f0fdef116dfca5371aa3695a56c7f2051ae551c830e21dceaa88dc69000",
+    "bytes": 96542762,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -72,10 +72,10 @@
   "lower_farm": {
     "site": "lower_farm",
     "name": "FarmVerse-lower_farm.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-lower_farm.zip",
-    "sha256": "e7745b6a414bd70d3d5b75e5d51404e180e0f51d56f623d59063db5c3d67511c",
-    "bytes": 58414080,
-    "files": 91,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-lower_farm.zip",
+    "sha256": "d1b01848c2e2a756e529c7eda67f6cbb1302844353fbbaf88b296a500fb7d4ec",
+    "bytes": 97842549,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -86,10 +86,10 @@
   "nafferton": {
     "site": "nafferton",
     "name": "FarmVerse-nafferton.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-nafferton.zip",
-    "sha256": "0af7fb5006cdd9801366741d8f57acef0f6055fddc90c52b95d79a5a016758f4",
-    "bytes": 55282269,
-    "files": 84,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-nafferton.zip",
+    "sha256": "edebf850af7a63669988579bae8f20cd0e9c6ebc8bef191c91e1136d40d2cc67",
+    "bytes": 93310105,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -100,10 +100,10 @@
   "north_wyke": {
     "site": "north_wyke",
     "name": "FarmVerse-north_wyke.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-north_wyke.zip",
-    "sha256": "56065deeab0ac77a13b1f89050756d0873790b5c5d5ccd22c3f8ee9a8f65a350",
-    "bytes": 98206009,
-    "files": 84,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-north_wyke.zip",
+    "sha256": "7242f6c6d00bbe5b364acb79690af5c5c4969737326d8a2d944a62b40a6392ae",
+    "bytes": 113976589,
+    "files": 109,
     "seasons": [
       "spring",
       "summer",
@@ -114,10 +114,10 @@
   "rothamsted": {
     "site": "rothamsted",
     "name": "FarmVerse-rothamsted.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-rothamsted.zip",
-    "sha256": "ee62594aaa8b32f8476088585d6758d3495925bbd170abad22296552f66b25c2",
-    "bytes": 68808753,
-    "files": 91,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-rothamsted.zip",
+    "sha256": "7e8fd86f6a6eb5d05cdcde155e13b403e9287734974a2ae7dba819b8bcd583c3",
+    "bytes": 101863618,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",
@@ -128,10 +128,10 @@
   "sutton": {
     "site": "sutton",
     "name": "FarmVerse-sutton.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-sutton.zip",
-    "sha256": "cb14d7dac9007e87aad5251c659cc0aa59ffb7b140233cb7e562fa511a492e9a",
-    "bytes": 56180529,
-    "files": 84,
+    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v3/FarmVerse-sutton.zip",
+    "sha256": "cb540ad846e3df8d7ffe27d00c4b356016e82baa2d61e6d7ee307f2849b0ef89",
+    "bytes": 91794246,
+    "files": 108,
     "seasons": [
       "spring",
       "summer",

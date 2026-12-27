@@ -4,12 +4,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Rothamsted",
     "county": "Hertfordshire",
     "size": [
-      704,
-      448
+      1024,
+      800
     ],
     "altitude": [
-      121.3,
-      131.3
+      113.2,
+      132.6
     ],
     "location": [
       51.80991,
@@ -55,12 +55,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Nafferton Farm",
     "county": "Northumberland",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      101.7,
-      119.2
+      87.5,
+      125.3
     ],
     "location": [
       54.98571,
@@ -72,12 +72,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "West Coombeshead",
     "county": "Cornwall",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      146.1,
-      179.6
+      123.5,
+      187.9
     ],
     "location": [
       50.54049,
@@ -89,12 +89,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Arborfield Hall Farm",
     "county": "Berkshire",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      39.9,
-      48.8
+      38.8,
+      50.3
     ],
     "location": [
       51.40765,
@@ -106,12 +106,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "University of Nottingham Dairy Centre",
     "county": "Nottinghamshire",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      33.3,
-      42.7
+      32.7,
+      45.2
     ],
     "location": [
       52.83862,
@@ -123,11 +123,11 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Harper Adams Dairy Unit",
     "county": "Shropshire",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      60.6,
+      59.1,
       67.7
     ],
     "location": [
@@ -140,12 +140,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Askham Bryan Dairy Unit",
     "county": "North Yorkshire",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      28.5,
-      38.2
+      25.9,
+      43.6
     ],
     "location": [
       53.91996,
@@ -157,12 +157,12 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Lower Farm, Harnhill",
     "county": "Gloucestershire",
     "size": [
-      416,
-      352
+      896,
+      768
     ],
     "altitude": [
-      95.1,
-      105.4
+      93.6,
+      108.0
     ],
     "location": [
       51.70097,

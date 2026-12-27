@@ -1,722 +1,6242 @@
 [
   {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        40.0,
+        116.0,
+        5.560001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.432,
+      0.11
+    ],
     "site": "arborfield",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 49.2,
-    "valid_depth": 0.68388
+    "rgb_std": 44.37,
+    "valid_depth": 0.81408
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        40.0,
+        116.0,
+        5.560001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
     "site": "arborfield",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 40.87,
-    "valid_depth": 0.68388
+    "rgb_std": 44.34,
+    "valid_depth": 0.81408
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        40.0,
+        116.0,
+        5.560001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.055,
+      0.04
+    ],
     "site": "arborfield",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.39,
-    "valid_depth": 0.68392
+    "rgb_std": 31.5,
+    "valid_depth": 0.81408
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        40.0,
+        116.0,
+        5.560001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.457,
+      0.13
+    ],
     "site": "arborfield",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.08,
-    "valid_depth": 0.68388
+    "rgb_std": 28.26,
+    "valid_depth": 0.797
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        149.517207,
+        -21.658979,
+        66.000925,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
     "site": "arborfield",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 38.72,
-    "valid_depth": 0.9518
-  },
-  {
-    "site": "arborfield",
-    "scene": "Open.usda",
-    "camera": "Overview",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 32.56,
-    "valid_depth": 0.34725
-  },
-  {
-    "site": "arborfield",
-    "scene": "Open.usda",
-    "camera": "Bot_000/Base/Camera",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 65.44,
-    "valid_depth": 0.72336
-  },
-  {
-    "site": "arborfield",
-    "scene": "Open.usda",
-    "camera": "Pasture",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 46.56,
-    "valid_depth": 0.65946
-  },
-  {
-    "site": "askham",
-    "scene": "twin_spring.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 47.85,
-    "valid_depth": 0.74239
-  },
-  {
-    "site": "askham",
-    "scene": "Open.usda",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 41.42,
-    "valid_depth": 0.74239
-  },
-  {
-    "site": "askham",
-    "scene": "twin_autumn.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 34.58,
-    "valid_depth": 0.7424
-  },
-  {
-    "site": "askham",
-    "scene": "twin_winter.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 28.16,
-    "valid_depth": 0.74239
-  },
-  {
-    "site": "askham",
-    "scene": "Open.usda",
-    "camera": "Yard",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 43.59,
-    "valid_depth": 0.99249
-  },
-  {
-    "site": "askham",
-    "scene": "Open.usda",
-    "camera": "Overview",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 28.63,
-    "valid_depth": 0.34957
-  },
-  {
-    "site": "askham",
-    "scene": "Open.usda",
-    "camera": "Bot_000/Base/Camera",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 63.15,
-    "valid_depth": 0.76589
-  },
-  {
-    "site": "askham",
-    "scene": "Open.usda",
-    "camera": "Pasture",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 47.28,
-    "valid_depth": 0.65526
-  },
-  {
-    "site": "cockle_park",
-    "scene": "twin_spring.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 47.53,
-    "valid_depth": 0.78565
-  },
-  {
-    "site": "cockle_park",
-    "scene": "Open.usda",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 43.51,
-    "valid_depth": 0.78568
-  },
-  {
-    "site": "cockle_park",
-    "scene": "twin_autumn.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 33.07,
-    "valid_depth": 0.78565
-  },
-  {
-    "site": "cockle_park",
-    "scene": "twin_winter.usd",
-    "camera": "Meadow",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 28.85,
-    "valid_depth": 0.78565
-  },
-  {
-    "site": "cockle_park",
-    "scene": "Open.usda",
-    "camera": "Yard",
-    "width": 1024,
-    "height": 576,
-    "rgb_std": 35.44,
+    "rgb_std": 39.99,
     "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
+    "site": "arborfield",
+    "scene": "twin_summer.usd",
+    "camera": "Overview",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 33.67,
+    "valid_depth": 0.34864
+  },
+  {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        56.24,
+        135.0,
+        -1.617723,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
+    "site": "arborfield",
+    "scene": "twin_summer.usd",
+    "camera": "Bot_000/Base/Camera",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 59.28,
+    "valid_depth": 0.7288
+  },
+  {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        -0.0,
+        0.0
+      ],
+      [
+        0.12791,
+        0.170547,
+        0.977012,
+        0.0
+      ],
+      [
+        -0.586207,
+        -0.78161,
+        0.213184,
+        0.0
+      ],
+      [
+        49.0,
+        125.0,
+        1.513,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
+    "site": "arborfield",
+    "scene": "twin_summer.usd",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.08,
+    "valid_depth": 0.77521
+  },
+  {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        127.517207,
+        4.341021,
+        22.000925,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
+    "site": "arborfield",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.05,
+    "valid_depth": 0.951
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        0.728628,
+        0.68491,
+        0.0,
+        0.0
+      ],
+      [
+        -0.117976,
+        0.125506,
+        0.985053,
+        0.0
+      ],
+      [
+        0.674673,
+        -0.717737,
+        0.17225,
+        0.0
+      ],
+      [
+        281.965555,
+        -105.926903,
+        3.451899,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.432,
+      0.11
+    ],
+    "site": "arborfield",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 59.06,
+    "valid_depth": 0.76165
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        0.728628,
+        0.68491,
+        0.0,
+        0.0
+      ],
+      [
+        -0.117976,
+        0.125506,
+        0.985053,
+        0.0
+      ],
+      [
+        0.674673,
+        -0.717737,
+        0.17225,
+        0.0
+      ],
+      [
+        281.965555,
+        -105.926903,
+        3.451899,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.946,
+      1.0
+    ],
+    "site": "arborfield",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 63.35,
+    "valid_depth": 0.76165
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        0.728628,
+        0.68491,
+        0.0,
+        0.0
+      ],
+      [
+        -0.117976,
+        0.125506,
+        0.985053,
+        0.0
+      ],
+      [
+        0.674673,
+        -0.717737,
+        0.17225,
+        0.0
+      ],
+      [
+        281.965555,
+        -105.926903,
+        3.451899,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.055,
+      0.04
+    ],
+    "site": "arborfield",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 42.68,
+    "valid_depth": 0.76165
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        0.728628,
+        0.68491,
+        0.0,
+        0.0
+      ],
+      [
+        -0.117976,
+        0.125506,
+        0.985053,
+        0.0
+      ],
+      [
+        0.674673,
+        -0.717737,
+        0.17225,
+        0.0
+      ],
+      [
+        281.965555,
+        -105.926903,
+        3.451899,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.457,
+      0.13
+    ],
+    "site": "arborfield",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.71,
+    "valid_depth": 0.74915
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -156.0,
+        75.0,
+        5.229,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.828,
+      0.11
+    ],
+    "site": "askham",
+    "scene": "twin_spring.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.11,
+    "valid_depth": 0.77941
+  },
+  {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -156.0,
+        75.0,
+        5.229,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 42.13,
+    "valid_depth": 0.77944
+  },
+  {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -156.0,
+        75.0,
+        5.229,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.499,
+      0.04
+    ],
+    "site": "askham",
+    "scene": "twin_autumn.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 33.16,
+    "valid_depth": 0.7794
+  },
+  {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -156.0,
+        75.0,
+        5.229,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.624,
+      0.13
+    ],
+    "site": "askham",
+    "scene": "twin_winter.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.17,
+    "valid_depth": 0.77042
+  },
+  {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        71.640104,
+        -79.66356,
+        65.314706,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Yard",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 42.45,
+    "valid_depth": 1.0
+  },
+  {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Overview",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 30.16,
+    "valid_depth": 0.34837
+  },
+  {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        -139.76,
+        94.0,
+        -1.948725,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Bot_000/Base/Camera",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.14,
+    "valid_depth": 0.76867
+  },
+  {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.09741,
+        0.12988,
+        0.986733,
+        0.0
+      ],
+      [
+        -0.59204,
+        -0.789387,
+        0.162351,
+        0.0
+      ],
+      [
+        -147.0,
+        84.0,
+        0.456001,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.3,
+    "valid_depth": 0.68311
+  },
+  {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        49.640104,
+        -53.66356,
+        21.314706,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.14,
+    "valid_depth": 0.92814
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143919,
+        -0.03598,
+        0.988935,
+        0.0
+      ],
+      [
+        -0.959408,
+        0.239852,
+        0.148349,
+        0.0
+      ],
+      [
+        30.0,
+        -324.0,
+        -5.829999,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.828,
+      0.11
+    ],
+    "site": "askham",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 67.9,
+    "valid_depth": 0.67361
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143919,
+        -0.03598,
+        0.988935,
+        0.0
+      ],
+      [
+        -0.959408,
+        0.239852,
+        0.148349,
+        0.0
+      ],
+      [
+        30.0,
+        -324.0,
+        -5.829999,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.258,
+      1.0
+    ],
+    "site": "askham",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 70.49,
+    "valid_depth": 0.67593
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143919,
+        -0.03598,
+        0.988935,
+        0.0
+      ],
+      [
+        -0.959408,
+        0.239852,
+        0.148349,
+        0.0
+      ],
+      [
+        30.0,
+        -324.0,
+        -5.829999,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.499,
+      0.04
+    ],
+    "site": "askham",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 59.02,
+    "valid_depth": 0.67365
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143919,
+        -0.03598,
+        0.988935,
+        0.0
+      ],
+      [
+        -0.959408,
+        0.239852,
+        0.148349,
+        0.0
+      ],
+      [
+        30.0,
+        -324.0,
+        -5.829999,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.624,
+      0.13
+    ],
+    "site": "askham",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.55,
+    "valid_depth": 0.67361
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        31.0,
+        -203.0,
+        14.389999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      124.513,
+      0.11
+    ],
     "site": "cockle_park",
-    "scene": "Open.usda",
-    "camera": "Overview",
+    "scene": "twin_spring.usd",
+    "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.66,
-    "valid_depth": 0.33785
+    "rgb_std": 46.13,
+    "valid_depth": 0.78561
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        31.0,
+        -203.0,
+        14.389999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
     "site": "cockle_park",
-    "scene": "Open.usda",
-    "camera": "Bot_000/Base/Camera",
+    "scene": "twin_summer.usd",
+    "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 60.74,
-    "valid_depth": 0.84235
+    "rgb_std": 44.04,
+    "valid_depth": 0.78563
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        31.0,
+        -203.0,
+        14.389999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.238,
+      0.04
+    ],
     "site": "cockle_park",
-    "scene": "Open.usda",
+    "scene": "twin_autumn.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 32.62,
+    "valid_depth": 0.78561
+  },
+  {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        31.0,
+        -203.0,
+        14.389999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.699,
+      0.13
+    ],
+    "site": "cockle_park",
+    "scene": "twin_winter.usd",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.63,
+    "valid_depth": 0.77306
+  },
+  {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        418.101507,
+        -283.469302,
+        75.841228,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
+    "camera": "Yard",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 38.26,
+    "valid_depth": 1.0
+  },
+  {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.9585,
+        0.285092,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.234235,
+        0.787514,
+        0.570049,
+        0.0
+      ],
+      [
+        0.162516,
+        -0.546392,
+        0.821611,
+        0.0
+      ],
+      [
+        167.04,
+        -561.6,
+        844.48,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
+    "camera": "Overview",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 30.72,
+    "valid_depth": 0.33793
+  },
+  {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        47.24,
+        -184.0,
+        7.212275,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
+    "camera": "Bot_000/Base/Camera",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 60.39,
+    "valid_depth": 0.84023
+  },
+  {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.133377,
+        0.177836,
+        0.974979,
+        0.0
+      ],
+      [
+        -0.584988,
+        -0.779983,
+        0.222296,
+        0.0
+      ],
+      [
+        40.0,
+        -194.0,
+        10.470001,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 46.71,
-    "valid_depth": 0.72991
+    "rgb_std": 47.0,
+    "valid_depth": 0.73005
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        396.101507,
+        -257.469302,
+        31.841228,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 49.45,
+    "valid_depth": 0.95295
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        0.997054,
+        0.076697,
+        0.0,
+        0.0
+      ],
+      [
+        -0.013461,
+        0.174999,
+        0.984477,
+        0.0
+      ],
+      [
+        0.075506,
+        -0.981577,
+        0.175516,
+        0.0
+      ],
+      [
+        -187.999999,
+        -36.324555,
+        3.853237,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      124.513,
+      0.11
+    ],
+    "site": "cockle_park",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.9,
+    "valid_depth": 0.71675
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        0.997054,
+        0.076697,
+        0.0,
+        0.0
+      ],
+      [
+        -0.013461,
+        0.174999,
+        0.984477,
+        0.0
+      ],
+      [
+        0.075506,
+        -0.981577,
+        0.175516,
+        0.0
+      ],
+      [
+        -187.999999,
+        -36.324555,
+        3.853237,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.477,
+      1.0
+    ],
+    "site": "cockle_park",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 60.93,
+    "valid_depth": 0.71748
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        0.997054,
+        0.076697,
+        0.0,
+        0.0
+      ],
+      [
+        -0.013461,
+        0.174999,
+        0.984477,
+        0.0
+      ],
+      [
+        0.075506,
+        -0.981577,
+        0.175516,
+        0.0
+      ],
+      [
+        -187.999999,
+        -36.324555,
+        3.853237,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.238,
+      0.04
+    ],
+    "site": "cockle_park",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 49.26,
+    "valid_depth": 0.71676
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        0.997054,
+        0.076697,
+        0.0,
+        0.0
+      ],
+      [
+        -0.013461,
+        0.174999,
+        0.984477,
+        0.0
+      ],
+      [
+        0.075506,
+        -0.981577,
+        0.175516,
+        0.0
+      ],
+      [
+        -187.999999,
+        -36.324555,
+        3.853237,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.699,
+      0.13
+    ],
+    "site": "cockle_park",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 37.42,
+    "valid_depth": 0.71143
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -163.0,
+        96.0,
+        20.70401,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      121.927,
+      0.11
+    ],
     "site": "coombeshead",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 48.14,
-    "valid_depth": 0.67789
+    "rgb_std": 46.16,
+    "valid_depth": 0.71039
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -163.0,
+        96.0,
+        20.70401,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
     "site": "coombeshead",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 41.14,
-    "valid_depth": 0.67916
+    "rgb_std": 41.27,
+    "valid_depth": 0.7104
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -163.0,
+        96.0,
+        20.70401,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.262,
+      0.04
+    ],
     "site": "coombeshead",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 36.09,
-    "valid_depth": 0.67939
+    "rgb_std": 35.32,
+    "valid_depth": 0.71041
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -163.0,
+        96.0,
+        20.70401,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.392,
+      0.13
+    ],
     "site": "coombeshead",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 28.34,
-    "valid_depth": 0.67781
+    "rgb_std": 29.3,
+    "valid_depth": 0.707
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        33.185518,
+        -83.465768,
+        65.713031,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
     "site": "coombeshead",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.21,
-    "valid_depth": 0.99184
+    "rgb_std": 38.09,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
     "site": "coombeshead",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 27.21,
-    "valid_depth": 0.35027
+    "rgb_std": 29.22,
+    "valid_depth": 0.3466
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        -146.76,
+        115.0,
+        13.526283,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
     "site": "coombeshead",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 63.57,
-    "valid_depth": 0.65192
+    "rgb_std": 62.33,
+    "valid_depth": 0.65577
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.102855,
+        0.137139,
+        0.985197,
+        0.0
+      ],
+      [
+        -0.591118,
+        -0.788158,
+        0.171424,
+        0.0
+      ],
+      [
+        -154.0,
+        105.0,
+        16.040009,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
     "site": "coombeshead",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.42,
-    "valid_depth": 0.60148
+    "rgb_std": 47.66,
+    "valid_depth": 0.61907
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        11.185518,
+        -57.465768,
+        21.713031,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
+    "site": "coombeshead",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.68,
+    "valid_depth": 0.97574
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        0.970142,
+        -0.242536,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.001265,
+        -0.005059,
+        0.999986,
+        0.0
+      ],
+      [
+        -0.242533,
+        -0.970129,
+        -0.005215,
+        0.0
+      ],
+      [
+        357.999998,
+        -108.999999,
+        -10.635996,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      121.927,
+      0.11
+    ],
+    "site": "coombeshead",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.88,
+    "valid_depth": 0.57094
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        0.970142,
+        -0.242536,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.001265,
+        -0.005059,
+        0.999986,
+        0.0
+      ],
+      [
+        -0.242533,
+        -0.970129,
+        -0.005215,
+        0.0
+      ],
+      [
+        357.999998,
+        -108.999999,
+        -10.635996,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.588,
+      1.0
+    ],
+    "site": "coombeshead",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 74.69,
+    "valid_depth": 0.6918
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        0.970142,
+        -0.242536,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.001265,
+        -0.005059,
+        0.999986,
+        0.0
+      ],
+      [
+        -0.242533,
+        -0.970129,
+        -0.005215,
+        0.0
+      ],
+      [
+        357.999998,
+        -108.999999,
+        -10.635996,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.262,
+      0.04
+    ],
+    "site": "coombeshead",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 59.81,
+    "valid_depth": 0.57972
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        0.970142,
+        -0.242536,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.001265,
+        -0.005059,
+        0.999986,
+        0.0
+      ],
+      [
+        -0.242533,
+        -0.970129,
+        -0.005215,
+        0.0
+      ],
+      [
+        357.999998,
+        -108.999999,
+        -10.635996,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.392,
+      0.13
+    ],
+    "site": "coombeshead",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 19.58,
+    "valid_depth": 0.57094
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        53.0,
+        -168.0,
+        9.227001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.206,
+      0.11
+    ],
     "site": "harper",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.67,
-    "valid_depth": 0.80796
+    "rgb_std": 43.84,
+    "valid_depth": 0.81774
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        53.0,
+        -168.0,
+        9.227001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
     "site": "harper",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 44.05,
-    "valid_depth": 0.80796
+    "rgb_std": 42.75,
+    "valid_depth": 0.81774
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        53.0,
+        -168.0,
+        9.227001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.743,
+      0.04
+    ],
     "site": "harper",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 34.72,
-    "valid_depth": 0.80796
+    "rgb_std": 31.03,
+    "valid_depth": 0.81774
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        53.0,
+        -168.0,
+        9.227001,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.552,
+      0.13
+    ],
     "site": "harper",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.47,
-    "valid_depth": 0.80796
+    "rgb_std": 29.0,
+    "valid_depth": 0.80062
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        67.133586,
+        -87.871903,
+        65.092855,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
     "site": "harper",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 36.57,
-    "valid_depth": 0.99532
+    "rgb_std": 34.51,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
     "site": "harper",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 26.56,
-    "valid_depth": 0.34809
+    "rgb_std": 28.8,
+    "valid_depth": 0.35003
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        69.24,
+        -149.0,
+        2.049276,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
     "site": "harper",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 65.74,
-    "valid_depth": 0.80042
+    "rgb_std": 60.2,
+    "valid_depth": 0.81477
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.087881,
+        0.117175,
+        0.989215,
+        0.0
+      ],
+      [
+        -0.593529,
+        -0.791372,
+        0.146469,
+        0.0
+      ],
+      [
+        62.0,
+        -159.0,
+        4.257999,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
     "site": "harper",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 50.24,
-    "valid_depth": 0.73541
+    "rgb_std": 47.3,
+    "valid_depth": 0.741
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        45.133586,
+        -61.871903,
+        21.092855,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
+    "site": "harper",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 41.46,
+    "valid_depth": 0.94838
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        0.956674,
+        0.291162,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.04067,
+        0.133631,
+        0.990196,
+        0.0
+      ],
+      [
+        0.288307,
+        -0.947295,
+        0.139683,
+        0.0
+      ],
+      [
+        62.37199,
+        -236.173949,
+        1.135822,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.206,
+      0.11
+    ],
+    "site": "harper",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 63.61,
+    "valid_depth": 0.7409
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        0.956674,
+        0.291162,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.04067,
+        0.133631,
+        0.990196,
+        0.0
+      ],
+      [
+        0.288307,
+        -0.947295,
+        0.139683,
+        0.0
+      ],
+      [
+        62.37199,
+        -236.173949,
+        1.135822,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.993,
+      1.0
+    ],
+    "site": "harper",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 65.2,
+    "valid_depth": 0.74104
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        0.956674,
+        0.291162,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.04067,
+        0.133631,
+        0.990196,
+        0.0
+      ],
+      [
+        0.288307,
+        -0.947295,
+        0.139683,
+        0.0
+      ],
+      [
+        62.37199,
+        -236.173949,
+        1.135822,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.743,
+      0.04
+    ],
+    "site": "harper",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 42.72,
+    "valid_depth": 0.74093
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        0.956674,
+        0.291162,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.04067,
+        0.133631,
+        0.990196,
+        0.0
+      ],
+      [
+        0.288307,
+        -0.947295,
+        0.139683,
+        0.0
+      ],
+      [
+        62.37199,
+        -236.173949,
+        1.135822,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.552,
+      0.13
+    ],
+    "site": "harper",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 38.54,
+    "valid_depth": 0.72689
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -7.0,
+        -133.0,
+        9.028999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.6,
+      0.11
+    ],
     "site": "lower_farm",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.64,
-    "valid_depth": 0.77613
+    "rgb_std": 45.01,
+    "valid_depth": 0.8048
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -7.0,
+        -133.0,
+        9.028999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
     "site": "lower_farm",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 42.29,
-    "valid_depth": 0.77613
+    "rgb_std": 42.42,
+    "valid_depth": 0.80483
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -7.0,
+        -133.0,
+        9.028999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.986,
+      0.04
+    ],
     "site": "lower_farm",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 34.5,
-    "valid_depth": 0.77613
+    "rgb_std": 33.63,
+    "valid_depth": 0.8048
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -7.0,
+        -133.0,
+        9.028999,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.478,
+      0.13
+    ],
     "site": "lower_farm",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.52,
-    "valid_depth": 0.77613
+    "rgb_std": 29.43,
+    "valid_depth": 0.79524
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        69.125125,
+        -64.685909,
+        65.196243,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
     "site": "lower_farm",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 37.71,
-    "valid_depth": 0.99974
+    "rgb_std": 38.65,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
     "site": "lower_farm",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.65,
-    "valid_depth": 0.35507
+    "rgb_std": 31.05,
+    "valid_depth": 0.35283
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        9.24,
+        -114.0,
+        1.851274,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
     "site": "lower_farm",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 63.12,
-    "valid_depth": 0.69897
+    "rgb_std": 60.15,
+    "valid_depth": 0.73225
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.107169,
+        0.142892,
+        0.983919,
+        0.0
+      ],
+      [
+        -0.590351,
+        -0.787135,
+        0.178615,
+        0.0
+      ],
+      [
+        2.0,
+        -124.0,
+        4.441002,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
     "site": "lower_farm",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.94,
-    "valid_depth": 0.70379
+    "rgb_std": 46.54,
+    "valid_depth": 0.72649
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        47.125125,
+        -38.685909,
+        21.196243,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
+    "site": "lower_farm",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 45.91,
+    "valid_depth": 0.9874
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        -0.626759,
+        -0.779213,
+        0.0,
+        0.0
+      ],
+      [
+        0.128063,
+        -0.103007,
+        0.986402,
+        0.0
+      ],
+      [
+        -0.768618,
+        0.618236,
+        0.164349,
+        0.0
+      ],
+      [
+        342.390361,
+        -192.669731,
+        -1.00359,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.6,
+      0.11
+    ],
+    "site": "lower_farm",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.95,
+    "valid_depth": 0.74375
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        -0.626759,
+        -0.779213,
+        0.0,
+        0.0
+      ],
+      [
+        0.128063,
+        -0.103007,
+        0.986402,
+        0.0
+      ],
+      [
+        -0.768618,
+        0.618236,
+        0.164349,
+        0.0
+      ],
+      [
+        342.390361,
+        -192.669731,
+        -1.00359,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.735,
+      1.0
+    ],
+    "site": "lower_farm",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 68.7,
+    "valid_depth": 0.74423
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        -0.626759,
+        -0.779213,
+        0.0,
+        0.0
+      ],
+      [
+        0.128063,
+        -0.103007,
+        0.986402,
+        0.0
+      ],
+      [
+        -0.768618,
+        0.618236,
+        0.164349,
+        0.0
+      ],
+      [
+        342.390361,
+        -192.669731,
+        -1.00359,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.986,
+      0.04
+    ],
+    "site": "lower_farm",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 43.78,
+    "valid_depth": 0.74374
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        -0.626759,
+        -0.779213,
+        0.0,
+        0.0
+      ],
+      [
+        0.128063,
+        -0.103007,
+        0.986402,
+        0.0
+      ],
+      [
+        -0.768618,
+        0.618236,
+        0.164349,
+        0.0
+      ],
+      [
+        342.390361,
+        -192.669731,
+        -1.00359,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.478,
+      0.13
+    ],
+    "site": "lower_farm",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.14,
+    "valid_depth": 0.72291
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -153.0,
+        82.0,
+        8.469994,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      124.392,
+      0.11
+    ],
     "site": "nafferton",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 48.16,
-    "valid_depth": 0.71005
+    "rgb_std": 43.96,
+    "valid_depth": 0.7543
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -153.0,
+        82.0,
+        8.469994,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
     "site": "nafferton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 40.76,
-    "valid_depth": 0.71015
+    "rgb_std": 40.09,
+    "valid_depth": 0.75441
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -153.0,
+        82.0,
+        8.469994,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.283,
+      0.04
+    ],
     "site": "nafferton",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.23,
-    "valid_depth": 0.7102
+    "rgb_std": 31.99,
+    "valid_depth": 0.7543
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -153.0,
+        82.0,
+        8.469994,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.686,
+      0.13
+    ],
     "site": "nafferton",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.26,
-    "valid_depth": 0.71005
+    "rgb_std": 29.31,
+    "valid_depth": 0.75413
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        113.729195,
+        -71.028014,
+        63.59673,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
     "site": "nafferton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 31.48,
-    "valid_depth": 0.99144
+    "rgb_std": 35.08,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
     "site": "nafferton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 27.91,
-    "valid_depth": 0.34951
+    "rgb_std": 29.24,
+    "valid_depth": 0.34962
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        -136.76,
+        101.0,
+        1.292268,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
     "site": "nafferton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 65.17,
-    "valid_depth": 0.73477
+    "rgb_std": 63.91,
+    "valid_depth": 0.73659
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        -0.0,
+        0.0
+      ],
+      [
+        0.097871,
+        0.130495,
+        0.986606,
+        0.0
+      ],
+      [
+        -0.591964,
+        -0.789285,
+        0.163119,
+        0.0
+      ],
+      [
+        -144.0,
+        91.0,
+        3.709999,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
     "site": "nafferton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.42,
-    "valid_depth": 0.62275
+    "rgb_std": 47.01,
+    "valid_depth": 0.65282
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        91.729195,
+        -45.028014,
+        19.59673,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
+    "site": "nafferton",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 41.35,
+    "valid_depth": 0.96385
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.190344,
+        -0.047586,
+        0.980563,
+        0.0
+      ],
+      [
+        -0.951286,
+        0.237822,
+        0.196202,
+        0.0
+      ],
+      [
+        -263.0,
+        306.0,
+        6.449994,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      124.392,
+      0.11
+    ],
+    "site": "nafferton",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.13,
+    "valid_depth": 0.742
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.190344,
+        -0.047586,
+        0.980563,
+        0.0
+      ],
+      [
+        -0.951286,
+        0.237822,
+        0.196202,
+        0.0
+      ],
+      [
+        -263.0,
+        306.0,
+        6.449994,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      204.612,
+      1.0
+    ],
+    "site": "nafferton",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.42,
+    "valid_depth": 0.74243
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.190344,
+        -0.047586,
+        0.980563,
+        0.0
+      ],
+      [
+        -0.951286,
+        0.237822,
+        0.196202,
+        0.0
+      ],
+      [
+        -263.0,
+        306.0,
+        6.449994,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.283,
+      0.04
+    ],
+    "site": "nafferton",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.19,
+    "valid_depth": 0.742
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.190344,
+        -0.047586,
+        0.980563,
+        0.0
+      ],
+      [
+        -0.951286,
+        0.237822,
+        0.196202,
+        0.0
+      ],
+      [
+        -263.0,
+        306.0,
+        6.449994,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.686,
+      0.13
+    ],
+    "site": "nafferton",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.94,
+    "valid_depth": 0.74152
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -387.0,
+        -344.0,
+        -23.410995,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.06,
+      0.11
+    ],
     "site": "north_wyke",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 46.52,
-    "valid_depth": 0.83751
+    "rgb_std": 44.5,
+    "valid_depth": 0.8377
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -387.0,
+        -344.0,
+        -23.410995,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
     "site": "north_wyke",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 46.86,
-    "valid_depth": 0.83751
+    "rgb_std": 47.78,
+    "valid_depth": 0.83769
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -387.0,
+        -344.0,
+        -23.410995,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.207,
+      0.04
+    ],
     "site": "north_wyke",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 32.95,
-    "valid_depth": 0.83751
+    "rgb_std": 33.5,
+    "valid_depth": 0.83769
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        -387.0,
+        -344.0,
+        -23.410995,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.409,
+      0.13
+    ],
     "site": "north_wyke",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 26.89,
-    "valid_depth": 0.83751
+    "rgb_std": 24.9,
+    "valid_depth": 0.82705
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        99.307775,
+        223.980049,
+        51.84005,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
     "site": "north_wyke",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 43.9,
-    "valid_depth": 0.98427
+    "rgb_std": 45.92,
+    "valid_depth": 0.98444
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.966543,
+        0.256506,
+        0.0,
+        0.0
+      ],
+      [
+        -0.203125,
+        0.765398,
+        0.610661,
+        0.0
+      ],
+      [
+        0.156638,
+        -0.59023,
+        0.791892,
+        0.0
+      ],
+      [
+        198.72,
+        -748.8,
+        1004.64,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
     "site": "north_wyke",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 32.45,
-    "valid_depth": 0.33597
+    "rgb_std": 33.11,
+    "valid_depth": 0.33595
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.001391,
+        -0.999949,
+        0.009996,
+        0.0
+      ],
+      [
+        0.180454,
+        0.010083,
+        0.983532,
+        0.0
+      ],
+      [
+        -0.983582,
+        0.000435,
+        0.180459,
+        0.0
+      ],
+      [
+        -370.763986,
+        -324.993071,
+        -30.58526,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
     "site": "north_wyke",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 64.75,
-    "valid_depth": 0.82505
+    "rgb_std": 64.46,
+    "valid_depth": 0.82514
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.098524,
+        0.131365,
+        0.986426,
+        0.0
+      ],
+      [
+        -0.591856,
+        -0.789141,
+        0.164207,
+        0.0
+      ],
+      [
+        -378.0,
+        -335.0,
+        -28.063004,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
     "site": "north_wyke",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 52.03,
-    "valid_depth": 0.76169
+    "rgb_std": 52.79,
+    "valid_depth": 0.76151
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        77.307775,
+        249.980049,
+        7.84005,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
+    "site": "north_wyke",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 48.78,
+    "valid_depth": 0.87098
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        0.993395,
+        -0.114744,
+        0.0,
+        0.0
+      ],
+      [
+        0.02109,
+        0.182585,
+        0.982964,
+        0.0
+      ],
+      [
+        -0.112789,
+        -0.976472,
+        0.183799,
+        0.0
+      ],
+      [
+        -179.205433,
+        425.791382,
+        -22.465867,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.06,
+      0.11
+    ],
+    "site": "north_wyke",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 61.56,
+    "valid_depth": 0.67208
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        0.993395,
+        -0.114744,
+        0.0,
+        0.0
+      ],
+      [
+        0.02109,
+        0.182585,
+        0.982964,
+        0.0
+      ],
+      [
+        -0.112789,
+        -0.976472,
+        0.183799,
+        0.0
+      ],
+      [
+        -179.205433,
+        425.791382,
+        -22.465867,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      207.417,
+      1.0
+    ],
+    "site": "north_wyke",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 58.54,
+    "valid_depth": 0.69408
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        0.993395,
+        -0.114744,
+        0.0,
+        0.0
+      ],
+      [
+        0.02109,
+        0.182585,
+        0.982964,
+        0.0
+      ],
+      [
+        -0.112789,
+        -0.976472,
+        0.183799,
+        0.0
+      ],
+      [
+        -179.205433,
+        425.791382,
+        -22.465867,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      227.207,
+      0.04
+    ],
+    "site": "north_wyke",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 53.53,
+    "valid_depth": 0.67227
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        0.993395,
+        -0.114744,
+        0.0,
+        0.0
+      ],
+      [
+        0.02109,
+        0.182585,
+        0.982964,
+        0.0
+      ],
+      [
+        -0.112789,
+        -0.976472,
+        0.183799,
+        0.0
+      ],
+      [
+        -179.205433,
+        425.791382,
+        -22.465867,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.409,
+      0.13
+    ],
+    "site": "north_wyke",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.28,
+    "valid_depth": 0.67189
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        277.0,
+        108.0,
+        2.856003,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.662,
+      0.11
+    ],
     "site": "rothamsted",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 48.93,
-    "valid_depth": 0.70702
+    "rgb_std": 43.48,
+    "valid_depth": 0.79297
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        277.0,
+        108.0,
+        2.856003,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
     "site": "rothamsted",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 40.82,
-    "valid_depth": 0.70704
+    "rgb_std": 42.54,
+    "valid_depth": 0.79304
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        277.0,
+        108.0,
+        2.856003,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.961,
+      0.04
+    ],
     "site": "rothamsted",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.35,
-    "valid_depth": 0.70645
+    "rgb_std": 31.5,
+    "valid_depth": 0.79297
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        277.0,
+        108.0,
+        2.856003,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.486,
+      0.13
+    ],
     "site": "rothamsted",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 29.72,
-    "valid_depth": 0.70644
+    "rgb_std": 28.48,
+    "valid_depth": 0.78663
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        -70.171716,
+        -18.838977,
+        64.997777,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
     "site": "rothamsted",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 36.78,
-    "valid_depth": 0.99123
+    "rgb_std": 43.12,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.959036,
+        0.283284,
+        0.0,
+        0.0
+      ],
+      [
+        -0.232267,
+        0.78632,
+        0.572497,
+        0.0
+      ],
+      [
+        0.162179,
+        -0.549045,
+        0.819907,
+        0.0
+      ],
+      [
+        184.32,
+        -624.0,
+        931.84,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
     "site": "rothamsted",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 31.39,
-    "valid_depth": 0.31574
+    "rgb_std": 33.43,
+    "valid_depth": 0.34141
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        293.24,
+        127.0,
+        -4.321723,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
     "site": "rothamsted",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 64.51,
-    "valid_depth": 0.67986
+    "rgb_std": 60.42,
+    "valid_depth": 0.71095
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        -0.0,
+        0.0
+      ],
+      [
+        0.109072,
+        0.145429,
+        0.983338,
+        0.0
+      ],
+      [
+        -0.590003,
+        -0.78667,
+        0.181787,
+        0.0
+      ],
+      [
+        286.0,
+        117.0,
+        -1.665001,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
     "site": "rothamsted",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.32,
-    "valid_depth": 0.66157
+    "rgb_std": 46.68,
+    "valid_depth": 0.7233
   },
   {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        -92.171716,
+        7.161023,
+        20.997777,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
+    "site": "rothamsted",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 58.37,
+    "valid_depth": 0.93764
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.14517,
+        -0.036292,
+        0.988741,
+        0.0
+      ],
+      [
+        -0.95922,
+        0.239805,
+        0.149638,
+        0.0
+      ],
+      [
+        -242.0,
+        -286.0,
+        0.901998,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      122.662,
+      0.11
+    ],
+    "site": "rothamsted",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.83,
+    "valid_depth": 0.75514
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.14517,
+        -0.036292,
+        0.988741,
+        0.0
+      ],
+      [
+        -0.95922,
+        0.239805,
+        0.149638,
+        0.0
+      ],
+      [
+        -242.0,
+        -286.0,
+        0.901998,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      206.658,
+      1.0
+    ],
+    "site": "rothamsted",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 72.41,
+    "valid_depth": 0.75574
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.14517,
+        -0.036292,
+        0.988741,
+        0.0
+      ],
+      [
+        -0.95922,
+        0.239805,
+        0.149638,
+        0.0
+      ],
+      [
+        -242.0,
+        -286.0,
+        0.901998,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.961,
+      0.04
+    ],
+    "site": "rothamsted",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 43.32,
+    "valid_depth": 0.75513
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.14517,
+        -0.036292,
+        0.988741,
+        0.0
+      ],
+      [
+        -0.95922,
+        0.239805,
+        0.149638,
+        0.0
+      ],
+      [
+        -242.0,
+        -286.0,
+        0.901998,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.486,
+      0.13
+    ],
+    "site": "rothamsted",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 39.6,
+    "valid_depth": 0.7431
+  },
+  {
+    "view": "spring_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        136.0,
+        -141.0,
+        8.255825,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.239,
+      0.11
+    ],
     "site": "sutton",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 47.06,
-    "valid_depth": 0.72323
+    "rgb_std": 44.25,
+    "valid_depth": 0.78466
   },
   {
+    "view": "summer_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        136.0,
+        -141.0,
+        8.255825,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
     "site": "sutton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 39.8,
-    "valid_depth": 0.72323
+    "rgb_std": 40.34,
+    "valid_depth": 0.78472
   },
   {
+    "view": "autumn_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        136.0,
+        -141.0,
+        8.255825,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.73,
+      0.04
+    ],
     "site": "sutton",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.28,
-    "valid_depth": 0.72325
+    "rgb_std": 32.24,
+    "valid_depth": 0.78466
   },
   {
+    "view": "winter_Meadow",
+    "transform": [
+      [
+        0.764911,
+        -0.644136,
+        0.0,
+        0.0
+      ],
+      [
+        0.197467,
+        0.234492,
+        0.951851,
+        0.0
+      ],
+      [
+        -0.613121,
+        -0.728082,
+        0.306561,
+        0.0
+      ],
+      [
+        136.0,
+        -141.0,
+        8.255825,
+        1.0
+      ]
+    ],
+    "focal_mm": 18.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.556,
+      0.13
+    ],
     "site": "sutton",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
     "width": 1024,
     "height": 576,
-    "rgb_std": 28.55,
-    "valid_depth": 0.72323
+    "rgb_std": 28.41,
+    "valid_depth": 0.78057
   },
   {
+    "view": "summer_Yard",
+    "transform": [
+      [
+        0.77019,
+        0.637814,
+        0.0,
+        0.0
+      ],
+      [
+        -0.39297,
+        0.47453,
+        0.787652,
+        0.0
+      ],
+      [
+        0.502375,
+        -0.606642,
+        0.616121,
+        0.0
+      ],
+      [
+        190.340568,
+        -57.718718,
+        63.989231,
+        1.0
+      ]
+    ],
+    "focal_mm": 24.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
     "site": "sutton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Yard",
     "width": 1024,
     "height": 576,
-    "rgb_std": 35.99,
-    "valid_depth": 0.98495
+    "rgb_std": 38.73,
+    "valid_depth": 1.0
   },
   {
+    "view": "summer_Overview",
+    "transform": [
+      [
+        0.965616,
+        0.259973,
+        0.0,
+        0.0
+      ],
+      [
+        -0.206896,
+        0.76847,
+        0.605515,
+        0.0
+      ],
+      [
+        0.157418,
+        -0.584694,
+        0.795834,
+        0.0
+      ],
+      [
+        161.28,
+        -599.04,
+        815.36,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
     "site": "sutton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Overview",
     "width": 1024,
     "height": 576,
-    "rgb_std": 30.12,
-    "valid_depth": 0.34858
+    "rgb_std": 32.17,
+    "valid_depth": 0.34711
   },
   {
+    "view": "summer_Camera",
+    "transform": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.186661,
+        0.0,
+        0.982424,
+        0.0
+      ],
+      [
+        -0.982424,
+        0.0,
+        0.186661,
+        0.0
+      ],
+      [
+        152.24,
+        -122.0,
+        1.0781,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
     "site": "sutton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Bot_000/Base/Camera",
     "width": 1024,
     "height": 576,
-    "rgb_std": 62.88,
-    "valid_depth": 0.67752
+    "rgb_std": 59.63,
+    "valid_depth": 0.71144
   },
   {
+    "view": "summer_Pasture",
+    "transform": [
+      [
+        0.8,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.113891,
+        0.151855,
+        0.981819,
+        0.0
+      ],
+      [
+        -0.589092,
+        -0.785455,
+        0.189818,
+        0.0
+      ],
+      [
+        145.0,
+        -132.0,
+        3.865826,
+        1.0
+      ]
+    ],
+    "focal_mm": 21.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
     "site": "sutton",
-    "scene": "Open.usda",
+    "scene": "twin_summer.usd",
     "camera": "Pasture",
     "width": 1024,
     "height": 576,
-    "rgb_std": 45.3,
-    "valid_depth": 0.68246
+    "rgb_std": 44.04,
+    "valid_depth": 0.72094
+  },
+  {
+    "view": "summer_Frontage",
+    "transform": [
+      [
+        0.774865,
+        0.632127,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.20704,
+        0.253791,
+        0.944841,
+        0.0
+      ],
+      [
+        0.597259,
+        -0.732124,
+        0.327529,
+        0.0
+      ],
+      [
+        168.340568,
+        -31.718718,
+        19.989231,
+        1.0
+      ]
+    ],
+    "focal_mm": 30.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
+    "site": "sutton",
+    "scene": "twin_summer.usd",
+    "camera": "Frontage",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 44.74,
+    "valid_depth": 0.97835
+  },
+  {
+    "view": "spring_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143123,
+        -0.035781,
+        0.989058,
+        0.0
+      ],
+      [
+        -0.959527,
+        0.239882,
+        0.147527,
+        0.0
+      ],
+      [
+        -130.0,
+        -269.0,
+        5.345826,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      9,
+      105,
+      "fog",
+      123.239,
+      0.11
+    ],
+    "site": "sutton",
+    "scene": "twin_spring.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 68.91,
+    "valid_depth": 0.70173
+  },
+  {
+    "view": "summer_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143123,
+        -0.035781,
+        0.989058,
+        0.0
+      ],
+      [
+        -0.959527,
+        0.239882,
+        0.147527,
+        0.0
+      ],
+      [
+        -130.0,
+        -269.0,
+        5.345826,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      13,
+      196,
+      "clear",
+      205.954,
+      1.0
+    ],
+    "site": "sutton",
+    "scene": "twin_summer.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 71.39,
+    "valid_depth": 0.70392
+  },
+  {
+    "view": "autumn_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143123,
+        -0.035781,
+        0.989058,
+        0.0
+      ],
+      [
+        -0.959527,
+        0.239882,
+        0.147527,
+        0.0
+      ],
+      [
+        -130.0,
+        -269.0,
+        5.345826,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      15,
+      288,
+      "rain",
+      226.73,
+      0.04
+    ],
+    "site": "sutton",
+    "scene": "twin_autumn.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 45.62,
+    "valid_depth": 0.70172
+  },
+  {
+    "view": "winter_Crops",
+    "transform": [
+      [
+        -0.242536,
+        -0.970143,
+        0.0,
+        0.0
+      ],
+      [
+        0.143123,
+        -0.035781,
+        0.989058,
+        0.0
+      ],
+      [
+        -0.959527,
+        0.239882,
+        0.147527,
+        0.0
+      ],
+      [
+        -130.0,
+        -269.0,
+        5.345826,
+        1.0
+      ]
+    ],
+    "focal_mm": 27.0,
+    "aperture_mm": [
+      36.0,
+      20.25
+    ],
+    "light": [
+      11,
+      15,
+      "overcast",
+      165.556,
+      0.13
+    ],
+    "site": "sutton",
+    "scene": "twin_winter.usd",
+    "camera": "Crops",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 39.92,
+    "valid_depth": 0.70054
   }
 ]

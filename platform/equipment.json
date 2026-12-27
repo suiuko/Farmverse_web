@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "frames": "SI, local +X forward, +Y left, +Z up. Camera optical axis -Z. Angles in degrees.",
+  "sensors": {
+    "rgbd": {"width": 960, "height": 540, "focal_mm": 20, "aperture_mm": 36, "clip_m": [0.04, 400], "depth": "distance_to_camera"},
+    "ground": {"width": 640, "height": 360, "focal_mm": 16, "aperture_mm": 36, "clip_m": [0.03, 120], "depth": "distance_to_camera"},
+    "imu": {"period_s": 0.016666667, "read_gravity": true}
+  },
+  "tools": {
+    "none": {"label": "空挂点"},
+    "probe": {"label": "土壤取样探杆", "length_m": 0.38, "stroke_m": 0.16},
+    "plate": {"label": "草高测量盘", "diameter_m": 0.34, "stroke_m": 0.13},
+    "boom": {"label": "作物巡检横杆", "span_m": 1.45},
+    "gimbal": {"label": "俯视测绘云台", "tilt_deg": 78}
+  },
+  "robots": {
+    "rover": {"name":"FarmVerse Rover","mount_m":[0.34,0,0.61],"tilt_deg":14,"tool":"probe","allow":["none","probe","plate","boom"],"support":"wheel contact"},
+    "go2": {"name":"Unitree Go2","mount_m":[0.29,0,0.19],"tilt_deg":9,"tool":"plate","allow":["none","plate","probe"],"support":"fixed stand"},
+    "g1": {"name":"Unitree G1","mount_m":[0.17,0,0.61],"tilt_deg":18,"tool":"boom","allow":["none","boom"],"support":"fixed stand"},
+    "drone": {"name":"FarmVerse Quad","mount_m":[0.17,0,-0.17],"tilt_deg":47,"tool":"gimbal","allow":["none","gimbal"],"support":"kinematic","altitude_m":12}
+  }
+}
