@@ -1,0 +1,13 @@
+{
+  "base": "https://repository.rothamsted.ac.uk/id/eprint/",
+  "digests": {
+    "33930/2/summary_data.csv": "002fed59b16a1bb871219537e295dc5da1cac776766c04356bc51eb4664a3ae9",
+    "33947/4/soil.csv": "c5d80d8ae137d9be40487c522bea56d2a53e763d4f90c0ae3f5f1ae7affd1731",
+    "33947/2/samplinglocations.csv": "a46237d896dfe75f0ded8fcc38b8eb44c15cdd879d68833141481fcf739da799",
+    "33947/5/penetrometer.csv": "d1fd518716b37966f7be04a189aa51bbbe32355f5d854ab0bc58fc63ae5d73af"
+  },
+  "initial": 1656,
+  "numeric": 1656,
+  "samples": 70,
+  "pressure": 60
+}

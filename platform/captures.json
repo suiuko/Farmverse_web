@@ -3,630 +3,720 @@
     "site": "arborfield",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 40.02,
-    "valid_depth": 0.74146
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 49.2,
+    "valid_depth": 0.68388
   },
   {
     "site": "arborfield",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.53,
-    "valid_depth": 0.74146
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.87,
+    "valid_depth": 0.68388
   },
   {
     "site": "arborfield",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 27.78,
-    "valid_depth": 0.7415
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.39,
+    "valid_depth": 0.68392
   },
   {
     "site": "arborfield",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.93,
-    "valid_depth": 0.74146
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.08,
+    "valid_depth": 0.68388
   },
   {
     "site": "arborfield",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 38.49,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 38.72,
     "valid_depth": 0.9518
   },
   {
     "site": "arborfield",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 32.62,
-    "valid_depth": 0.3473
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 32.56,
+    "valid_depth": 0.34725
   },
   {
     "site": "arborfield",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.61,
-    "valid_depth": 0.72332
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 65.44,
+    "valid_depth": 0.72336
+  },
+  {
+    "site": "arborfield",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.56,
+    "valid_depth": 0.65946
   },
   {
     "site": "askham",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 39.69,
-    "valid_depth": 0.8062
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.85,
+    "valid_depth": 0.74239
   },
   {
     "site": "askham",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 39.21,
-    "valid_depth": 0.80621
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 41.42,
+    "valid_depth": 0.74239
   },
   {
     "site": "askham",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.48,
-    "valid_depth": 0.80621
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 34.58,
+    "valid_depth": 0.7424
   },
   {
     "site": "askham",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 21.67,
-    "valid_depth": 0.8062
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.16,
+    "valid_depth": 0.74239
   },
   {
     "site": "askham",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 43.51,
-    "valid_depth": 0.99246
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 43.59,
+    "valid_depth": 0.99249
   },
   {
     "site": "askham",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 28.6,
-    "valid_depth": 0.34948
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.63,
+    "valid_depth": 0.34957
   },
   {
     "site": "askham",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 55.66,
-    "valid_depth": 0.76584
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 63.15,
+    "valid_depth": 0.76589
+  },
+  {
+    "site": "askham",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.28,
+    "valid_depth": 0.65526
   },
   {
     "site": "cockle_park",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 40.25,
-    "valid_depth": 0.84807
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.53,
+    "valid_depth": 0.78565
   },
   {
     "site": "cockle_park",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 40.24,
-    "valid_depth": 0.8481
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 43.51,
+    "valid_depth": 0.78568
   },
   {
     "site": "cockle_park",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 25.69,
-    "valid_depth": 0.84807
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 33.07,
+    "valid_depth": 0.78565
   },
   {
     "site": "cockle_park",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.56,
-    "valid_depth": 0.84807
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.85,
+    "valid_depth": 0.78565
   },
   {
     "site": "cockle_park",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 35.38,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.44,
     "valid_depth": 1.0
   },
   {
     "site": "cockle_park",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 29.61,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.66,
     "valid_depth": 0.33785
   },
   {
     "site": "cockle_park",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.9,
-    "valid_depth": 0.8419
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 60.74,
+    "valid_depth": 0.84235
+  },
+  {
+    "site": "cockle_park",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.71,
+    "valid_depth": 0.72991
   },
   {
     "site": "coombeshead",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 40.06,
-    "valid_depth": 0.72458
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 48.14,
+    "valid_depth": 0.67789
   },
   {
     "site": "coombeshead",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.87,
-    "valid_depth": 0.72664
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 41.14,
+    "valid_depth": 0.67916
   },
   {
     "site": "coombeshead",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 27.43,
-    "valid_depth": 0.72697
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 36.09,
+    "valid_depth": 0.67939
   },
   {
     "site": "coombeshead",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.91,
-    "valid_depth": 0.72443
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.34,
+    "valid_depth": 0.67781
   },
   {
     "site": "coombeshead",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 35.17,
-    "valid_depth": 0.99181
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.21,
+    "valid_depth": 0.99184
   },
   {
     "site": "coombeshead",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 27.2,
-    "valid_depth": 0.35026
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 27.21,
+    "valid_depth": 0.35027
   },
   {
     "site": "coombeshead",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.94,
-    "valid_depth": 0.64622
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 63.57,
+    "valid_depth": 0.65192
+  },
+  {
+    "site": "coombeshead",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.42,
+    "valid_depth": 0.60148
   },
   {
     "site": "harper",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 36.13,
-    "valid_depth": 0.89845
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.67,
+    "valid_depth": 0.80796
   },
   {
     "site": "harper",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 42.19,
-    "valid_depth": 0.89845
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 44.05,
+    "valid_depth": 0.80796
   },
   {
     "site": "harper",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 25.08,
-    "valid_depth": 0.89845
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 34.72,
+    "valid_depth": 0.80796
   },
   {
     "site": "harper",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.1,
-    "valid_depth": 0.89845
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.47,
+    "valid_depth": 0.80796
   },
   {
     "site": "harper",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 36.54,
-    "valid_depth": 0.99533
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 36.57,
+    "valid_depth": 0.99532
   },
   {
     "site": "harper",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.48,
-    "valid_depth": 0.34804
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 26.56,
+    "valid_depth": 0.34809
   },
   {
     "site": "harper",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 57.3,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 65.74,
     "valid_depth": 0.80042
   },
   {
-    "site": "lower_farm",
-    "scene": "twin_spring.usd",
-    "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 38.95,
-    "valid_depth": 0.85169
+    "site": "harper",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 50.24,
+    "valid_depth": 0.73541
   },
   {
     "site": "lower_farm",
-    "scene": "twin_summer.usd",
+    "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 40.47,
-    "valid_depth": 0.85169
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.64,
+    "valid_depth": 0.77613
+  },
+  {
+    "site": "lower_farm",
+    "scene": "Open.usda",
+    "camera": "Meadow",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 42.29,
+    "valid_depth": 0.77613
   },
   {
     "site": "lower_farm",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.4,
-    "valid_depth": 0.85169
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 34.5,
+    "valid_depth": 0.77613
   },
   {
     "site": "lower_farm",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.63,
-    "valid_depth": 0.85169
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.52,
+    "valid_depth": 0.77613
   },
   {
     "site": "lower_farm",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.65,
-    "valid_depth": 0.99975
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 37.71,
+    "valid_depth": 0.99974
   },
   {
     "site": "lower_farm",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 29.57,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.65,
     "valid_depth": 0.35507
   },
   {
     "site": "lower_farm",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.54,
-    "valid_depth": 0.69891
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 63.12,
+    "valid_depth": 0.69897
+  },
+  {
+    "site": "lower_farm",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.94,
+    "valid_depth": 0.70379
   },
   {
     "site": "nafferton",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 39.28,
-    "valid_depth": 0.76855
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 48.16,
+    "valid_depth": 0.71005
   },
   {
     "site": "nafferton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.25,
-    "valid_depth": 0.76856
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.76,
+    "valid_depth": 0.71015
   },
   {
     "site": "nafferton",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.86,
-    "valid_depth": 0.76857
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.23,
+    "valid_depth": 0.7102
   },
   {
     "site": "nafferton",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.63,
-    "valid_depth": 0.76854
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.26,
+    "valid_depth": 0.71005
   },
   {
     "site": "nafferton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 31.31,
-    "valid_depth": 0.99145
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 31.48,
+    "valid_depth": 0.99144
   },
   {
     "site": "nafferton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 27.88,
-    "valid_depth": 0.3495
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 27.91,
+    "valid_depth": 0.34951
   },
   {
     "site": "nafferton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 55.04,
-    "valid_depth": 0.73319
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 65.17,
+    "valid_depth": 0.73477
+  },
+  {
+    "site": "nafferton",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.42,
+    "valid_depth": 0.62275
   },
   {
     "site": "north_wyke",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 35.91,
-    "valid_depth": 0.93595
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.52,
+    "valid_depth": 0.83751
   },
   {
     "site": "north_wyke",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 46.24,
-    "valid_depth": 0.93595
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 46.86,
+    "valid_depth": 0.83751
   },
   {
     "site": "north_wyke",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 22.74,
-    "valid_depth": 0.93595
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 32.95,
+    "valid_depth": 0.83751
   },
   {
     "site": "north_wyke",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 19.15,
-    "valid_depth": 0.93595
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 26.89,
+    "valid_depth": 0.83751
   },
   {
     "site": "north_wyke",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 43.82,
-    "valid_depth": 0.98431
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 43.9,
+    "valid_depth": 0.98427
   },
   {
     "site": "north_wyke",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 32.34,
-    "valid_depth": 0.33593
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 32.45,
+    "valid_depth": 0.33597
   },
   {
     "site": "north_wyke",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 57.77,
-    "valid_depth": 0.82498
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 64.75,
+    "valid_depth": 0.82505
+  },
+  {
+    "site": "north_wyke",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 52.03,
+    "valid_depth": 0.76169
   },
   {
     "site": "rothamsted",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 39.13,
-    "valid_depth": 0.77302
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 48.93,
+    "valid_depth": 0.70702
   },
   {
     "site": "rothamsted",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.91,
-    "valid_depth": 0.77297
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 40.82,
+    "valid_depth": 0.70704
   },
   {
     "site": "rothamsted",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.29,
-    "valid_depth": 0.77202
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.35,
+    "valid_depth": 0.70645
   },
   {
     "site": "rothamsted",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 20.42,
-    "valid_depth": 0.77202
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 29.72,
+    "valid_depth": 0.70644
   },
   {
     "site": "rothamsted",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 36.69,
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 36.78,
     "valid_depth": 0.99123
   },
   {
     "site": "rothamsted",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 31.34,
-    "valid_depth": 0.31575
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 31.39,
+    "valid_depth": 0.31574
   },
   {
     "site": "rothamsted",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.53,
-    "valid_depth": 0.67987
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 64.51,
+    "valid_depth": 0.67986
+  },
+  {
+    "site": "rothamsted",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.32,
+    "valid_depth": 0.66157
   },
   {
     "site": "sutton",
     "scene": "twin_spring.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 38.49,
-    "valid_depth": 0.78362
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 47.06,
+    "valid_depth": 0.72323
   },
   {
     "site": "sutton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 37.67,
-    "valid_depth": 0.78362
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 39.8,
+    "valid_depth": 0.72323
   },
   {
     "site": "sutton",
     "scene": "twin_autumn.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 26.84,
-    "valid_depth": 0.78365
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.28,
+    "valid_depth": 0.72325
   },
   {
     "site": "sutton",
     "scene": "twin_winter.usd",
     "camera": "Meadow",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 21.39,
-    "valid_depth": 0.78362
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 28.55,
+    "valid_depth": 0.72323
   },
   {
     "site": "sutton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Yard",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 35.92,
-    "valid_depth": 0.98492
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 35.99,
+    "valid_depth": 0.98495
   },
   {
     "site": "sutton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Overview",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 29.98,
-    "valid_depth": 0.34857
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 30.12,
+    "valid_depth": 0.34858
   },
   {
     "site": "sutton",
-    "scene": "twin_summer.usd",
+    "scene": "Open.usda",
     "camera": "Bot_000/Base/Camera",
-    "width": 960,
-    "height": 540,
-    "rgb_std": 54.1,
-    "valid_depth": 0.67556
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 62.88,
+    "valid_depth": 0.67752
+  },
+  {
+    "site": "sutton",
+    "scene": "Open.usda",
+    "camera": "Pasture",
+    "width": 1024,
+    "height": 576,
+    "rgb_std": 45.3,
+    "valid_depth": 0.68246
   }
 ]

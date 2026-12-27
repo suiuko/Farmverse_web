@@ -6,7 +6,7 @@
 
 FarmVerse is an agricultural robotics simulation project. The interactive atlas covers ten farm sites in England. A recorded patrol follows a four-wheel rover from wheat rows to a pasture in NVIDIA Isaac Sim.
 
-- [Farm environment library](https://suiuko.github.io/Farmverse_web/platform.html?lang=en&site=lower_farm) · [中文地图与下载](https://suiuko.github.io/Farmverse_web/platform.html?lang=zh&site=lower_farm) · [Download the ten Isaac Sim archives](https://github.com/suiuko/Farmverse_web/releases/tag/farms-v1). Select a location, toggle layers or compare four seasonal renders. Extract an entire ZIP and open `Open.usda` in Isaac Sim 4.5. The other 37 windows are reference terrain. The package includes camera views, static stock, weather scenarios and relative asset paths.
+- [Farm environment library](https://suiuko.github.io/Farmverse_web/platform.html?lang=en&site=lower_farm) · [中文地图与下载](https://suiuko.github.io/Farmverse_web/platform.html?lang=zh&site=lower_farm) · [Download the ten Isaac Sim archives](https://github.com/suiuko/Farmverse_web/releases/tag/farms-v2). Select a location, toggle layers or compare four seasonal renders. Extract an entire ZIP and open `Open.usda` in Isaac Sim 4.5. The other 37 windows are reference terrain. The package includes camera views, static stock, weather scenarios and relative asset paths.
 - [Farm atlas](https://suiuko.github.io/Farmverse_web/#atlas) — Select a farm and drag to rotate the 3D model. Keyboard controls include the arrow keys, plus, minus and Home. Static previews are available on devices without WebGL 2.
 - [Field mission](https://suiuko.github.io/Farmverse_web/#mission) — Watch a continuous 528 m simulated patrol at 9× speed. Switch between chase, onboard colour and depth cameras at the same point on the route.
 - [Gallery](https://suiuko.github.io/Farmverse_web/#gallery) — Browse Isaac Sim renders of crops, livestock and farm machinery.
@@ -16,6 +16,8 @@ The homepage loops slow-motion footage rendered in NVIDIA Isaac Sim 4.5 from two
 The patrol combines original footage with an Isaac Sim replay from the approach to the pasture onward. The replay follows the recorded rover positions and headings, with height and tilt derived from the terrain. Updated models of 18 sheep and six cattle follow their recorded movements. All three views share the same timeline. The replay illustrates the existing run and does not report a new navigation test.
 
 The atlas uses simplified meshes sampled at 2 m intervals from 1 m terrain grids. Vertical relief is exaggerated 2.25×. The elevation readout uses the original survey values. Building outlines and paths use mapped features. Roof shapes, widths and vegetation are approximate. See [sources, attribution and limits](platform/SOURCES.md). Simulated animals, crops, weather and activities do not describe the current use of the named sites.
+
+The annual panel compares 365 simulated days under three grazing regimes at each core site. It uses the daily background water budget before the instantaneous weather conditions applied to the four season renders. At [North Wyke](https://suiuko.github.io/Farmverse_web/platform.html?lang=en&site=north_wyke), select a marker to inspect the historical measurements. The six points outside the pasture mask are retained. Projected sampling locations and dry matter and penetrometer readings from [Yan et al. (2024)](https://doi.org/10.23637/5lshwdg7) under CC BY 4.0. [Full citations](platform/pasture.md). Equipment, livestock and annual grazing regimes are simulation props and scenarios.
 
 ## Credits
 

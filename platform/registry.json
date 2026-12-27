@@ -1,5 +1,5 @@
 {
-  "version": "farms-v1",
+  "version": "farms-v2",
   "windows": [
     {
       "site": "arborfield",
@@ -75,10 +75,10 @@
       "package": {
         "site": "arborfield",
         "name": "FarmVerse-arborfield.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-arborfield.zip",
-        "sha256": "42b32f49b3ac0b43d0231e4f66c817f426eb6ac0e24115242836c3ed1f10355b",
-        "bytes": 32242441,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-arborfield.zip",
+        "sha256": "f8fba0516ac769613b5c66f24b655b5fceed39371e00921df6def6a089355cf3",
+        "bytes": 57491110,
+        "files": 91,
         "seasons": [
           "spring",
           "summer",
@@ -128,17 +128,22 @@
           },
           "plants": {
             "Grass": {
-              "n": 29536,
-              "mean_m": 0.1851
+              "n": 48322,
+              "mean_m": 0.1877
             },
             "Barley": {
               "n": 5424,
-              "mean_m": 0.2982
+              "mean_m": 0.2985
             },
             "Maize": {
               "n": 658,
               "mean_m": 0.1386
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510,
+            "hedge_shrubs": 292
           },
           "mode": "rotation",
           "daily": {
@@ -200,17 +205,22 @@
           },
           "plants": {
             "Grass": {
-              "n": 29536,
-              "mean_m": 0.1676
+              "n": 48322,
+              "mean_m": 0.1706
             },
             "Barley": {
               "n": 5424,
-              "mean_m": 0.835
+              "mean_m": 0.8358
             },
             "Maize": {
               "n": 658,
-              "mean_m": 1.9102
+              "mean_m": 1.9117
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380,
+            "hedge_shrubs": 290
           },
           "mode": "rotation",
           "daily": {
@@ -274,8 +284,8 @@
           },
           "plants": {
             "Grass": {
-              "n": 29536,
-              "mean_m": 0.1742
+              "n": 48322,
+              "mean_m": 0.1769
             },
             "Barley": {
               "n": 5424,
@@ -283,8 +293,13 @@
             },
             "Maize": {
               "n": 658,
-              "mean_m": 2.1876
+              "mean_m": 2.1892
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90,
+            "hedge_shrubs": 288
           },
           "mode": "rotation",
           "daily": {
@@ -348,13 +363,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 29536,
-              "mean_m": 0.1525
+              "n": 48322,
+              "mean_m": 0.1534
             },
             "Barley": {
               "n": 5424,
-              "mean_m": 0.0795
+              "mean_m": 0.0796
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "hedge_shrubs": 287
           },
           "mode": "rotation",
           "daily": {
@@ -377,7 +396,9 @@
           "mean_wetness": 0.8651,
           "mean_pasture_mu": 0.4118
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/arborfield.json"
     },
     {
       "site": "askham",
@@ -452,10 +473,10 @@
       "package": {
         "site": "askham",
         "name": "FarmVerse-askham.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-askham.zip",
-        "sha256": "cd3f6bfd133a89fe67a839caf50c2547f1e5533586a06950398fc7a25b1f12ea",
-        "bytes": 32166516,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-askham.zip",
+        "sha256": "ced0dad4f2e6f2cc4ea9d70801e8cfb02c9d5dfcc0fec08bad3bdc5ead1a14c9",
+        "bytes": 58080201,
+        "files": 91,
         "seasons": [
           "spring",
           "summer",
@@ -505,13 +526,18 @@
           },
           "plants": {
             "Grass": {
-              "n": 37597,
-              "mean_m": 0.1658
+              "n": 56497,
+              "mean_m": 0.1664
             },
             "Maize": {
               "n": 935,
-              "mean_m": 0.1393
+              "mean_m": 0.1386
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510,
+            "hedge_shrubs": 329
           },
           "mode": "rotation",
           "daily": {
@@ -574,13 +600,18 @@
           },
           "plants": {
             "Grass": {
-              "n": 37597,
-              "mean_m": 0.156
+              "n": 56497,
+              "mean_m": 0.1567
             },
             "Maize": {
               "n": 935,
-              "mean_m": 1.9208
+              "mean_m": 1.9108
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380,
+            "hedge_shrubs": 330
           },
           "mode": "rotation",
           "daily": {
@@ -644,13 +675,18 @@
           },
           "plants": {
             "Grass": {
-              "n": 37597,
-              "mean_m": 0.183
+              "n": 56497,
+              "mean_m": 0.1845
             },
             "Maize": {
               "n": 935,
-              "mean_m": 2.1996
+              "mean_m": 2.1886
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90,
+            "hedge_shrubs": 328
           },
           "mode": "rotation",
           "daily": {
@@ -714,9 +750,13 @@
           },
           "plants": {
             "Grass": {
-              "n": 37597,
-              "mean_m": 0.1422
+              "n": 56497,
+              "mean_m": 0.1417
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "hedge_shrubs": 335
           },
           "mode": "rotation",
           "daily": {
@@ -739,7 +779,9 @@
           "mean_wetness": 0.685,
           "mean_pasture_mu": 0.489
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/askham.json"
     },
     {
       "site": "cockle_park",
@@ -811,10 +853,10 @@
       "package": {
         "site": "cockle_park",
         "name": "FarmVerse-cockle_park.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-cockle_park.zip",
-        "sha256": "3ec64ebc3d789778c955cdf89ad4de5c33f8fccf1535d89501005939873c0530",
-        "bytes": 52969896,
-        "files": 42,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-cockle_park.zip",
+        "sha256": "250a2d646debfbbef651fba650feeace935c0d7c6e080fc082183df479f94068",
+        "bytes": 78475494,
+        "files": 90,
         "seasons": [
           "spring",
           "summer",
@@ -864,20 +906,20 @@
           },
           "plants": {
             "Grass": {
-              "n": 33216,
-              "mean_m": 0.1659
+              "n": 52116,
+              "mean_m": 0.1668
             },
             "Wheat": {
               "n": 1646,
-              "mean_m": 0.3292
+              "mean_m": 0.3277
             },
             "Barley": {
               "n": 2192,
-              "mean_m": 0.2983
+              "mean_m": 0.299
             },
             "Oats": {
               "n": 3892,
-              "mean_m": 0.3189
+              "mean_m": 0.3184
             },
             "Maize": {
               "n": 2335,
@@ -885,8 +927,13 @@
             },
             "Beans": {
               "n": 3576,
-              "mean_m": 0.2385
+              "mean_m": 0.2388
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510,
+            "hedge_shrubs": 3181
           },
           "mode": "rotation",
           "daily": {
@@ -948,29 +995,34 @@
           },
           "plants": {
             "Grass": {
-              "n": 33216,
-              "mean_m": 0.1589
+              "n": 52116,
+              "mean_m": 0.1612
             },
             "Wheat": {
               "n": 1646,
-              "mean_m": 0.9876
+              "mean_m": 0.9831
             },
             "Barley": {
               "n": 2192,
-              "mean_m": 0.8356
+              "mean_m": 0.8373
             },
             "Oats": {
               "n": 3892,
-              "mean_m": 1.1262
+              "mean_m": 1.1249
             },
             "Maize": {
               "n": 2335,
-              "mean_m": 1.9244
+              "mean_m": 1.9189
             },
             "Beans": {
               "n": 3576,
-              "mean_m": 1.0837
+              "mean_m": 1.0843
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380,
+            "hedge_shrubs": 3186
           },
           "mode": "rotation",
           "daily": {
@@ -1034,29 +1086,34 @@
           },
           "plants": {
             "Grass": {
-              "n": 33216,
-              "mean_m": 0.1698
+              "n": 52116,
+              "mean_m": 0.173
             },
             "Wheat": {
               "n": 1646,
-              "mean_m": 0.1497
+              "mean_m": 0.149
             },
             "Barley": {
               "n": 2192,
-              "mean_m": 0.1094
+              "mean_m": 0.1096
             },
             "Oats": {
               "n": 3892,
-              "mean_m": 0.1295
+              "mean_m": 0.1293
             },
             "Maize": {
               "n": 2335,
-              "mean_m": 2.2021
+              "mean_m": 2.2033
             },
             "Beans": {
               "n": 3576,
-              "mean_m": 0.1689
+              "mean_m": 0.1692
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90,
+            "hedge_shrubs": 3183
           },
           "mode": "rotation",
           "daily": {
@@ -1120,25 +1177,29 @@
           },
           "plants": {
             "Grass": {
-              "n": 33216,
-              "mean_m": 0.1467
+              "n": 52116,
+              "mean_m": 0.1479
             },
             "Wheat": {
               "n": 1646,
-              "mean_m": 0.0998
+              "mean_m": 0.0993
             },
             "Barley": {
               "n": 2192,
-              "mean_m": 0.0796
+              "mean_m": 0.0797
             },
             "Oats": {
               "n": 3892,
-              "mean_m": 0.0897
+              "mean_m": 0.0895
             },
             "Beans": {
               "n": 3576,
-              "mean_m": 0.0696
+              "mean_m": 0.0697
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "hedge_shrubs": 3183
           },
           "mode": "rotation",
           "daily": {
@@ -1162,7 +1223,9 @@
           "mean_wetness": 0.7489,
           "mean_pasture_mu": 0.4686
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/cockle_park.json"
     },
     {
       "site": "coombeshead",
@@ -1229,10 +1292,10 @@
       "package": {
         "site": "coombeshead",
         "name": "FarmVerse-coombeshead.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-coombeshead.zip",
-        "sha256": "6b9d2175c4808bf07f201c2147f96d941872a0161d5b163a3e8a9c193f64d9fd",
-        "bytes": 32368100,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-coombeshead.zip",
+        "sha256": "09ee64dafcdc609332363d2083b3ea78dd4e8f163865a44e9264be35ab842645",
+        "bytes": 56021753,
+        "files": 84,
         "seasons": [
           "spring",
           "summer",
@@ -1282,13 +1345,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 37414,
-              "mean_m": 0.1648
+              "n": 56314,
+              "mean_m": 0.166
             },
             "Maize": {
               "n": 2357,
-              "mean_m": 0.1397
+              "mean_m": 0.1389
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510
           },
           "mode": "rotation",
           "daily": {
@@ -1350,13 +1417,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 37414,
-              "mean_m": 0.1726
+              "n": 56314,
+              "mean_m": 0.1737
             },
             "Maize": {
               "n": 2357,
-              "mean_m": 1.9255
+              "mean_m": 1.9152
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380
           },
           "mode": "rotation",
           "daily": {
@@ -1421,13 +1492,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 37414,
-              "mean_m": 0.195
+              "n": 56314,
+              "mean_m": 0.1976
             },
             "Maize": {
               "n": 2357,
-              "mean_m": 2.2049
+              "mean_m": 2.194
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90
           },
           "mode": "rotation",
           "daily": {
@@ -1491,9 +1566,12 @@
           },
           "plants": {
             "Grass": {
-              "n": 37414,
-              "mean_m": 0.1361
+              "n": 56314,
+              "mean_m": 0.1356
             }
+          },
+          "textured": {
+            "tufts": 13200
           },
           "mode": "rotation",
           "daily": {
@@ -1517,7 +1595,9 @@
           "mean_wetness": 0.677,
           "mean_pasture_mu": 0.5046
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/coombeshead.json"
     },
     {
       "site": "harper",
@@ -1585,10 +1665,10 @@
       "package": {
         "site": "harper",
         "name": "FarmVerse-harper.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-harper.zip",
-        "sha256": "073e24826d118435cddb99cd01a30d7a5064e136d37b49ea9d89305665ee4d04",
-        "bytes": 31226151,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-harper.zip",
+        "sha256": "db7fe7c1112c0b5f6e6e425d393ee0c9196cb544daebe204a7f2c82eadab7d1e",
+        "bytes": 55418486,
+        "files": 84,
         "seasons": [
           "spring",
           "summer",
@@ -1638,17 +1718,21 @@
           },
           "plants": {
             "Grass": {
-              "n": 24072,
-              "mean_m": 0.1722
+              "n": 40630,
+              "mean_m": 0.1727
             },
             "Wheat": {
-              "n": 522,
-              "mean_m": 0.3281
+              "n": 1588,
+              "mean_m": 0.3282
             },
             "Maize": {
               "n": 5541,
-              "mean_m": 0.1393
+              "mean_m": 0.1392
             }
+          },
+          "textured": {
+            "tufts": 13136,
+            "herbs": 510
           },
           "mode": "rotation",
           "daily": {
@@ -1710,17 +1794,21 @@
           },
           "plants": {
             "Grass": {
-              "n": 24072,
-              "mean_m": 0.1698
+              "n": 40630,
+              "mean_m": 0.1714
             },
             "Wheat": {
-              "n": 522,
-              "mean_m": 0.9844
+              "n": 1588,
+              "mean_m": 0.9845
             },
             "Maize": {
               "n": 5541,
-              "mean_m": 1.9207
+              "mean_m": 1.9179
             }
+          },
+          "textured": {
+            "tufts": 13136,
+            "herbs": 380
           },
           "mode": "rotation",
           "daily": {
@@ -1783,17 +1871,21 @@
           },
           "plants": {
             "Grass": {
-              "n": 24072,
-              "mean_m": 0.2018
+              "n": 40630,
+              "mean_m": 0.2032
             },
             "Wheat": {
-              "n": 522,
-              "mean_m": 0.1492
+              "n": 1588,
+              "mean_m": 0.1491
             },
             "Maize": {
               "n": 5541,
-              "mean_m": 2.1991
+              "mean_m": 2.1969
             }
+          },
+          "textured": {
+            "tufts": 13136,
+            "herbs": 90
           },
           "mode": "rotation",
           "daily": {
@@ -1857,13 +1949,16 @@
           },
           "plants": {
             "Grass": {
-              "n": 24072,
-              "mean_m": 0.1534
+              "n": 40630,
+              "mean_m": 0.1537
             },
             "Wheat": {
-              "n": 522,
-              "mean_m": 0.0995
+              "n": 1588,
+              "mean_m": 0.0994
             }
+          },
+          "textured": {
+            "tufts": 13136
           },
           "mode": "rotation",
           "daily": {
@@ -1886,7 +1981,9 @@
           "mean_wetness": 0.7574,
           "mean_pasture_mu": 0.4567
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/harper.json"
     },
     {
       "site": "lower_farm",
@@ -1963,10 +2060,10 @@
       "package": {
         "site": "lower_farm",
         "name": "FarmVerse-lower_farm.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-lower_farm.zip",
-        "sha256": "aa45de3d47ab56c205bc145c6a4d0ba4cc0e0ced5096adb5cc4649f1fdba8d3b",
-        "bytes": 33040514,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-lower_farm.zip",
+        "sha256": "e7745b6a414bd70d3d5b75e5d51404e180e0f51d56f623d59063db5c3d67511c",
+        "bytes": 58414080,
+        "files": 91,
         "seasons": [
           "spring",
           "summer",
@@ -2016,17 +2113,22 @@
           },
           "plants": {
             "Grass": {
-              "n": 38502,
-              "mean_m": 0.162
+              "n": 57402,
+              "mean_m": 0.1632
             },
             "Barley": {
               "n": 896,
-              "mean_m": 0.2989
+              "mean_m": 0.2993
             },
             "Maize": {
               "n": 1012,
-              "mean_m": 0.1392
+              "mean_m": 0.139
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510,
+            "hedge_shrubs": 1250
           },
           "mode": "rotation",
           "daily": {
@@ -2088,17 +2190,22 @@
           },
           "plants": {
             "Grass": {
-              "n": 38502,
-              "mean_m": 0.1471
+              "n": 57402,
+              "mean_m": 0.1501
             },
             "Barley": {
               "n": 896,
-              "mean_m": 0.8368
+              "mean_m": 0.8382
             },
             "Maize": {
               "n": 1012,
-              "mean_m": 1.9194
+              "mean_m": 1.9177
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380,
+            "hedge_shrubs": 1248
           },
           "mode": "rotation",
           "daily": {
@@ -2161,17 +2268,22 @@
           },
           "plants": {
             "Grass": {
-              "n": 38502,
-              "mean_m": 0.1652
+              "n": 57402,
+              "mean_m": 0.1682
             },
             "Barley": {
               "n": 896,
-              "mean_m": 0.1096
+              "mean_m": 0.1097
             },
             "Maize": {
               "n": 1012,
-              "mean_m": 2.1973
+              "mean_m": 2.196
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90,
+            "hedge_shrubs": 1248
           },
           "mode": "rotation",
           "daily": {
@@ -2235,13 +2347,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 38502,
-              "mean_m": 0.1473
+              "n": 57402,
+              "mean_m": 0.1486
             },
             "Barley": {
               "n": 896,
-              "mean_m": 0.0797
+              "mean_m": 0.0798
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "hedge_shrubs": 1246
           },
           "mode": "rotation",
           "daily": {
@@ -2265,7 +2381,9 @@
           "mean_wetness": 0.7646,
           "mean_pasture_mu": 0.4582
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/lower_farm.json"
     },
     {
       "site": "nafferton",
@@ -2333,10 +2451,10 @@
       "package": {
         "site": "nafferton",
         "name": "FarmVerse-nafferton.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-nafferton.zip",
-        "sha256": "ee9a5fbbb750a5e92dc2c81312963ef218977d43463a4738395fa534a15f54d2",
-        "bytes": 31618760,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-nafferton.zip",
+        "sha256": "0af7fb5006cdd9801366741d8f57acef0f6055fddc90c52b95d79a5a016758f4",
+        "bytes": 55282269,
+        "files": 84,
         "seasons": [
           "spring",
           "summer",
@@ -2386,13 +2504,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 40422,
-              "mean_m": 0.1624
+              "n": 59322,
+              "mean_m": 0.1638
             },
             "Maize": {
               "n": 1645,
-              "mean_m": 0.1396
+              "mean_m": 0.1395
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510
           },
           "mode": "rotation",
           "daily": {
@@ -2454,13 +2576,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 40422,
-              "mean_m": 0.1669
+              "n": 59322,
+              "mean_m": 0.1693
             },
             "Maize": {
               "n": 1645,
-              "mean_m": 1.924
+              "mean_m": 1.9232
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380
           },
           "mode": "rotation",
           "daily": {
@@ -2524,13 +2650,17 @@
           },
           "plants": {
             "Grass": {
-              "n": 40422,
-              "mean_m": 0.1981
+              "n": 59322,
+              "mean_m": 0.201
             },
             "Maize": {
               "n": 1645,
-              "mean_m": 2.2029
+              "mean_m": 2.2017
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90
           },
           "mode": "rotation",
           "daily": {
@@ -2594,9 +2724,12 @@
           },
           "plants": {
             "Grass": {
-              "n": 40422,
-              "mean_m": 0.1414
+              "n": 59322,
+              "mean_m": 0.141
             }
+          },
+          "textured": {
+            "tufts": 13200
           },
           "mode": "rotation",
           "daily": {
@@ -2620,7 +2753,9 @@
           "mean_wetness": 0.7207,
           "mean_pasture_mu": 0.4774
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/nafferton.json"
     },
     {
       "site": "north_wyke",
@@ -2686,10 +2821,10 @@
       "package": {
         "site": "north_wyke",
         "name": "FarmVerse-north_wyke.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-north_wyke.zip",
-        "sha256": "3c5c7660ef49351ac2da5b5fc399dec4c1436251b8992beb8528980170c34820",
-        "bytes": 73942260,
-        "files": 42,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-north_wyke.zip",
+        "sha256": "56065deeab0ac77a13b1f89050756d0873790b5c5d5ccd22c3f8ee9a8f65a350",
+        "bytes": 98206009,
+        "files": 84,
         "seasons": [
           "spring",
           "summer",
@@ -2739,21 +2874,25 @@
           },
           "plants": {
             "Grass": {
-              "n": 40654,
-              "mean_m": 0.1594
+              "n": 59554,
+              "mean_m": 0.1608
             },
             "Barley": {
               "n": 604,
-              "mean_m": 0.2997
+              "mean_m": 0.2971
             },
             "Oats": {
               "n": 943,
-              "mean_m": 0.319
+              "mean_m": 0.3188
             },
             "Maize": {
               "n": 109,
-              "mean_m": 0.1382
+              "mean_m": 0.1414
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510
           },
           "mode": "rotation",
           "daily": {
@@ -2816,12 +2955,12 @@
           },
           "plants": {
             "Grass": {
-              "n": 40654,
-              "mean_m": 0.1413
+              "n": 59554,
+              "mean_m": 0.1439
             },
             "Barley": {
               "n": 604,
-              "mean_m": 0.8391
+              "mean_m": 0.8319
             },
             "Oats": {
               "n": 943,
@@ -2829,8 +2968,12 @@
             },
             "Maize": {
               "n": 109,
-              "mean_m": 1.9168
+              "mean_m": 1.8954
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380
           },
           "mode": "rotation",
           "daily": {
@@ -2893,21 +3036,25 @@
           },
           "plants": {
             "Grass": {
-              "n": 40654,
-              "mean_m": 0.1526
+              "n": 59554,
+              "mean_m": 0.1533
             },
             "Barley": {
               "n": 604,
-              "mean_m": 0.1099
+              "mean_m": 0.109
             },
             "Oats": {
               "n": 943,
-              "mean_m": 0.1297
+              "mean_m": 0.1296
             },
             "Maize": {
               "n": 109,
-              "mean_m": 2.1765
+              "mean_m": 2.2156
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90
           },
           "mode": "rotation",
           "daily": {
@@ -2971,17 +3118,20 @@
           },
           "plants": {
             "Grass": {
-              "n": 40654,
-              "mean_m": 0.1352
+              "n": 59554,
+              "mean_m": 0.1345
             },
             "Barley": {
               "n": 604,
-              "mean_m": 0.0799
+              "mean_m": 0.0793
             },
             "Oats": {
               "n": 943,
-              "mean_m": 0.0898
+              "mean_m": 0.0897
             }
+          },
+          "textured": {
+            "tufts": 13200
           },
           "mode": "rotation",
           "daily": {
@@ -3005,7 +3155,9 @@
           "mean_wetness": 0.7475,
           "mean_pasture_mu": 0.4803
         }
-      }
+      },
+      "sample_count": 70,
+      "calendar_url": "platform/pasture/north_wyke.json"
     },
     {
       "site": "rothamsted",
@@ -3078,10 +3230,10 @@
       "package": {
         "site": "rothamsted",
         "name": "FarmVerse-rothamsted.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-rothamsted.zip",
-        "sha256": "c4a8e769c20cc104e5243c8685ae05eb6b5f48d2d122e4c7cc60ff639e427465",
-        "bytes": 43584331,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-rothamsted.zip",
+        "sha256": "ee62594aaa8b32f8476088585d6758d3495925bbd170abad22296552f66b25c2",
+        "bytes": 68808753,
+        "files": 91,
         "seasons": [
           "spring",
           "summer",
@@ -3131,29 +3283,34 @@
           },
           "plants": {
             "Grass": {
-              "n": 27299,
-              "mean_m": 0.1831
+              "n": 46194,
+              "mean_m": 0.1848
             },
             "Wheat": {
-              "n": 10563,
-              "mean_m": 0.3284
+              "n": 10565,
+              "mean_m": 0.3285
             },
             "Barley": {
               "n": 6088,
-              "mean_m": 0.299
+              "mean_m": 0.2987
             },
             "Oats": {
               "n": 843,
-              "mean_m": 0.3176
+              "mean_m": 0.3191
             },
             "Maize": {
               "n": 2030,
-              "mean_m": 0.1396
+              "mean_m": 0.1392
             },
             "Oilseed": {
-              "n": 937,
-              "mean_m": 1.1232
+              "n": 938,
+              "mean_m": 1.1243
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 510,
+            "hedge_shrubs": 321
           },
           "mode": "rotation",
           "daily": {
@@ -3216,29 +3373,34 @@
           },
           "plants": {
             "Grass": {
-              "n": 27299,
-              "mean_m": 0.1674
+              "n": 46194,
+              "mean_m": 0.1688
             },
             "Wheat": {
-              "n": 10563,
-              "mean_m": 0.9852
+              "n": 10565,
+              "mean_m": 0.9855
             },
             "Barley": {
               "n": 6088,
-              "mean_m": 0.8372
+              "mean_m": 0.8368
             },
             "Oats": {
               "n": 843,
-              "mean_m": 1.1217
+              "mean_m": 1.1276
             },
             "Maize": {
               "n": 2030,
-              "mean_m": 1.9222
+              "mean_m": 1.921
             },
             "Oilseed": {
-              "n": 937,
-              "mean_m": 1.4203
+              "n": 938,
+              "mean_m": 1.4243
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 380,
+            "hedge_shrubs": 321
           },
           "mode": "rotation",
           "daily": {
@@ -3301,29 +3463,34 @@
           },
           "plants": {
             "Grass": {
-              "n": 27299,
-              "mean_m": 0.1745
+              "n": 46194,
+              "mean_m": 0.1759
             },
             "Wheat": {
-              "n": 10563,
+              "n": 10565,
               "mean_m": 0.1493
             },
             "Barley": {
               "n": 6088,
-              "mean_m": 0.1096
+              "mean_m": 0.1095
             },
             "Oats": {
               "n": 843,
-              "mean_m": 0.1289
+              "mean_m": 0.1296
             },
             "Maize": {
               "n": 2030,
-              "mean_m": 2.2026
+              "mean_m": 2.1976
             },
             "Oilseed": {
-              "n": 937,
-              "mean_m": 0.1392
+              "n": 938,
+              "mean_m": 0.1393
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "herbs": 90,
+            "hedge_shrubs": 334
           },
           "mode": "rotation",
           "daily": {
@@ -3386,25 +3553,29 @@
           },
           "plants": {
             "Grass": {
-              "n": 27299,
-              "mean_m": 0.1547
+              "n": 46194,
+              "mean_m": 0.1557
             },
             "Wheat": {
-              "n": 10563,
+              "n": 10565,
               "mean_m": 0.0995
             },
             "Barley": {
               "n": 6088,
-              "mean_m": 0.0797
+              "mean_m": 0.0796
             },
             "Oats": {
               "n": 843,
-              "mean_m": 0.0893
+              "mean_m": 0.0897
             },
             "Oilseed": {
-              "n": 937,
-              "mean_m": 0.2094
+              "n": 938,
+              "mean_m": 0.209
             }
+          },
+          "textured": {
+            "tufts": 13200,
+            "hedge_shrubs": 319
           },
           "mode": "rotation",
           "daily": {
@@ -3427,7 +3598,9 @@
           "mean_wetness": 0.5441,
           "mean_pasture_mu": 0.5491
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/rothamsted.json"
     },
     {
       "site": "sutton",
@@ -3498,10 +3671,10 @@
       "package": {
         "site": "sutton",
         "name": "FarmVerse-sutton.zip",
-        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-sutton.zip",
-        "sha256": "82d83da07af1fcd644f2582d7ff3518023fc313dea98b1320d83d60f1efe8872",
-        "bytes": 31852596,
-        "files": 43,
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v2/FarmVerse-sutton.zip",
+        "sha256": "cb14d7dac9007e87aad5251c659cc0aa59ffb7b140233cb7e562fa511a492e9a",
+        "bytes": 56180529,
+        "files": 84,
         "seasons": [
           "spring",
           "summer",
@@ -3551,25 +3724,29 @@
           },
           "plants": {
             "Grass": {
-              "n": 26709,
-              "mean_m": 0.1716
+              "n": 44815,
+              "mean_m": 0.1724
             },
             "Wheat": {
               "n": 9049,
-              "mean_m": 0.3286
+              "mean_m": 0.3282
             },
             "Barley": {
               "n": 1217,
-              "mean_m": 0.2995
+              "mean_m": 0.2996
             },
             "Maize": {
-              "n": 1108,
+              "n": 1275,
               "mean_m": 0.1392
             },
             "Beans": {
-              "n": 493,
-              "mean_m": 0.239
+              "n": 904,
+              "mean_m": 0.2385
             }
+          },
+          "textured": {
+            "tufts": 13199,
+            "herbs": 510
           },
           "mode": "rotation",
           "daily": {
@@ -3631,25 +3808,29 @@
           },
           "plants": {
             "Grass": {
-              "n": 26709,
-              "mean_m": 0.1461
+              "n": 44815,
+              "mean_m": 0.147
             },
             "Wheat": {
               "n": 9049,
-              "mean_m": 0.9859
+              "mean_m": 0.9845
             },
             "Barley": {
               "n": 1217,
-              "mean_m": 0.8374
+              "mean_m": 0.8377
             },
             "Maize": {
-              "n": 1108,
-              "mean_m": 1.9218
+              "n": 1275,
+              "mean_m": 1.9187
             },
             "Beans": {
-              "n": 493,
-              "mean_m": 1.0845
+              "n": 904,
+              "mean_m": 1.0793
             }
+          },
+          "textured": {
+            "tufts": 13199,
+            "herbs": 380
           },
           "mode": "rotation",
           "daily": {
@@ -3712,25 +3893,29 @@
           },
           "plants": {
             "Grass": {
-              "n": 26709,
-              "mean_m": 0.2038
+              "n": 44815,
+              "mean_m": 0.2052
             },
             "Wheat": {
               "n": 9049,
-              "mean_m": 0.1494
+              "mean_m": 0.1492
             },
             "Barley": {
               "n": 1217,
               "mean_m": 0.1098
             },
             "Maize": {
-              "n": 1108,
-              "mean_m": 2.1993
+              "n": 1275,
+              "mean_m": 2.1981
             },
             "Beans": {
-              "n": 493,
-              "mean_m": 0.1691
+              "n": 904,
+              "mean_m": 0.1689
             }
+          },
+          "textured": {
+            "tufts": 13199,
+            "herbs": 90
           },
           "mode": "rotation",
           "daily": {
@@ -3794,21 +3979,24 @@
           },
           "plants": {
             "Grass": {
-              "n": 26709,
-              "mean_m": 0.1518
+              "n": 44815,
+              "mean_m": 0.1528
             },
             "Wheat": {
               "n": 9049,
-              "mean_m": 0.0996
+              "mean_m": 0.0994
             },
             "Barley": {
               "n": 1217,
               "mean_m": 0.0799
             },
             "Beans": {
-              "n": 493,
-              "mean_m": 0.0695
+              "n": 904,
+              "mean_m": 0.0698
             }
+          },
+          "textured": {
+            "tufts": 13199
           },
           "mode": "rotation",
           "daily": {
@@ -3831,7 +4019,9 @@
           "mean_wetness": 0.6031,
           "mean_pasture_mu": 0.5251
         }
-      }
+      },
+      "sample_count": 0,
+      "calendar_url": "platform/pasture/sutton.json"
     },
     {
       "site": "boat_field",
