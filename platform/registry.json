@@ -1,0 +1,4842 @@
+{
+  "version": "farms-v1",
+  "windows": [
+    {
+      "site": "arborfield",
+      "name": "Arborfield",
+      "origin_m": [
+        475031.5,
+        168175.5,
+        45.26499938964844
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        51.407650623330944,
+        -0.922638037895504
+      ],
+      "heights_m": [
+        39.87099838256836,
+        48.79199981689453
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/arborfield",
+      "inputs": {
+        "ground.tif": "c1c41d02d9125e7c045b5db5e4feda7ef8d8ff3156d0295e6701b28a89c926bc",
+        "first.tif": "493a5157d08101aae3b98c7451c59833b7aa01b9f3d62d8e8f781099051758f0",
+        "cover.json": "96f93bffc17e0a58e475f97a71f5320d780f4cfe470226a07844597de93c5bb9",
+        "ground.json": "11a3efe199bad38302a44bd7803ce2b607effb9d3cb0144fb2ff0e7862c72ab2",
+        "first.json": "a31d51e9f99d0538455e04adf4565414d6b5e7a1cfd18bcb785d438d62bfb870"
+      },
+      "surveyed": [
+        "2019-01-23",
+        "2020-01-17"
+      ],
+      "counts": {
+        "building": 27,
+        "woods": 6,
+        "road": 21,
+        "water": 12,
+        "opening": 2,
+        "osm_parcel": 5,
+        "barrier": 4,
+        "yard": 1,
+        "ukfields_parcel": 3
+      },
+      "barriers": {
+        "fence": 2,
+        "hedge": 2
+      },
+      "openings": {
+        "gate": 2
+      },
+      "land_m2": {
+        "Other": 23489,
+        "Grass": 37490,
+        "Wheat": 0,
+        "Barley": 23041,
+        "Oats": 0,
+        "Maize": 3384,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 42477,
+        "Road": 8732,
+        "Building": 7819
+      },
+      "meadow_xy": [
+        56,
+        135
+      ],
+      "clearance_m": 41.59,
+      "package": {
+        "site": "arborfield",
+        "name": "FarmVerse-arborfield.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-arborfield.zip",
+        "sha256": "42b32f49b3ac0b43d0231e4f66c817f426eb6ac0e24115242836c3ed1f10355b",
+        "bytes": 32242441,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 155,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 34.259,
+            "sun_azimuth": 122.432,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 29536,
+              "mean_m": 0.1851
+            },
+            "Barley": {
+              "n": 5424,
+              "mean_m": 0.2982
+            },
+            "Maize": {
+              "n": 658,
+              "mean_m": 0.1386
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 1.658365,
+            "wetness": 0.291061,
+            "grip": 0.615163,
+            "dm_kg_ha": 2306.228359,
+            "height_m": 0.170832,
+            "intake_kg": 39.6495,
+            "unmet_kg": 0.0,
+            "growth_kg": 101.406956,
+            "decay_kg": 13.080871,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 95565,
+            "0.6": 50867
+          },
+          "mean_wetness": 0.4286,
+          "mean_pasture_mu": 0.5956
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 57.901,
+            "sun_azimuth": 206.946,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 29536,
+              "mean_m": 0.1676
+            },
+            "Barley": {
+              "n": 5424,
+              "mean_m": 0.835
+            },
+            "Maize": {
+              "n": 658,
+              "mean_m": 1.9102
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.221733,
+            "grip": 0.642575,
+            "dm_kg_ha": 2017.046694,
+            "height_m": 0.149411,
+            "intake_kg": 39.6495,
+            "unmet_kg": 0.0,
+            "growth_kg": 69.916941,
+            "decay_kg": 6.439149,
+            "water_out_mm": 3.497255
+          },
+          "friction_cells": {
+            "0.7": 35639,
+            "0.8": 8732,
+            "0.9": 82445,
+            "1.0": 19616
+          },
+          "mean_wetness": 0.1721,
+          "mean_pasture_mu": 0.7181
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 17.735,
+            "sun_azimuth": 227.055,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 29536,
+              "mean_m": 0.1742
+            },
+            "Barley": {
+              "n": 5424,
+              "mean_m": 0.1094
+            },
+            "Maize": {
+              "n": 658,
+              "mean_m": 2.1876
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.442432,
+            "grip": 0.555448,
+            "dm_kg_ha": 2134.579781,
+            "height_m": 0.158117,
+            "intake_kg": 39.6495,
+            "unmet_kg": 0.0,
+            "growth_kg": 71.532484,
+            "decay_kg": 19.412316,
+            "water_out_mm": 1.596551
+          },
+          "friction_cells": {
+            "0.2": 569,
+            "0.3": 101492,
+            "0.5": 44353,
+            "0.6": 18
+          },
+          "mean_wetness": 0.6376,
+          "mean_pasture_mu": 0.4998
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 16.147,
+            "sun_azimuth": 165.457,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 29536,
+              "mean_m": 0.1525
+            },
+            "Barley": {
+              "n": 5424,
+              "mean_m": 0.0795
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 22.265659,
+            "wetness": 0.9981,
+            "grip": 0.336381,
+            "dm_kg_ha": 2032.696896,
+            "height_m": 0.15057,
+            "intake_kg": 39.6495,
+            "unmet_kg": 0.0,
+            "growth_kg": 10.517855,
+            "decay_kg": 23.60812,
+            "water_out_mm": 14.31118
+          },
+          "friction_cells": {
+            "0.4": 35337,
+            "0.5": 10659,
+            "0.6": 100436
+          },
+          "mean_wetness": 0.8651,
+          "mean_pasture_mu": 0.4118
+        }
+      }
+    },
+    {
+      "site": "askham",
+      "name": "Askham Bryan",
+      "origin_m": [
+        454873.5,
+        447412.5,
+        36.04899978637695
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        53.91995531776623,
+        -1.1659739217115472
+      ],
+      "heights_m": [
+        28.474000930786133,
+        38.18199920654297
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/askham",
+      "inputs": {
+        "ground.tif": "fddda72a5bfb1b4b1a0c297abfb95fe74e95553a1ef3228b84ad0128cb3f5e10",
+        "first.tif": "fad05f062da29fea5c53be3d3d0b26e416dfba93490f20290ee81e7245691060",
+        "cover.json": "b3a0296ca6dfaf6ef9f9d44a576000a895044b8688c73bd13eb17cd989502292",
+        "ground.json": "c53fe125716f402f74fbfe07bab6975d0b286946a3401cf7b76b1baacb4268a1",
+        "first.json": "d7ba0b4d8c51141eaa60cdc9de091a4875bdf46146b7f72733f92e573915cb2d"
+      },
+      "surveyed": [
+        "2020-11-23"
+      ],
+      "counts": {
+        "building": 36,
+        "woods": 5,
+        "road": 35,
+        "opening": 3,
+        "barrier": 9,
+        "osm_parcel": 2,
+        "ukfields_parcel": 5
+      },
+      "barriers": {
+        "block": 1,
+        "hedge": 5,
+        "fence": 3
+      },
+      "openings": {
+        "gate": 2,
+        "cattle_grid": 1
+      },
+      "land_m2": {
+        "Other": 32451,
+        "Grass": 71134,
+        "Wheat": 0,
+        "Barley": 0,
+        "Oats": 0,
+        "Maize": 3919,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 13835,
+        "Road": 7668,
+        "Building": 17425
+      },
+      "meadow_xy": [
+        -140,
+        94
+      ],
+      "clearance_m": 69.0,
+      "package": {
+        "site": "askham",
+        "name": "FarmVerse-askham.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-askham.zip",
+        "sha256": "cd3f6bfd133a89fe67a839caf50c2547f1e5533586a06950398fc7a25b1f12ea",
+        "bytes": 32166516,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 84,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 32.886,
+            "sun_azimuth": 123.828,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 37597,
+              "mean_m": 0.1658
+            },
+            "Maize": {
+              "n": 935,
+              "mean_m": 0.1393
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 7.9172,
+            "wetness": 0.616581,
+            "grip": 0.487588,
+            "dm_kg_ha": 2212.425211,
+            "height_m": 0.163883,
+            "intake_kg": 76.9868,
+            "unmet_kg": 0.0,
+            "growth_kg": 211.692969,
+            "decay_kg": 24.334662,
+            "water_out_mm": 5.089333
+          },
+          "friction_cells": {
+            "0.4": 636,
+            "0.5": 129199,
+            "0.6": 16597
+          },
+          "mean_wetness": 0.6402,
+          "mean_pasture_mu": 0.5063
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 55.644,
+            "sun_azimuth": 205.258,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 37597,
+              "mean_m": 0.156
+            },
+            "Maize": {
+              "n": 935,
+              "mean_m": 1.9208
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.104223,
+            "grip": 0.689082,
+            "dm_kg_ha": 2041.30305,
+            "height_m": 0.151208,
+            "intake_kg": 2.187934,
+            "unmet_kg": 74.798866,
+            "growth_kg": 66.563678,
+            "decay_kg": 12.648791,
+            "water_out_mm": 3.497255
+          },
+          "friction_cells": {
+            "0.7": 19292,
+            "0.8": 58078,
+            "0.9": 51596,
+            "1.0": 17466
+          },
+          "mean_wetness": 0.0957,
+          "mean_pasture_mu": 0.7507
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 16.015,
+            "sun_azimuth": 226.499,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 37597,
+              "mean_m": 0.183
+            },
+            "Maize": {
+              "n": 935,
+              "mean_m": 2.1996
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.587542,
+            "grip": 0.499107,
+            "dm_kg_ha": 2390.792021,
+            "height_m": 0.177096,
+            "intake_kg": 76.9868,
+            "unmet_kg": -0.0,
+            "growth_kg": 122.396163,
+            "decay_kg": 42.277422,
+            "water_out_mm": 2.736713
+          },
+          "friction_cells": {
+            "0.2": 1595,
+            "0.3": 67467,
+            "0.4": 7014,
+            "0.5": 70356
+          },
+          "mean_wetness": 0.7319,
+          "mean_pasture_mu": 0.4604
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 13.714,
+            "sun_azimuth": 165.624,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 37597,
+              "mean_m": 0.1422
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 10.789496,
+            "wetness": 0.721045,
+            "grip": 0.446657,
+            "dm_kg_ha": 1959.472254,
+            "height_m": 0.145146,
+            "intake_kg": 76.9868,
+            "unmet_kg": 0.0,
+            "growth_kg": 34.803102,
+            "decay_kg": 44.1486,
+            "water_out_mm": 5.079468
+          },
+          "friction_cells": {
+            "0.4": 881,
+            "0.5": 77214,
+            "0.6": 68337
+          },
+          "mean_wetness": 0.685,
+          "mean_pasture_mu": 0.489
+        }
+      }
+    },
+    {
+      "site": "cockle_park",
+      "name": "Cockle Park",
+      "origin_m": [
+        419872.5,
+        591480.5,
+        80.93000030517578
+      ],
+      "size_m": [
+        928,
+        720
+      ],
+      "lat_lon": [
+        55.21716409870325,
+        -1.6892015626123995
+      ],
+      "heights_m": [
+        66.0199966430664,
+        100.26000213623047
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/twins/extent/cockle_park",
+      "inputs": {
+        "ground.tif": "994a818dd8fa851613afe9a049828ae647f0737a09fd1cd9ca022723c2959de0",
+        "first.tif": "0f8b3c63d870a13299aff5592401b928cac72876fdffe298e93b752e91458142",
+        "cover.json": "225b6529358a87e0f7cec7ff2a13a4de52ab63524808f585bb9667103f4daba6",
+        "ground.json": "91a6eee9c9b96e20fa8443fc55b51f611c28fff8c2b260354e4cb3b556f644c2",
+        "first.json": "fd0c973651f585c59837cfc131c012d590a638decddd975b38977e90e855ac2b"
+      },
+      "surveyed": [
+        "2018-12-10"
+      ],
+      "counts": {
+        "water": 14,
+        "building": 33,
+        "road": 15,
+        "woods": 8,
+        "osm_parcel": 9,
+        "yard": 1,
+        "barrier": 8,
+        "ukfields_parcel": 11
+      },
+      "barriers": {
+        "hedge": 7,
+        "fence": 1
+      },
+      "openings": {},
+      "land_m2": {
+        "Other": 77021,
+        "Grass": 237763,
+        "Wheat": 31047,
+        "Barley": 43126,
+        "Oats": 74228,
+        "Maize": 45347,
+        "Oilseed": 0,
+        "Beans": 68183,
+        "Wood": 67817,
+        "Road": 10547,
+        "Building": 13081
+      },
+      "meadow_xy": [
+        47,
+        -184
+      ],
+      "clearance_m": 76.48,
+      "package": {
+        "site": "cockle_park",
+        "name": "FarmVerse-cockle_park.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-cockle_park.zip",
+        "sha256": "3ec64ebc3d789778c955cdf89ad4de5c33f8fccf1535d89501005939873c0530",
+        "bytes": 52969896,
+        "files": 42,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 340,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 32.158,
+            "sun_azimuth": 124.513,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 33216,
+              "mean_m": 0.1659
+            },
+            "Wheat": {
+              "n": 1646,
+              "mean_m": 0.3292
+            },
+            "Barley": {
+              "n": 2192,
+              "mean_m": 0.2983
+            },
+            "Oats": {
+              "n": 3892,
+              "mean_m": 0.3189
+            },
+            "Maize": {
+              "n": 2335,
+              "mean_m": 0.1395
+            },
+            "Beans": {
+              "n": 3576,
+              "mean_m": 0.2385
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.224001,
+            "grip": 0.644599,
+            "dm_kg_ha": 2189.523989,
+            "height_m": 0.162187,
+            "intake_kg": 255.7786,
+            "unmet_kg": 0.0,
+            "growth_kg": 549.79544,
+            "decay_kg": 80.247912,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 401433,
+            "0.6": 266727
+          },
+          "mean_wetness": 0.385,
+          "mean_pasture_mu": 0.6162
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 54.467,
+            "sun_azimuth": 204.477,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 33216,
+              "mean_m": 0.1589
+            },
+            "Wheat": {
+              "n": 1646,
+              "mean_m": 0.9876
+            },
+            "Barley": {
+              "n": 2192,
+              "mean_m": 0.8356
+            },
+            "Oats": {
+              "n": 3892,
+              "mean_m": 1.1262
+            },
+            "Maize": {
+              "n": 2335,
+              "mean_m": 1.9244
+            },
+            "Beans": {
+              "n": 3576,
+              "mean_m": 1.0837
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 14.37628,
+            "wetness": 0.194268,
+            "grip": 0.656041,
+            "dm_kg_ha": 1985.862262,
+            "height_m": 0.147101,
+            "intake_kg": 255.7786,
+            "unmet_kg": 0.0,
+            "growth_kg": 419.072095,
+            "decay_kg": 40.922432,
+            "water_out_mm": 3.497255
+          },
+          "friction_cells": {
+            "0.7": 231981,
+            "0.8": 10547,
+            "0.9": 344415,
+            "1.0": 81217
+          },
+          "mean_wetness": 0.1543,
+          "mean_pasture_mu": 0.7275
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 15.12,
+            "sun_azimuth": 226.238,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 33216,
+              "mean_m": 0.1698
+            },
+            "Wheat": {
+              "n": 1646,
+              "mean_m": 0.1497
+            },
+            "Barley": {
+              "n": 2192,
+              "mean_m": 0.1094
+            },
+            "Oats": {
+              "n": 3892,
+              "mean_m": 0.1295
+            },
+            "Maize": {
+              "n": 2335,
+              "mean_m": 2.2021
+            },
+            "Beans": {
+              "n": 3576,
+              "mean_m": 0.1689
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 3.619961,
+            "wetness": 0.105315,
+            "grip": 0.689906,
+            "dm_kg_ha": 2090.306761,
+            "height_m": 0.154838,
+            "intake_kg": 97.736074,
+            "unmet_kg": 158.042526,
+            "growth_kg": 174.535945,
+            "decay_kg": 122.947044,
+            "water_out_mm": 1.596551
+          },
+          "friction_cells": {
+            "0.2": 3655,
+            "0.3": 421977,
+            "0.5": 10547,
+            "0.6": 231981
+          },
+          "mean_wetness": 0.4185,
+          "mean_pasture_mu": 0.5939
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 12.457,
+            "sun_azimuth": 165.699,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 33216,
+              "mean_m": 0.1467
+            },
+            "Wheat": {
+              "n": 1646,
+              "mean_m": 0.0998
+            },
+            "Barley": {
+              "n": 2192,
+              "mean_m": 0.0796
+            },
+            "Oats": {
+              "n": 3892,
+              "mean_m": 0.0897
+            },
+            "Beans": {
+              "n": 3576,
+              "mean_m": 0.0696
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 5.064908,
+            "wetness": 0.819355,
+            "grip": 0.417574,
+            "dm_kg_ha": 1927.25421,
+            "height_m": 0.14276,
+            "intake_kg": 255.7786,
+            "unmet_kg": 0.0,
+            "growth_kg": 99.660776,
+            "decay_kg": 144.324899,
+            "water_out_mm": 7.996015
+          },
+          "friction_cells": {
+            "0.3": 6,
+            "0.4": 22407,
+            "0.5": 229300,
+            "0.6": 416447
+          },
+          "mean_wetness": 0.7489,
+          "mean_pasture_mu": 0.4686
+        }
+      }
+    },
+    {
+      "site": "coombeshead",
+      "name": "West Coombeshead",
+      "origin_m": [
+        234871.5,
+        73788.5,
+        163.10699462890625
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        50.54049328040674,
+        -4.331748595262153
+      ],
+      "heights_m": [
+        146.06100463867188,
+        179.5760040283203
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/coombeshead",
+      "inputs": {
+        "ground.tif": "725ddf58e25c8307f4defbc8e2e0a69cc7f8f6394403b5f84c3f9a455b218cd9",
+        "first.tif": "677d85499000b8753872f70a3f7de0a1bff4f0eb618bdce47903b7aecf18d83a",
+        "cover.json": "6232ac65adce68473810e6b76ea4dfa4fbfe08954fa90811dee83081e22af1c6",
+        "ground.json": "dbb623e4cd2098dc231f450b72ce33de500b806c01015b904066b69b907ce52f",
+        "first.json": "168f16e4a46c9da8a9346a0bed82ce9a6d32da451ae35a38ad9e562f29400648"
+      },
+      "surveyed": [
+        "2020-01-19"
+      ],
+      "counts": {
+        "road": 14,
+        "building": 16,
+        "water": 2,
+        "woods": 1,
+        "yard": 1,
+        "ukfields_parcel": 4
+      },
+      "barriers": {},
+      "openings": {},
+      "land_m2": {
+        "Other": 40117,
+        "Grass": 70583,
+        "Wheat": 0,
+        "Barley": 0,
+        "Oats": 0,
+        "Maize": 9637,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 8770,
+        "Road": 8318,
+        "Building": 9007
+      },
+      "meadow_xy": [
+        -147,
+        115
+      ],
+      "clearance_m": 61.66,
+      "package": {
+        "site": "coombeshead",
+        "name": "FarmVerse-coombeshead.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-coombeshead.zip",
+        "sha256": "6b9d2175c4808bf07f201c2147f96d941872a0161d5b163a3e8a9c193f64d9fd",
+        "bytes": 32368100,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 37,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 34.721,
+            "sun_azimuth": 121.927,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 37414,
+              "mean_m": 0.1648
+            },
+            "Maize": {
+              "n": 2357,
+              "mean_m": 0.1397
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.503584,
+            "grip": 0.545071,
+            "dm_kg_ha": 2159.864074,
+            "height_m": 0.15999,
+            "intake_kg": 48.890206,
+            "unmet_kg": 26.083594,
+            "growth_kg": 208.063938,
+            "decay_kg": 23.086053,
+            "water_out_mm": 2.694615
+          },
+          "friction_cells": {
+            "0.5": 98198,
+            "0.6": 48234
+          },
+          "mean_wetness": 0.5667,
+          "mean_pasture_mu": 0.5466
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 58.671,
+            "sun_azimuth": 207.588,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 37414,
+              "mean_m": 0.1726
+            },
+            "Maize": {
+              "n": 2357,
+              "mean_m": 1.9255
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.392184,
+            "grip": 0.586098,
+            "dm_kg_ha": 2144.477653,
+            "height_m": 0.15885,
+            "intake_kg": 74.9738,
+            "unmet_kg": 0.0,
+            "growth_kg": 162.263365,
+            "decay_kg": 12.921599,
+            "water_out_mm": 3.497255
+          },
+          "friction_cells": {
+            "0.6": 1097,
+            "0.7": 66452,
+            "0.8": 8318,
+            "0.9": 37452,
+            "1.0": 33113
+          },
+          "mean_wetness": 0.2829,
+          "mean_pasture_mu": 0.6786
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 18.325,
+            "sun_azimuth": 227.262,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 37414,
+              "mean_m": 0.195
+            },
+            "Maize": {
+              "n": 2357,
+              "mean_m": 2.2049
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.592474,
+            "grip": 0.512327,
+            "dm_kg_ha": 2462.829883,
+            "height_m": 0.182432,
+            "intake_kg": 74.9738,
+            "unmet_kg": 0.0,
+            "growth_kg": 112.165104,
+            "decay_kg": 42.433736,
+            "water_out_mm": 3.009787
+          },
+          "friction_cells": {
+            "0.2": 4277,
+            "0.3": 66288,
+            "0.4": 4066,
+            "0.5": 71801
+          },
+          "mean_wetness": 0.7351,
+          "mean_pasture_mu": 0.4696
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 16.986,
+            "sun_azimuth": 165.392,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 37414,
+              "mean_m": 0.1361
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 1.450244,
+            "wetness": 0.708697,
+            "grip": 0.469048,
+            "dm_kg_ha": 1891.724306,
+            "height_m": 0.140128,
+            "intake_kg": 74.9738,
+            "unmet_kg": -0.0,
+            "growth_kg": 35.425084,
+            "decay_kg": 41.507366,
+            "water_out_mm": 5.169425
+          },
+          "friction_cells": {
+            "0.3": 186,
+            "0.4": 1327,
+            "0.5": 75539,
+            "0.6": 69380
+          },
+          "mean_wetness": 0.677,
+          "mean_pasture_mu": 0.5046
+        }
+      }
+    },
+    {
+      "site": "harper",
+      "name": "Harper Adams",
+      "origin_m": [
+        370772.5,
+        320384.5,
+        63.74599838256836
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        52.78024433154824,
+        -2.434745515783982
+      ],
+      "heights_m": [
+        60.643001556396484,
+        67.74800109863281
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/harper",
+      "inputs": {
+        "ground.tif": "3f1735e313671cc7c5ba4f6eff9075003f3133494957a5d856c5375186caaafc",
+        "first.tif": "7e35f1b0c2c395bf4c35fed4236209c725dc85a85b15c92cf31692c1e68fc47c",
+        "cover.json": "6f592abab862d3758abc8a1b12832d33aafba1c8bd17fdf607ff55903c3e0e1a",
+        "ground.json": "2bbc7374dc6e145adfc5d51f9535906d506f121be003b431a7629c102e3327aa",
+        "first.json": "e13e38ae3c053116b8863b6be25acb2ee3abab8af86f177eeeca0ff7d0c6a402"
+      },
+      "surveyed": [
+        "2019-11-19"
+      ],
+      "counts": {
+        "building": 12,
+        "woods": 3,
+        "road": 9,
+        "water": 1,
+        "osm_parcel": 2,
+        "yard": 2,
+        "ukfields_parcel": 5
+      },
+      "barriers": {},
+      "openings": {},
+      "land_m2": {
+        "Other": 73845,
+        "Grass": 14652,
+        "Wheat": 2412,
+        "Barley": 0,
+        "Oats": 0,
+        "Maize": 23469,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 14703,
+        "Road": 2698,
+        "Building": 14653
+      },
+      "meadow_xy": [
+        69,
+        -149
+      ],
+      "clearance_m": 26.0,
+      "package": {
+        "site": "harper",
+        "name": "FarmVerse-harper.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-harper.zip",
+        "sha256": "073e24826d118435cddb99cd01a30d7a5064e136d37b49ea9d89305665ee4d04",
+        "bytes": 31226151,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 87,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 33.516,
+            "sun_azimuth": 123.206,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 24072,
+              "mean_m": 0.1722
+            },
+            "Wheat": {
+              "n": 522,
+              "mean_m": 0.3281
+            },
+            "Maize": {
+              "n": 5541,
+              "mean_m": 0.1393
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.513559,
+            "grip": 0.526825,
+            "dm_kg_ha": 2229.128704,
+            "height_m": 0.165121,
+            "intake_kg": 14.5046,
+            "unmet_kg": 0.0,
+            "growth_kg": 39.225015,
+            "decay_kg": 4.620703,
+            "water_out_mm": 2.694524
+          },
+          "friction_cells": {
+            "0.5": 138364,
+            "0.6": 8068
+          },
+          "mean_wetness": 0.5732,
+          "mean_pasture_mu": 0.5338
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 56.672,
+            "sun_azimuth": 205.993,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 24072,
+              "mean_m": 0.1698
+            },
+            "Wheat": {
+              "n": 522,
+              "mean_m": 0.9844
+            },
+            "Maize": {
+              "n": 5541,
+              "mean_m": 1.9207
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.0,
+            "grip": 0.73,
+            "dm_kg_ha": 2067.016923,
+            "height_m": 0.153112,
+            "intake_kg": 0.0,
+            "unmet_kg": 14.5046,
+            "growth_kg": 0.0,
+            "decay_kg": 2.424021,
+            "water_out_mm": 0.217675
+          },
+          "friction_cells": {
+            "0.8": 15762,
+            "0.9": 112741,
+            "1.0": 17929
+          },
+          "mean_wetness": 0.028,
+          "mean_pasture_mu": 0.7793
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 16.797,
+            "sun_azimuth": 226.743,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 24072,
+              "mean_m": 0.2018
+            },
+            "Wheat": {
+              "n": 522,
+              "mean_m": 0.1492
+            },
+            "Maize": {
+              "n": 5541,
+              "mean_m": 2.1991
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 8.865296,
+            "wetness": 0.729204,
+            "grip": 0.44144,
+            "dm_kg_ha": 2447.201622,
+            "height_m": 0.181274,
+            "intake_kg": 14.5046,
+            "unmet_kg": -0.0,
+            "growth_kg": 21.773631,
+            "decay_kg": 8.15693,
+            "water_out_mm": 6.368742
+          },
+          "friction_cells": {
+            "0.2": 1286,
+            "0.3": 129384,
+            "0.4": 12966,
+            "0.5": 2796
+          },
+          "mean_wetness": 0.824,
+          "mean_pasture_mu": 0.42
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 14.818,
+            "sun_azimuth": 165.552,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 24072,
+              "mean_m": 0.1534
+            },
+            "Wheat": {
+              "n": 522,
+              "mean_m": 0.0995
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 10.397379,
+            "wetness": 0.832537,
+            "grip": 0.400581,
+            "dm_kg_ha": 1990.253624,
+            "height_m": 0.147426,
+            "intake_kg": 14.5046,
+            "unmet_kg": 0.0,
+            "growth_kg": 5.37633,
+            "decay_kg": 8.451813,
+            "water_out_mm": 7.890442
+          },
+          "friction_cells": {
+            "0.4": 2794,
+            "0.5": 20242,
+            "0.6": 123396
+          },
+          "mean_wetness": 0.7574,
+          "mean_pasture_mu": 0.4567
+        }
+      }
+    },
+    {
+      "site": "lower_farm",
+      "name": "Lower Farm",
+      "origin_m": [
+        406932.5,
+        200251.5,
+        98.2800064086914
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        51.70096565125007,
+        -1.9010868736354225
+      ],
+      "heights_m": [
+        95.10200500488281,
+        105.40799713134766
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/lower_farm",
+      "inputs": {
+        "ground.tif": "16ca6d74a5db92c6089b93d0cc02dea9218ac4f13f146894321282809deef263",
+        "first.tif": "dddb69c3e287b921eb79b96ddf6754580156c60d642e2048c033ae3a270dccc3",
+        "cover.json": "5875b74ae846802d1845a72e0fbed4712e944d03b2e01ac439add899d0d016da",
+        "ground.json": "98cd98cb84172f90dedecd9ef168346a989c2061f71f2529960717dbadfa80c6",
+        "first.json": "a5d567f8acb7ccaf1d748f8b42757066eb81d7e17679572092a288d6ee008331"
+      },
+      "surveyed": [
+        "2018-04-20",
+        "2020-01-18"
+      ],
+      "counts": {
+        "building": 22,
+        "woods": 1,
+        "road": 34,
+        "water": 7,
+        "opening": 8,
+        "barrier": 49,
+        "osm_parcel": 4,
+        "yard": 2,
+        "ukfields_parcel": 5
+      },
+      "barriers": {
+        "wall": 22,
+        "hedge": 16,
+        "fence": 11
+      },
+      "openings": {
+        "gate": 8
+      },
+      "land_m2": {
+        "Other": 15538,
+        "Grass": 75682,
+        "Wheat": 0,
+        "Barley": 3839,
+        "Oats": 0,
+        "Maize": 4137,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 28306,
+        "Road": 12024,
+        "Building": 6906
+      },
+      "meadow_xy": [
+        9,
+        -114
+      ],
+      "clearance_m": 62.17,
+      "package": {
+        "site": "lower_farm",
+        "name": "FarmVerse-lower_farm.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-lower_farm.zip",
+        "sha256": "aa45de3d47ab56c205bc145c6a4d0ba4cc0e0ced5096adb5cc4649f1fdba8d3b",
+        "bytes": 33040514,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 99,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 34.102,
+            "sun_azimuth": 122.6,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 38502,
+              "mean_m": 0.162
+            },
+            "Barley": {
+              "n": 896,
+              "mean_m": 0.2989
+            },
+            "Maize": {
+              "n": 1012,
+              "mean_m": 0.1392
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.434742,
+            "grip": 0.561468,
+            "dm_kg_ha": 2130.97877,
+            "height_m": 0.15785,
+            "intake_kg": 81.1173,
+            "unmet_kg": 0.0,
+            "growth_kg": 231.283055,
+            "decay_kg": 24.675032,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 60694,
+            "0.6": 85738
+          },
+          "mean_wetness": 0.522,
+          "mean_pasture_mu": 0.5581
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 57.639,
+            "sun_azimuth": 206.735,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 38502,
+              "mean_m": 0.1471
+            },
+            "Barley": {
+              "n": 896,
+              "mean_m": 0.8368
+            },
+            "Maize": {
+              "n": 1012,
+              "mean_m": 1.9194
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.0,
+            "grip": 0.73,
+            "dm_kg_ha": 1822.533128,
+            "height_m": 0.135002,
+            "intake_kg": 25.547306,
+            "unmet_kg": 55.569994,
+            "growth_kg": 0.0,
+            "decay_kg": 11.975683,
+            "water_out_mm": 0.0
+          },
+          "friction_cells": {
+            "0.8": 85443,
+            "0.9": 43588,
+            "1.0": 17401
+          },
+          "mean_wetness": 0.028,
+          "mean_pasture_mu": 0.7793
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 17.535,
+            "sun_azimuth": 226.986,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 38502,
+              "mean_m": 0.1652
+            },
+            "Barley": {
+              "n": 896,
+              "mean_m": 0.1096
+            },
+            "Maize": {
+              "n": 1012,
+              "mean_m": 2.1973
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.594509,
+            "grip": 0.49943,
+            "dm_kg_ha": 2087.324712,
+            "height_m": 0.154617,
+            "intake_kg": 81.1173,
+            "unmet_kg": 0.0,
+            "growth_kg": 152.09748,
+            "decay_kg": 38.817433,
+            "water_out_mm": 2.95464
+          },
+          "friction_cells": {
+            "0.2": 272,
+            "0.3": 60717,
+            "0.4": 6345,
+            "0.5": 79098
+          },
+          "mean_wetness": 0.7364,
+          "mean_pasture_mu": 0.4606
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 15.863,
+            "sun_azimuth": 165.478,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 38502,
+              "mean_m": 0.1473
+            },
+            "Barley": {
+              "n": 896,
+              "mean_m": 0.0797
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 13.23438,
+            "wetness": 0.843603,
+            "grip": 0.402745,
+            "dm_kg_ha": 1945.930419,
+            "height_m": 0.144143,
+            "intake_kg": 81.1173,
+            "unmet_kg": 0.0,
+            "growth_kg": 30.474935,
+            "decay_kg": 46.216654,
+            "water_out_mm": 8.440978
+          },
+          "friction_cells": {
+            "0.3": 57,
+            "0.4": 15256,
+            "0.5": 62641,
+            "0.6": 68478
+          },
+          "mean_wetness": 0.7646,
+          "mean_pasture_mu": 0.4582
+        }
+      }
+    },
+    {
+      "site": "nafferton",
+      "name": "Nafferton",
+      "origin_m": [
+        406423.5,
+        565683.5,
+        113.12000274658203
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        54.985707386051345,
+        -1.9011543358617855
+      ],
+      "heights_m": [
+        101.69999694824219,
+        119.16000366210938
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/nafferton",
+      "inputs": {
+        "ground.tif": "0f2ab09b3c4312e74a8e5312917576a0fc7ea71c12601d2baf190fd86681fe60",
+        "first.tif": "09ccc814229204040264b3845ed70018b6462f2e655268cc4dc3558f76d344dd",
+        "cover.json": "eef3cb149dbe901163d79b2c6767c30e2eada752e66d9cb1eec4bc49c832661f",
+        "ground.json": "63038680258ad5734fab9f6c0bc340d6035daf9e19cddd7a658c41dc69842b1d",
+        "first.json": "87d8963478e7b80776c573f83b1d89bb246c7c14f801c90c417343222bd54259"
+      },
+      "surveyed": [
+        "2017-12-08"
+      ],
+      "counts": {
+        "building": 15,
+        "woods": 2,
+        "road": 13,
+        "water": 3,
+        "yard": 1,
+        "osm_parcel": 7,
+        "ukfields_parcel": 7
+      },
+      "barriers": {},
+      "openings": {},
+      "land_m2": {
+        "Other": 28075,
+        "Grass": 83526,
+        "Wheat": 0,
+        "Barley": 0,
+        "Oats": 0,
+        "Maize": 6837,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 8741,
+        "Road": 5356,
+        "Building": 13897
+      },
+      "meadow_xy": [
+        -137,
+        101
+      ],
+      "clearance_m": 71.85,
+      "package": {
+        "site": "nafferton",
+        "name": "FarmVerse-nafferton.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-nafferton.zip",
+        "sha256": "ee9a5fbbb750a5e92dc2c81312963ef218977d43463a4738395fa534a15f54d2",
+        "bytes": 31618760,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 61,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 32.288,
+            "sun_azimuth": 124.392,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 40422,
+              "mean_m": 0.1624
+            },
+            "Maize": {
+              "n": 1645,
+              "mean_m": 0.1396
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.361198,
+            "grip": 0.590504,
+            "dm_kg_ha": 2137.242173,
+            "height_m": 0.158314,
+            "intake_kg": 90.7577,
+            "unmet_kg": 0.0,
+            "growth_kg": 259.967518,
+            "decay_kg": 27.687569,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 51723,
+            "0.6": 94709
+          },
+          "mean_wetness": 0.4742,
+          "mean_pasture_mu": 0.5784
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 54.678,
+            "sun_azimuth": 204.612,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 40422,
+              "mean_m": 0.1669
+            },
+            "Maize": {
+              "n": 1645,
+              "mean_m": 1.924
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.132084,
+            "grip": 0.679039,
+            "dm_kg_ha": 2127.39414,
+            "height_m": 0.157585,
+            "intake_kg": 13.045681,
+            "unmet_kg": 77.712019,
+            "growth_kg": 92.887193,
+            "decay_kg": 15.539537,
+            "water_out_mm": 3.497255
+          },
+          "friction_cells": {
+            "0.7": 81700,
+            "0.8": 5573,
+            "0.9": 42197,
+            "1.0": 16962
+          },
+          "mean_wetness": 0.1139,
+          "mean_pasture_mu": 0.7436
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 15.28,
+            "sun_azimuth": 226.283,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 40422,
+              "mean_m": 0.1981
+            },
+            "Maize": {
+              "n": 1645,
+              "mean_m": 2.2029
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 7.316939,
+            "wetness": 0.564403,
+            "grip": 0.512137,
+            "dm_kg_ha": 2542.463358,
+            "height_m": 0.188331,
+            "intake_kg": 90.7577,
+            "unmet_kg": 0.0,
+            "growth_kg": 130.544701,
+            "decay_kg": 53.044982,
+            "water_out_mm": 2.16343
+          },
+          "friction_cells": {
+            "0.2": 1480,
+            "0.3": 57679,
+            "0.4": 2583,
+            "0.5": 84690
+          },
+          "mean_wetness": 0.7169,
+          "mean_pasture_mu": 0.4695
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 12.682,
+            "sun_azimuth": 165.686,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 40422,
+              "mean_m": 0.1414
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 11.707487,
+            "wetness": 0.775996,
+            "grip": 0.43015,
+            "dm_kg_ha": 1941.304697,
+            "height_m": 0.1438,
+            "intake_kg": 90.7577,
+            "unmet_kg": 0.0,
+            "growth_kg": 38.343653,
+            "decay_kg": 51.573163,
+            "water_out_mm": 6.67084
+          },
+          "friction_cells": {
+            "0.3": 174,
+            "0.4": 3920,
+            "0.5": 84303,
+            "0.6": 58035
+          },
+          "mean_wetness": 0.7207,
+          "mean_pasture_mu": 0.4774
+        }
+      }
+    },
+    {
+      "site": "north_wyke",
+      "name": "North Wyke",
+      "origin_m": [
+        265984.5,
+        98136.5,
+        185.01300048828125
+      ],
+      "size_m": [
+        1104,
+        960
+      ],
+      "lat_lon": [
+        50.76729287263588,
+        -3.9017695622400685
+      ],
+      "heights_m": [
+        134.00599670410156,
+        185.35899353027344
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/twins/extent/north_wyke",
+      "inputs": {
+        "ground.tif": "aebe6a8831498a98409adb6a56c6b9451fad31df58742fec7fa8a2d53cfbd522",
+        "first.tif": "9811a9a4687434f7cf3c0d9694f326256df1ddcd6867ea90d6d43148af80d6e0",
+        "cover.json": "1feddcf41ad882a40c5481077c77ab501965acc8957204b07399456bc6e2c5dd",
+        "ground.json": "eb4dfdff7a416781ecbe9d22f9aaebe4dfc874aa007189a815b35784d9e55f89",
+        "first.json": "b0611ab7d8d2e1ac508492f31c655c7d2362e9a3d21f24a2c0fc95dd4c584b01"
+      },
+      "surveyed": [
+        "2021-04-11"
+      ],
+      "counts": {
+        "building": 25,
+        "road": 24,
+        "woods": 16,
+        "water": 10,
+        "ukfields_parcel": 17
+      },
+      "barriers": {},
+      "openings": {},
+      "land_m2": {
+        "Other": 33595,
+        "Grass": 620606,
+        "Wheat": 0,
+        "Barley": 18469,
+        "Oats": 27452,
+        "Maize": 3676,
+        "Oilseed": 0,
+        "Beans": 0,
+        "Wood": 323840,
+        "Road": 16793,
+        "Building": 15409
+      },
+      "meadow_xy": [
+        -371,
+        -325
+      ],
+      "clearance_m": 97.33,
+      "package": {
+        "site": "north_wyke",
+        "name": "FarmVerse-north_wyke.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-north_wyke.zip",
+        "sha256": "3c5c7660ef49351ac2da5b5fc399dec4c1436251b8992beb8528980170c34820",
+        "bytes": 73942260,
+        "files": 42,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 1308,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.7661,
+            "friction": 0.5033,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 34.601,
+            "sun_azimuth": 122.06,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.3951,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 40654,
+              "mean_m": 0.1594
+            },
+            "Barley": {
+              "n": 604,
+              "mean_m": 0.2997
+            },
+            "Oats": {
+              "n": 943,
+              "mean_m": 0.319
+            },
+            "Maize": {
+              "n": 109,
+              "mean_m": 0.1382
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.248516,
+            "grip": 0.641295,
+            "dm_kg_ha": 2093.599303,
+            "height_m": 0.155081,
+            "intake_kg": 651.8941,
+            "unmet_kg": -0.0,
+            "growth_kg": 1668.194606,
+            "decay_kg": 195.089431,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.4": 52944,
+            "0.5": 397877,
+            "0.6": 609019
+          },
+          "mean_wetness": 0.4297,
+          "mean_pasture_mu": 0.5999
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.0896,
+            "friction": 0.8889,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 58.47,
+            "sun_azimuth": 207.417,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7881,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 40654,
+              "mean_m": 0.1413
+            },
+            "Barley": {
+              "n": 604,
+              "mean_m": 0.8391
+            },
+            "Oats": {
+              "n": 943,
+              "mean_m": 1.1249
+            },
+            "Maize": {
+              "n": 109,
+              "mean_m": 1.9168
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 2.654072,
+            "wetness": 0.0,
+            "grip": 0.73,
+            "dm_kg_ha": 1780.7807,
+            "height_m": 0.13191,
+            "intake_kg": 0.0,
+            "unmet_kg": 651.8941,
+            "growth_kg": 0.0,
+            "decay_kg": 93.858608,
+            "water_out_mm": 2.654072
+          },
+          "friction_cells": {
+            "0.8": 609024,
+            "0.9": 307232,
+            "1.0": 143584
+          },
+          "mean_wetness": 0.0314,
+          "mean_pasture_mu": 0.7777
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 18.171,
+            "sun_azimuth": 227.207,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 40654,
+              "mean_m": 0.1526
+            },
+            "Barley": {
+              "n": 604,
+              "mean_m": 0.1099
+            },
+            "Oats": {
+              "n": 943,
+              "mean_m": 0.1297
+            },
+            "Maize": {
+              "n": 109,
+              "mean_m": 2.1765
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 3.043858,
+            "wetness": 0.670208,
+            "grip": 0.490695,
+            "dm_kg_ha": 2025.36306,
+            "height_m": 0.150027,
+            "intake_kg": 651.8941,
+            "unmet_kg": 0.0,
+            "growth_kg": 1256.868606,
+            "decay_kg": 302.563184,
+            "water_out_mm": 5.458983
+          },
+          "friction_cells": {
+            "0.2": 9180,
+            "0.3": 441808,
+            "0.4": 233174,
+            "0.5": 375678
+          },
+          "mean_wetness": 0.7856,
+          "mean_pasture_mu": 0.4545
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.6922,
+            "friction": 0.5455,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 16.767,
+            "sun_azimuth": 165.409,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4343,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 40654,
+              "mean_m": 0.1352
+            },
+            "Barley": {
+              "n": 604,
+              "mean_m": 0.0799
+            },
+            "Oats": {
+              "n": 943,
+              "mean_m": 0.0898
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 6.797268,
+            "wetness": 0.777239,
+            "grip": 0.452306,
+            "dm_kg_ha": 1868.94782,
+            "height_m": 0.138441,
+            "intake_kg": 651.8941,
+            "unmet_kg": 0.0,
+            "growth_kg": 286.828276,
+            "decay_kg": 356.640813,
+            "water_out_mm": 7.514977
+          },
+          "friction_cells": {
+            "0.3": 172,
+            "0.4": 30345,
+            "0.5": 956796,
+            "0.6": 72527
+          },
+          "mean_wetness": 0.7475,
+          "mean_pasture_mu": 0.4803
+        }
+      }
+    },
+    {
+      "site": "rothamsted",
+      "name": "Rothamsted",
+      "origin_m": [
+        512183.5,
+        213613.5,
+        129.58399963378906
+      ],
+      "size_m": [
+        704,
+        448
+      ],
+      "lat_lon": [
+        51.80991002773803,
+        -0.37415944209162894
+      ],
+      "heights_m": [
+        121.31400299072266,
+        131.31500244140625
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/rothamsted",
+      "inputs": {
+        "ground.tif": "acb5123632e50e38bebb89d2e8c1b9d42177a6808224b8c3bc829109ae70e844",
+        "first.tif": "0ac5cceffef0843b3d439153104a28f41a3129c25aaed66366e79de9024fce69",
+        "cover.json": "4e0077a82b85c2bce649c058a15d5e7cf9b8c3d9d2e46c8d86ec5e3e9a7e41c2",
+        "ground.json": "6154fae7b3c663d860aefc7ceb44bfcba7ff326c8360710d4dbefcf7f2d772fe",
+        "first.json": "7680432ccf32bb9fbadcc44a6bc909eaca764cc9f0f04c1bb4acfeba75f28574"
+      },
+      "surveyed": [
+        "2020-12-12"
+      ],
+      "counts": {
+        "road": 25,
+        "building": 15,
+        "woods": 3,
+        "water": 2,
+        "osm_parcel": 17,
+        "barrier": 12,
+        "yard": 1,
+        "ukfields_parcel": 12
+      },
+      "barriers": {
+        "fence": 8,
+        "wall": 1,
+        "hedge": 3
+      },
+      "openings": {},
+      "land_m2": {
+        "Other": 37941,
+        "Grass": 58208,
+        "Wheat": 95112,
+        "Barley": 55232,
+        "Oats": 7679,
+        "Maize": 18298,
+        "Oilseed": 8901,
+        "Beans": 0,
+        "Wood": 15047,
+        "Road": 12849,
+        "Building": 6125
+      },
+      "meadow_xy": [
+        293,
+        127
+      ],
+      "clearance_m": 52.95,
+      "package": {
+        "site": "rothamsted",
+        "name": "FarmVerse-rothamsted.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-rothamsted.zip",
+        "sha256": "c4a8e769c20cc104e5243c8685ae05eb6b5f48d2d122e4c7cc60ff639e427465",
+        "bytes": 43584331,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 42,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.6156,
+            "friction": 0.5891,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 34.043,
+            "sun_azimuth": 122.662,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4758,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 27299,
+              "mean_m": 0.1831
+            },
+            "Wheat": {
+              "n": 10563,
+              "mean_m": 0.3284
+            },
+            "Barley": {
+              "n": 6088,
+              "mean_m": 0.299
+            },
+            "Oats": {
+              "n": 843,
+              "mean_m": 0.3176
+            },
+            "Maize": {
+              "n": 2030,
+              "mean_m": 0.1396
+            },
+            "Oilseed": {
+              "n": 937,
+              "mean_m": 1.1232
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.333725,
+            "grip": 0.597965,
+            "dm_kg_ha": 2294.714113,
+            "height_m": 0.169979,
+            "intake_kg": 16.550237,
+            "unmet_kg": 46.811963,
+            "growth_kg": 163.254504,
+            "decay_kg": 20.722725,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 6682,
+            "0.6": 295861,
+            "0.7": 12849
+          },
+          "mean_wetness": 0.4324,
+          "mean_pasture_mu": 0.5953
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.072,
+            "friction": 0.899,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 57.541,
+            "sun_azimuth": 206.658,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7994,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 27299,
+              "mean_m": 0.1674
+            },
+            "Wheat": {
+              "n": 10563,
+              "mean_m": 0.9852
+            },
+            "Barley": {
+              "n": 6088,
+              "mean_m": 0.8372
+            },
+            "Oats": {
+              "n": 843,
+              "mean_m": 1.1217
+            },
+            "Maize": {
+              "n": 2030,
+              "mean_m": 1.9222
+            },
+            "Oilseed": {
+              "n": 937,
+              "mean_m": 1.4203
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.0,
+            "grip": 0.73,
+            "dm_kg_ha": 2100.446401,
+            "height_m": 0.155589,
+            "intake_kg": 63.3622,
+            "unmet_kg": 0.0,
+            "growth_kg": 0.0,
+            "decay_kg": 10.816753,
+            "water_out_mm": 0.0
+          },
+          "friction_cells": {
+            "0.8": 70044,
+            "0.9": 209348,
+            "1.0": 36000
+          },
+          "mean_wetness": 0.0252,
+          "mean_pasture_mu": 0.7807
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 0.99,
+            "friction": 0.3757,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 17.461,
+            "sun_azimuth": 226.961,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2823,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 27299,
+              "mean_m": 0.1745
+            },
+            "Wheat": {
+              "n": 10563,
+              "mean_m": 0.1493
+            },
+            "Barley": {
+              "n": 6088,
+              "mean_m": 0.1096
+            },
+            "Oats": {
+              "n": 843,
+              "mean_m": 0.1289
+            },
+            "Maize": {
+              "n": 2030,
+              "mean_m": 2.2026
+            },
+            "Oilseed": {
+              "n": 937,
+              "mean_m": 0.1392
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 20.231614,
+            "wetness": 0.780776,
+            "grip": 0.421043,
+            "dm_kg_ha": 2207.18327,
+            "height_m": 0.163495,
+            "intake_kg": 63.3622,
+            "unmet_kg": -0.0,
+            "growth_kg": 99.283093,
+            "decay_kg": 32.119627,
+            "water_out_mm": 7.701162
+          },
+          "friction_cells": {
+            "0.3": 244129,
+            "0.4": 57786,
+            "0.5": 13477
+          },
+          "mean_wetness": 0.854,
+          "mean_pasture_mu": 0.4074
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.5562,
+            "friction": 0.623,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 15.757,
+            "sun_azimuth": 165.486,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.5087,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 27299,
+              "mean_m": 0.1547
+            },
+            "Wheat": {
+              "n": 10563,
+              "mean_m": 0.0995
+            },
+            "Barley": {
+              "n": 6088,
+              "mean_m": 0.0797
+            },
+            "Oats": {
+              "n": 843,
+              "mean_m": 0.0893
+            },
+            "Oilseed": {
+              "n": 937,
+              "mean_m": 0.2094
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.537539,
+            "grip": 0.517364,
+            "dm_kg_ha": 1975.731307,
+            "height_m": 0.14635,
+            "intake_kg": 63.3622,
+            "unmet_kg": 0.0,
+            "growth_kg": 28.261077,
+            "decay_kg": 36.637285,
+            "water_out_mm": 0.817044
+          },
+          "friction_cells": {
+            "0.5": 37385,
+            "0.6": 263653,
+            "0.7": 14354
+          },
+          "mean_wetness": 0.5441,
+          "mean_pasture_mu": 0.5491
+        }
+      }
+    },
+    {
+      "site": "sutton",
+      "name": "Sutton",
+      "origin_m": [
+        450554.5,
+        327052.5,
+        37.774173736572266
+      ],
+      "size_m": [
+        416,
+        352
+      ],
+      "lat_lon": [
+        52.8386221425067,
+        -1.2509504398579108
+      ],
+      "heights_m": [
+        33.27000045776367,
+        42.689998626708984
+      ],
+      "crs": "EPSG:27700",
+      "vertical": "ODN",
+      "frame": "X east, Y north, Z up; add origin_m to obtain BNG / ODN",
+      "terrain": "data/sutton",
+      "inputs": {
+        "ground.tif": "bc89bd2a38d139a706894843960c53aede82ac5261d50ba5458ccf55b4fc26de",
+        "first.tif": "d54e6a6b37fb3be027a603bfd56e2f3f6618f470eb3c6e5a3c94b4351e33fc9a",
+        "cover.json": "f7f3c0a681f799739405eafe15f1f283e3c6dc331aafcb67ea61e09664b2c509",
+        "ground.json": "bb41697efcfde2d4c4f7c0b3a5eebbb4c3d66af7d66c6397d084315cc502433f",
+        "first.json": "ca701ee3b41b3b12a54d9f445b44ed026f1116ef2c6d61c5b7a8803e38bcee1c"
+      },
+      "surveyed": [
+        "2018-01-25"
+      ],
+      "counts": {
+        "building": 17,
+        "woods": 6,
+        "water": 4,
+        "road": 11,
+        "osm_parcel": 1,
+        "yard": 1,
+        "barrier": 9,
+        "ukfields_parcel": 4
+      },
+      "barriers": {
+        "wall": 9
+      },
+      "openings": {},
+      "land_m2": {
+        "Other": 32344,
+        "Grass": 25406,
+        "Wheat": 38464,
+        "Barley": 5231,
+        "Oats": 0,
+        "Maize": 4707,
+        "Oilseed": 0,
+        "Beans": 2161,
+        "Wood": 14375,
+        "Road": 5492,
+        "Building": 18252
+      },
+      "meadow_xy": [
+        152,
+        -122
+      ],
+      "clearance_m": 34.48,
+      "package": {
+        "site": "sutton",
+        "name": "FarmVerse-sutton.zip",
+        "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-sutton.zip",
+        "sha256": "82d83da07af1fcd644f2582d7ff3518023fc313dea98b1320d83d60f1efe8872",
+        "bytes": 31852596,
+        "files": 43,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      },
+      "trees": 51,
+      "presets": {
+        "spring": {
+          "file": "twin_spring.usd",
+          "condition": {
+            "sun": 0.11,
+            "sky": 810,
+            "fog_m": 34,
+            "wet": 0.684,
+            "friction": 0.5501,
+            "wind": 0.12,
+            "rain": 0,
+            "bearing_noise_deg": 5.0,
+            "height": 0.41,
+            "density": 0.91,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "fog",
+            "growth": "short",
+            "sun_elevation": 33.484,
+            "sun_azimuth": 123.239,
+            "hdri": "farmland_overcast",
+            "season": "spring",
+            "heights": {
+              "Grass": 0.2,
+              "Wheat": 0.33,
+              "Barley": 0.3,
+              "Oats": 0.32,
+              "Maize": 0.14,
+              "Oilseed": 1.13,
+              "Beans": 0.24
+            },
+            "rotation": null,
+            "dynamic": 0.4386,
+            "solar_hour": 9,
+            "day_of_year": 105
+          },
+          "plants": {
+            "Grass": {
+              "n": 26709,
+              "mean_m": 0.1716
+            },
+            "Wheat": {
+              "n": 9049,
+              "mean_m": 0.3286
+            },
+            "Barley": {
+              "n": 1217,
+              "mean_m": 0.2995
+            },
+            "Maize": {
+              "n": 1108,
+              "mean_m": 0.1392
+            },
+            "Beans": {
+              "n": 493,
+              "mean_m": 0.239
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.402703,
+            "grip": 0.573233,
+            "dm_kg_ha": 2225.34251,
+            "height_m": 0.16484,
+            "intake_kg": 26.4407,
+            "unmet_kg": 0.0,
+            "growth_kg": 72.228532,
+            "decay_kg": 8.407588,
+            "water_out_mm": 2.691894
+          },
+          "friction_cells": {
+            "0.5": 106017,
+            "0.6": 40415
+          },
+          "mean_wetness": 0.5012,
+          "mean_pasture_mu": 0.5663
+        },
+        "summer": {
+          "file": "twin_summer.usd",
+          "condition": {
+            "sun": 1.0,
+            "sky": 790,
+            "fog_m": 0,
+            "wet": 0.08,
+            "friction": 0.8944,
+            "wind": 0.18,
+            "rain": 0,
+            "bearing_noise_deg": 0.5,
+            "height": 1.34,
+            "density": 1.0,
+            "leaf_rgb": [
+              1.78,
+              0.94,
+              0.74
+            ],
+            "weather": "clear",
+            "growth": "ripe",
+            "sun_elevation": 56.619,
+            "sun_azimuth": 205.954,
+            "hdri": "farm_field_puresky",
+            "season": "summer",
+            "heights": {
+              "Grass": 0.48,
+              "Wheat": 0.99,
+              "Barley": 0.84,
+              "Oats": 1.13,
+              "Maize": 1.93,
+              "Oilseed": 1.43,
+              "Beans": 1.09
+            },
+            "rotation": null,
+            "dynamic": 0.7942,
+            "solar_hour": 13,
+            "day_of_year": 196
+          },
+          "plants": {
+            "Grass": {
+              "n": 26709,
+              "mean_m": 0.1461
+            },
+            "Wheat": {
+              "n": 9049,
+              "mean_m": 0.9859
+            },
+            "Barley": {
+              "n": 1217,
+              "mean_m": 0.8374
+            },
+            "Maize": {
+              "n": 1108,
+              "mean_m": 1.9218
+            },
+            "Beans": {
+              "n": 493,
+              "mean_m": 1.0845
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.0,
+            "grip": 0.73,
+            "dm_kg_ha": 1811.47927,
+            "height_m": 0.134184,
+            "intake_kg": 0.0,
+            "unmet_kg": 26.4407,
+            "growth_kg": 0.0,
+            "decay_kg": 3.872513,
+            "water_out_mm": 0.711213
+          },
+          "friction_cells": {
+            "0.8": 29263,
+            "0.9": 96845,
+            "1.0": 20324
+          },
+          "mean_wetness": 0.028,
+          "mean_pasture_mu": 0.7793
+        },
+        "autumn": {
+          "file": "twin_autumn.usd",
+          "condition": {
+            "sun": 0.04,
+            "sky": 590,
+            "fog_m": 85,
+            "wet": 1.0,
+            "friction": 0.37,
+            "wind": 0.9,
+            "rain": 1800,
+            "bearing_noise_deg": 3.0,
+            "height": 0.41,
+            "density": 0.78,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "rain",
+            "growth": "short",
+            "sun_elevation": 16.757,
+            "sun_azimuth": 226.73,
+            "hdri": "farmland_overcast",
+            "season": "autumn",
+            "heights": {
+              "Grass": 0.29,
+              "Wheat": 0.15,
+              "Barley": 0.11,
+              "Oats": 0.13,
+              "Maize": 2.21,
+              "Oilseed": 0.14,
+              "Beans": 0.17
+            },
+            "rotation": null,
+            "dynamic": 0.2775,
+            "solar_hour": 15,
+            "day_of_year": 288
+          },
+          "plants": {
+            "Grass": {
+              "n": 26709,
+              "mean_m": 0.2038
+            },
+            "Wheat": {
+              "n": 9049,
+              "mean_m": 0.1494
+            },
+            "Barley": {
+              "n": 1217,
+              "mean_m": 0.1098
+            },
+            "Maize": {
+              "n": 1108,
+              "mean_m": 2.1993
+            },
+            "Beans": {
+              "n": 493,
+              "mean_m": 0.1691
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 21.378441,
+            "wetness": 0.571044,
+            "grip": 0.507904,
+            "dm_kg_ha": 2576.249593,
+            "height_m": 0.190833,
+            "intake_kg": 26.4407,
+            "unmet_kg": 0.0,
+            "growth_kg": 37.25013,
+            "decay_kg": 15.661478,
+            "water_out_mm": 2.337334
+          },
+          "friction_cells": {
+            "0.2": 3441,
+            "0.3": 113728,
+            "0.4": 446,
+            "0.5": 28817
+          },
+          "mean_wetness": 0.7212,
+          "mean_pasture_mu": 0.4665
+        },
+        "winter": {
+          "file": "twin_winter.usd",
+          "condition": {
+            "sun": 0.13,
+            "sky": 990,
+            "fog_m": 300,
+            "wet": 0.618,
+            "friction": 0.5877,
+            "wind": 0.42,
+            "rain": 0,
+            "bearing_noise_deg": 1.0,
+            "height": 0.41,
+            "density": 0.62,
+            "leaf_rgb": [
+              0.68,
+              1.04,
+              0.97
+            ],
+            "weather": "overcast",
+            "growth": "short",
+            "sun_elevation": 14.761,
+            "sun_azimuth": 165.556,
+            "hdri": "farmland_overcast",
+            "season": "winter",
+            "heights": {
+              "Grass": 0.09,
+              "Wheat": 0.1,
+              "Barley": 0.08,
+              "Oats": 0.09,
+              "Maize": 0.0,
+              "Oilseed": 0.21,
+              "Beans": 0.07
+            },
+            "rotation": null,
+            "dynamic": 0.4745,
+            "solar_hour": 11,
+            "day_of_year": 15
+          },
+          "plants": {
+            "Grass": {
+              "n": 26709,
+              "mean_m": 0.1518
+            },
+            "Wheat": {
+              "n": 9049,
+              "mean_m": 0.0996
+            },
+            "Barley": {
+              "n": 1217,
+              "mean_m": 0.0799
+            },
+            "Beans": {
+              "n": 493,
+              "mean_m": 0.0695
+            }
+          },
+          "mode": "rotation",
+          "daily": {
+            "rain_mm": 0.0,
+            "wetness": 0.595032,
+            "grip": 0.49828,
+            "dm_kg_ha": 1948.341669,
+            "height_m": 0.144322,
+            "intake_kg": 26.4407,
+            "unmet_kg": -0.0,
+            "growth_kg": 12.128345,
+            "decay_kg": 15.076169,
+            "water_out_mm": 1.788762
+          },
+          "friction_cells": {
+            "0.4": 54,
+            "0.5": 36101,
+            "0.6": 110277
+          },
+          "mean_wetness": 0.6031,
+          "mean_pasture_mu": 0.5251
+        }
+      }
+    },
+    {
+      "site": "boat_field",
+      "name": "Boat Field · Colchester",
+      "origin_m": [
+        600382.5,
+        226714.5,
+        23.940000534057617
+      ],
+      "size_m": [
+        512,
+        416
+      ],
+      "lat_lon": [
+        51.90292406546503,
+        0.911386750115141
+      ],
+      "heights_m": [
+        10.819999694824219,
+        34.68600082397461
+      ],
+      "surveyed": [
+        "2018-01-25",
+        "2018-02-16",
+        "2022-01-21"
+      ],
+      "land_m2": {
+        "Grass": 88832
+      }
+    },
+    {
+      "site": "bowland_bng",
+      "name": "Bowland",
+      "origin_m": [
+        360510.5,
+        453240.5,
+        241.07899475097656
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.973713092104255,
+        -2.6035322961713967
+      ],
+      "heights_m": [
+        223.7220001220703,
+        261.3970031738281
+      ],
+      "surveyed": [
+        "2020-11-30"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "broadbalk",
+      "name": "Rothamsted · Broadbalk, Harpenden",
+      "origin_m": [
+        512263.5,
+        213565.5,
+        129.26199340820312
+      ],
+      "size_m": [
+        384,
+        224
+      ],
+      "lat_lon": [
+        51.80946259177753,
+        -0.3730150646518237
+      ],
+      "heights_m": [
+        124.76300048828125,
+        130.822998046875
+      ],
+      "surveyed": [
+        "2020-12-12"
+      ],
+      "land_m2": {
+        "Grass": 10771
+      }
+    },
+    {
+      "site": "brue_bng",
+      "name": "Brue",
+      "origin_m": [
+        344740.5,
+        141280.5,
+        9.570000648498535
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.168084724031125,
+        -2.7917348371876693
+      ],
+      "heights_m": [
+        1.878000020980835,
+        12.067999839782715
+      ],
+      "surveyed": [
+        "2021-11-22"
+      ],
+      "land_m2": {
+        "Grass": 30148
+      }
+    },
+    {
+      "site": "crewe_bng",
+      "name": "Crewe",
+      "origin_m": [
+        371230.5,
+        358740.5,
+        48.047000885009766
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.125050470234584,
+        -2.43137478673498
+      ],
+      "heights_m": [
+        45.6150016784668,
+        50.474998474121094
+      ],
+      "surveyed": [
+        "2021-04-09"
+      ],
+      "land_m2": {
+        "Grass": 48280
+      }
+    },
+    {
+      "site": "dean_bng",
+      "name": "Dean",
+      "origin_m": [
+        366340.5,
+        230490.5,
+        50.854000091552734
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.97185796983188,
+        -2.4913912035065713
+      ],
+      "heights_m": [
+        47.76300048828125,
+        54.983001708984375
+      ],
+      "surveyed": [
+        "2019-02-24"
+      ],
+      "land_m2": {
+        "Grass": 22339
+      }
+    },
+    {
+      "site": "dove_bng",
+      "name": "Dove",
+      "origin_m": [
+        416280.5,
+        343650.5,
+        166.71800231933594
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        52.989943807954106,
+        -1.7589188625763772
+      ],
+      "heights_m": [
+        146.30499267578125,
+        170.78500366210938
+      ],
+      "surveyed": [
+        "2022-01-05"
+      ],
+      "land_m2": {
+        "Grass": 38176
+      }
+    },
+    {
+      "site": "edenvale_bng",
+      "name": "Edenvale",
+      "origin_m": [
+        356220.5,
+        543630.5,
+        191.64999389648438
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.78565239461378,
+        -2.6822754274630483
+      ],
+      "heights_m": [
+        185.86599731445312,
+        205.05799865722656
+      ],
+      "surveyed": [
+        "2021-03-01"
+      ],
+      "land_m2": {
+        "Grass": 52912
+      }
+    },
+    {
+      "site": "exeter_bng",
+      "name": "Exeter",
+      "origin_m": [
+        294260.5,
+        92720.5,
+        25.624000549316406
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.72445433487821,
+        -3.4994123312124237
+      ],
+      "heights_m": [
+        23.766000747680664,
+        35.54399871826172
+      ],
+      "surveyed": [
+        "2020-03-22"
+      ],
+      "land_m2": {
+        "Grass": 21184
+      }
+    },
+    {
+      "site": "hereford_bng",
+      "name": "Hereford",
+      "origin_m": [
+        343130.5,
+        247830.5,
+        188.57699584960938
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        52.1258438741794,
+        -2.832120384211576
+      ],
+      "heights_m": [
+        174.3820037841797,
+        202.33999633789062
+      ],
+      "surveyed": [
+        "2019-02-26"
+      ],
+      "land_m2": {
+        "Grass": 57559
+      }
+    },
+    {
+      "site": "lavant_bng",
+      "name": "Lavant",
+      "origin_m": [
+        485130.5,
+        109370.5,
+        43.393001556396484
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.8775700896134,
+        -0.7913581374913871
+      ],
+      "heights_m": [
+        36.731998443603516,
+        46.80400085449219
+      ],
+      "surveyed": [
+        "2018-12-10"
+      ],
+      "land_m2": {
+        "Grass": 12461
+      }
+    },
+    {
+      "site": "loddon_bng",
+      "name": "Loddon",
+      "origin_m": [
+        471110.5,
+        163470.5,
+        60.19599914550781
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.36585612342219,
+        -0.9799422874604752
+      ],
+      "heights_m": [
+        55.68899917602539,
+        71.61300659179688
+      ],
+      "surveyed": [
+        "2019-01-23"
+      ],
+      "land_m2": {
+        "Grass": 34797
+      }
+    },
+    {
+      "site": "lune_bng",
+      "name": "Lune",
+      "origin_m": [
+        351200.5,
+        470100.5,
+        47.58000183105469
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.124433821408786,
+        -2.748175388135721
+      ],
+      "heights_m": [
+        38.64099884033203,
+        59.83300018310547
+      ],
+      "surveyed": [
+        "2020-11-30"
+      ],
+      "land_m2": {
+        "Grass": 57531
+      }
+    },
+    {
+      "site": "otter_bng",
+      "name": "Otter",
+      "origin_m": [
+        310500.5,
+        98520.5,
+        74.56000518798828
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.77933059416411,
+        -3.27081204218448
+      ],
+      "heights_m": [
+        68.0530014038086,
+        81.10900115966797
+      ],
+      "surveyed": [
+        "2019-03-26"
+      ],
+      "land_m2": {
+        "Grass": 46259
+      }
+    },
+    {
+      "site": "parrett_bng",
+      "name": "Parrett",
+      "origin_m": [
+        336720.5,
+        130690.5,
+        5.3535003662109375
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.0720380832385,
+        -2.9045653872776462
+      ],
+      "heights_m": [
+        3.028249979019165,
+        6.559000015258789
+      ],
+      "surveyed": [
+        "2019-09-13",
+        "2020-02-05",
+        "2021-05-27",
+        "2021-11-22"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "rangeplot02_bng",
+      "name": "Rangeplot02",
+      "origin_m": [
+        357630.5,
+        134613.5,
+        37.948001861572266
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.109241086971934,
+        -2.6066006326925937
+      ],
+      "heights_m": [
+        33.832000732421875,
+        41.46799850463867
+      ],
+      "surveyed": [
+        "2021-02-10"
+      ],
+      "land_m2": {
+        "Grass": 45502
+      }
+    },
+    {
+      "site": "rangeplot04_bng",
+      "name": "Rangeplot04",
+      "origin_m": [
+        338216.5,
+        532105.5,
+        308.0350036621094
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.68019949509829,
+        -2.9597408810861525
+      ],
+      "heights_m": [
+        297.7590026855469,
+        318.04998779296875
+      ],
+      "surveyed": [
+        "2019-12-31"
+      ],
+      "land_m2": {
+        "Grass": 31808
+      }
+    },
+    {
+      "site": "rangeplot05_bng",
+      "name": "Rangeplot05",
+      "origin_m": [
+        320473.5,
+        136574.5,
+        128.3699951171875
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.12291245633343,
+        -3.1377129271814126
+      ],
+      "heights_m": [
+        117.81300354003906,
+        131.7449951171875
+      ],
+      "surveyed": [
+        "2019-01-02"
+      ],
+      "land_m2": {
+        "Grass": 39766
+      }
+    },
+    {
+      "site": "rangeplot07_bng",
+      "name": "Rangeplot07",
+      "origin_m": [
+        350122.5,
+        527930.5,
+        142.85499572753906
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.64400568260803,
+        -2.7743933936353606
+      ],
+      "heights_m": [
+        138.5800018310547,
+        152.9770050048828
+      ],
+      "surveyed": [
+        "2019-12-31",
+        "2021-03-01"
+      ],
+      "land_m2": {
+        "Grass": 37579
+      }
+    },
+    {
+      "site": "ribble_bng",
+      "name": "Ribble",
+      "origin_m": [
+        341870.5,
+        439620.5,
+        12.109999656677246
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.84955041146062,
+        -2.8850872788064708
+      ],
+      "heights_m": [
+        8.819999694824219,
+        19.389999389648438
+      ],
+      "surveyed": [
+        "2018-01-26"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "tame_bng",
+      "name": "Tame",
+      "origin_m": [
+        422540.5,
+        310280.5,
+        63.314998626708984
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        52.689746884813964,
+        -1.667959558281272
+      ],
+      "heights_m": [
+        59.91299819946289,
+        67.406005859375
+      ],
+      "surveyed": [
+        "2021-02-13"
+      ],
+      "land_m2": {
+        "Grass": 31830
+      }
+    },
+    {
+      "site": "taw_bng",
+      "name": "Taw",
+      "origin_m": [
+        256924.5,
+        121459.5,
+        137.875
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.97472590422019,
+        -4.0392910511753835
+      ],
+      "heights_m": [
+        117.71299743652344,
+        140.04200744628906
+      ],
+      "surveyed": [
+        "2021-11-25"
+      ],
+      "land_m2": {
+        "Grass": 49446
+      }
+    },
+    {
+      "site": "testvalley_bng",
+      "name": "Testvalley",
+      "origin_m": [
+        434500.5,
+        131600.5,
+        30.156999588012695
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.082692083672065,
+        -1.5088411499902585
+      ],
+      "heights_m": [
+        28.610000610351562,
+        31.167999267578125
+      ],
+      "surveyed": [
+        "2021-04-04"
+      ],
+      "land_m2": {
+        "Grass": 56156
+      }
+    },
+    {
+      "site": "trial02_bng",
+      "name": "Trial02",
+      "origin_m": [
+        315970.5,
+        520610.5,
+        155.51100158691406
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.57370013398857,
+        -3.301373857531999
+      ],
+      "heights_m": [
+        138.41590881347656,
+        182.02000427246094
+      ],
+      "surveyed": [
+        "2019-11-18"
+      ],
+      "land_m2": {
+        "Grass": 57148
+      }
+    },
+    {
+      "site": "trial09_bng",
+      "name": "Trial09",
+      "origin_m": [
+        398330.5,
+        352950.5,
+        174.94700622558594
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.07378346169072,
+        -2.0263704624311303
+      ],
+      "heights_m": [
+        153.0749969482422,
+        186.28900146484375
+      ],
+      "surveyed": [
+        "2020-03-21"
+      ],
+      "land_m2": {
+        "Grass": 36477
+      }
+    },
+    {
+      "site": "trial19_bng",
+      "name": "Trial19",
+      "origin_m": [
+        250982.5,
+        85652.5,
+        242.875
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.65144253057426,
+        -4.109315475548421
+      ],
+      "heights_m": [
+        224.46800231933594,
+        244.9770050048828
+      ],
+      "surveyed": [
+        "2022-01-20"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "trial21_bng",
+      "name": "Trial21",
+      "origin_m": [
+        365228.5,
+        362493.5,
+        41.12200164794922
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.15842568923347,
+        -2.521471392064776
+      ],
+      "heights_m": [
+        25.31800079345703,
+        46.082000732421875
+      ],
+      "surveyed": [
+        "2021-04-09"
+      ],
+      "land_m2": {
+        "Grass": 37623
+      }
+    },
+    {
+      "site": "vistaplot10_bng",
+      "name": "Vistaplot10",
+      "origin_m": [
+        260470.5,
+        106240.5,
+        104.98100280761719
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.8388238736346,
+        -3.9829937177735606
+      ],
+      "heights_m": [
+        89.38700103759766,
+        123.01100158691406
+      ],
+      "surveyed": [
+        "2021-11-25"
+      ],
+      "land_m2": {
+        "Grass": 52765
+      }
+    },
+    {
+      "site": "vistaplot12_bng",
+      "name": "Vistaplot12",
+      "origin_m": [
+        396450.5,
+        331420.5,
+        174.28799438476562
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        52.88023649874842,
+        -2.0541872126603677
+      ],
+      "heights_m": [
+        155.9949951171875,
+        180.7209930419922
+      ],
+      "surveyed": [
+        "2021-03-29"
+      ],
+      "land_m2": {
+        "Grass": 34786
+      }
+    },
+    {
+      "site": "vistaplot17_bng",
+      "name": "Vistaplot17",
+      "origin_m": [
+        344802.5,
+        524420.5,
+        254.60899353027344
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.61191065638904,
+        -2.856156776907199
+      ],
+      "heights_m": [
+        241.5989990234375,
+        276.9580078125
+      ],
+      "surveyed": [
+        "2020-11-30"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "vistaplot20_bng",
+      "name": "Vistaplot20",
+      "origin_m": [
+        362120.5,
+        216200.5,
+        217.8000030517578
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        51.84311242458542,
+        -2.551243078689101
+      ],
+      "heights_m": [
+        196.3300018310547,
+        225.27999877929688
+      ],
+      "surveyed": [
+        "2017-11-30"
+      ],
+      "land_m2": {
+        "Grass": 19827
+      }
+    },
+    {
+      "site": "vistaplot21_bng",
+      "name": "Vistaplot21",
+      "origin_m": [
+        314443.5,
+        525482.5,
+        157.45199584960938
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.61721556740626,
+        -3.326410398224535
+      ],
+      "heights_m": [
+        134.8939971923828,
+        171.5970001220703
+      ],
+      "surveyed": [
+        "2019-11-18"
+      ],
+      "land_m2": {
+        "Grass": 54383
+      }
+    },
+    {
+      "site": "vistaplot22_bng",
+      "name": "Vistaplot22",
+      "origin_m": [
+        265252.5,
+        89387.5,
+        379.84100341796875
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        50.68849020305064,
+        -3.9089438663383005
+      ],
+      "heights_m": [
+        371.625,
+        385.73199462890625
+      ],
+      "surveyed": [
+        "2021-04-11"
+      ],
+      "land_m2": {
+        "Grass": 57503
+      }
+    },
+    {
+      "site": "vistaplot27_bng",
+      "name": "Vistaplot27",
+      "origin_m": [
+        360127.5,
+        301842.5,
+        106.56199645996094
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        52.612884074536986,
+        -2.5902987768353647
+      ],
+      "heights_m": [
+        98.94600677490234,
+        109.14199829101562
+      ],
+      "surveyed": [
+        "2019-11-19"
+      ],
+      "land_m2": {
+        "Grass": 14343
+      }
+    },
+    {
+      "site": "wear_bng",
+      "name": "Wear",
+      "origin_m": [
+        412370.5,
+        540410.5,
+        291.1199951171875
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.75848595513912,
+        -1.8092965691561849
+      ],
+      "heights_m": [
+        288.1409912109375,
+        295.3819885253906
+      ],
+      "surveyed": [
+        "2019-01-08"
+      ],
+      "land_m2": {
+        "Grass": 50990
+      }
+    },
+    {
+      "site": "westmorland_bng",
+      "name": "Westmorland",
+      "origin_m": [
+        357940.5,
+        516060.5,
+        279.8089904785156
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        54.53805385541265,
+        -2.6515538162228394
+      ],
+      "heights_m": [
+        279.0299987792969,
+        294.0320129394531
+      ],
+      "surveyed": [
+        "2021-01-12"
+      ],
+      "land_m2": {
+        "Grass": 57600
+      }
+    },
+    {
+      "site": "wyre_bng",
+      "name": "Wyre",
+      "origin_m": [
+        349060.5,
+        448300.5,
+        23.5
+      ],
+      "size_m": [
+        240,
+        240
+      ],
+      "lat_lon": [
+        53.92831401822865,
+        -2.777253151720382
+      ],
+      "heights_m": [
+        21.899999618530273,
+        30.270000457763672
+      ],
+      "surveyed": [
+        "2018-01-26"
+      ],
+      "land_m2": {
+        "Grass": 45866
+      }
+    }
+  ]
+}

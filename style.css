@@ -337,3 +337,6 @@ dialog::backdrop{background:#07120cce;backdrop-filter:blur(12px)}
   :root{scroll-behavior:auto}
   *,*::after,*::before{transition:none!important}
 }
+
+#to-platform{display:inline-block;font-weight:650;font-size:14px;color:#255542;margin:0 0 12px}#to-platform:hover{text-decoration:underline}
+@media(min-width:950px) and (max-width:1280px){#nav{gap:18px}}

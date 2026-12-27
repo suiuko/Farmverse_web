@@ -58,7 +58,7 @@ document.addEventListener('keydown', event => {
     $('#toggle-nav').focus();
   }
 });
-const anchors = $$('#nav a');
+const anchors = $$('#nav a[href^="#"]');
 function updateNav() {
   $('#header').classList.toggle('compact', window.scrollY > 48);
   const active = anchors.filter(a => $(a.hash).getBoundingClientRect().top <= 135).at(-1);
@@ -145,6 +145,7 @@ for (const id of Object.keys(skyLabels)) {
 
 // The terrain preview is kept out of the initial cover image request path.
 const sites = FarmAtlas.sites;
+siteIndex = Math.max(0, sites.findIndex(s => s.id === query.get("site")));
 const picker = $('#site');
 let showTerrain;
 for (const site of sites) picker.add(new Option(site.name, site.id));
@@ -157,6 +158,7 @@ function describeSite() {
   $('#elevation').textContent = s.altitude.map(n => n.toFixed(1)).join(' – ') + ' m';
   $('#coordinates').textContent = s.location[0].toFixed(4) + '° N, ' + Math.abs(s.location[1]).toFixed(4) + '° W';
   picker.selectedIndex = siteIndex;
+  for(const el of $$('.platform-link')) el.href='platform.html?lang='+(zh?'zh':'en')+'&site='+s.id;
 }
 function chooseSite(i) {
   siteIndex = (i + sites.length) % sites.length;

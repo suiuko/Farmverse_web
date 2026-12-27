@@ -1,0 +1,48 @@
+﻿site,name,width_m,height_m,origin_e,origin_n,origin_odn,grass_m2,buildings,roads,barriers,openings,ukfields,osm_landuse,archive,sha256
+arborfield,Arborfield,416,352,475031.5,168175.5,45.26499938964844,37490,27,21,4,2,3,5,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-arborfield.zip,42b32f49b3ac0b43d0231e4f66c817f426eb6ac0e24115242836c3ed1f10355b
+askham,Askham Bryan,416,352,454873.5,447412.5,36.04899978637695,71134,36,35,9,3,5,2,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-askham.zip,cd3f6bfd133a89fe67a839caf50c2547f1e5533586a06950398fc7a25b1f12ea
+cockle_park,Cockle Park,928,720,419872.5,591480.5,80.93000030517578,237763,33,15,8,0,11,9,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-cockle_park.zip,3ec64ebc3d789778c955cdf89ad4de5c33f8fccf1535d89501005939873c0530
+coombeshead,West Coombeshead,416,352,234871.5,73788.5,163.10699462890625,70583,16,14,0,0,4,0,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-coombeshead.zip,6b9d2175c4808bf07f201c2147f96d941872a0161d5b163a3e8a9c193f64d9fd
+harper,Harper Adams,416,352,370772.5,320384.5,63.74599838256836,14652,12,9,0,0,5,2,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-harper.zip,073e24826d118435cddb99cd01a30d7a5064e136d37b49ea9d89305665ee4d04
+lower_farm,Lower Farm,416,352,406932.5,200251.5,98.2800064086914,75682,22,34,49,8,5,4,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-lower_farm.zip,aa45de3d47ab56c205bc145c6a4d0ba4cc0e0ced5096adb5cc4649f1fdba8d3b
+nafferton,Nafferton,416,352,406423.5,565683.5,113.12000274658203,83526,15,13,0,0,7,7,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-nafferton.zip,ee9a5fbbb750a5e92dc2c81312963ef218977d43463a4738395fa534a15f54d2
+north_wyke,North Wyke,1104,960,265984.5,98136.5,185.01300048828125,620606,25,24,0,0,17,0,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-north_wyke.zip,3c5c7660ef49351ac2da5b5fc399dec4c1436251b8992beb8528980170c34820
+rothamsted,Rothamsted,704,448,512183.5,213613.5,129.58399963378906,58208,15,25,12,0,12,17,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-rothamsted.zip,c4a8e769c20cc104e5243c8685ae05eb6b5f48d2d122e4c7cc60ff639e427465
+sutton,Sutton,416,352,450554.5,327052.5,37.774173736572266,25406,17,11,9,0,4,1,https://github.com/suiuko/Farmverse_web/releases/download/farms-v1/FarmVerse-sutton.zip,82d83da07af1fcd644f2582d7ff3518023fc313dea98b1320d83d60f1efe8872
+boat_field,Boat Field · Colchester,512,416,600382.5,226714.5,23.940000534057617,88832,,,,,,,,
+bowland_bng,Bowland,240,240,360510.5,453240.5,241.07899475097656,57600,,,,,,,,
+broadbalk,"Rothamsted · Broadbalk, Harpenden",384,224,512263.5,213565.5,129.26199340820312,10771,,,,,,,,
+brue_bng,Brue,240,240,344740.5,141280.5,9.570000648498535,30148,,,,,,,,
+crewe_bng,Crewe,240,240,371230.5,358740.5,48.047000885009766,48280,,,,,,,,
+dean_bng,Dean,240,240,366340.5,230490.5,50.854000091552734,22339,,,,,,,,
+dove_bng,Dove,240,240,416280.5,343650.5,166.71800231933594,38176,,,,,,,,
+edenvale_bng,Edenvale,240,240,356220.5,543630.5,191.64999389648438,52912,,,,,,,,
+exeter_bng,Exeter,240,240,294260.5,92720.5,25.624000549316406,21184,,,,,,,,
+hereford_bng,Hereford,240,240,343130.5,247830.5,188.57699584960938,57559,,,,,,,,
+lavant_bng,Lavant,240,240,485130.5,109370.5,43.393001556396484,12461,,,,,,,,
+loddon_bng,Loddon,240,240,471110.5,163470.5,60.19599914550781,34797,,,,,,,,
+lune_bng,Lune,240,240,351200.5,470100.5,47.58000183105469,57531,,,,,,,,
+otter_bng,Otter,240,240,310500.5,98520.5,74.56000518798828,46259,,,,,,,,
+parrett_bng,Parrett,240,240,336720.5,130690.5,5.3535003662109375,57600,,,,,,,,
+rangeplot02_bng,Rangeplot02,240,240,357630.5,134613.5,37.948001861572266,45502,,,,,,,,
+rangeplot04_bng,Rangeplot04,240,240,338216.5,532105.5,308.0350036621094,31808,,,,,,,,
+rangeplot05_bng,Rangeplot05,240,240,320473.5,136574.5,128.3699951171875,39766,,,,,,,,
+rangeplot07_bng,Rangeplot07,240,240,350122.5,527930.5,142.85499572753906,37579,,,,,,,,
+ribble_bng,Ribble,240,240,341870.5,439620.5,12.109999656677246,57600,,,,,,,,
+tame_bng,Tame,240,240,422540.5,310280.5,63.314998626708984,31830,,,,,,,,
+taw_bng,Taw,240,240,256924.5,121459.5,137.875,49446,,,,,,,,
+testvalley_bng,Testvalley,240,240,434500.5,131600.5,30.156999588012695,56156,,,,,,,,
+trial02_bng,Trial02,240,240,315970.5,520610.5,155.51100158691406,57148,,,,,,,,
+trial09_bng,Trial09,240,240,398330.5,352950.5,174.94700622558594,36477,,,,,,,,
+trial19_bng,Trial19,240,240,250982.5,85652.5,242.875,57600,,,,,,,,
+trial21_bng,Trial21,240,240,365228.5,362493.5,41.12200164794922,37623,,,,,,,,
+vistaplot10_bng,Vistaplot10,240,240,260470.5,106240.5,104.98100280761719,52765,,,,,,,,
+vistaplot12_bng,Vistaplot12,240,240,396450.5,331420.5,174.28799438476562,34786,,,,,,,,
+vistaplot17_bng,Vistaplot17,240,240,344802.5,524420.5,254.60899353027344,57600,,,,,,,,
+vistaplot20_bng,Vistaplot20,240,240,362120.5,216200.5,217.8000030517578,19827,,,,,,,,
+vistaplot21_bng,Vistaplot21,240,240,314443.5,525482.5,157.45199584960938,54383,,,,,,,,
+vistaplot22_bng,Vistaplot22,240,240,265252.5,89387.5,379.84100341796875,57503,,,,,,,,
+vistaplot27_bng,Vistaplot27,240,240,360127.5,301842.5,106.56199645996094,14343,,,,,,,,
+wear_bng,Wear,240,240,412370.5,540410.5,291.1199951171875,50990,,,,,,,,
+westmorland_bng,Westmorland,240,240,357940.5,516060.5,279.8089904785156,57600,,,,,,,,
+wyre_bng,Wyre,240,240,349060.5,448300.5,23.5,45866,,,,,,,,

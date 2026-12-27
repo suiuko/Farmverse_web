@@ -12,8 +12,8 @@ const FarmAtlas = { tiles: {}, sites: [
       131.3
     ],
     "location": [
-      51.8099,
-      -0.3742
+      51.80991,
+      -0.37416
     ]
   },
   {
@@ -21,16 +21,16 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "North Wyke",
     "county": "Devon",
     "size": [
-      256,
-      352
+      1104,
+      960
     ],
     "altitude": [
-      151.7,
+      134.0,
       185.4
     ],
     "location": [
-      50.7657,
-      -3.9023
+      50.76729,
+      -3.90177
     ]
   },
   {
@@ -38,16 +38,16 @@ const FarmAtlas = { tiles: {}, sites: [
     "name": "Cockle Park",
     "county": "Northumberland",
     "size": [
-      352,
-      288
+      928,
+      720
     ],
     "altitude": [
-      71.8,
-      81.5
+      66.0,
+      100.3
     ],
     "location": [
-      55.2187,
-      -1.6928
+      55.21716,
+      -1.6892
     ]
   },
   {
@@ -63,8 +63,8 @@ const FarmAtlas = { tiles: {}, sites: [
       119.2
     ],
     "location": [
-      54.9857,
-      -1.9012
+      54.98571,
+      -1.90115
     ]
   },
   {
@@ -80,8 +80,8 @@ const FarmAtlas = { tiles: {}, sites: [
       179.6
     ],
     "location": [
-      50.5405,
-      -4.3317
+      50.54049,
+      -4.33175
     ]
   },
   {
@@ -97,8 +97,8 @@ const FarmAtlas = { tiles: {}, sites: [
       48.8
     ],
     "location": [
-      51.4077,
-      -0.9226
+      51.40765,
+      -0.92264
     ]
   },
   {
@@ -114,8 +114,8 @@ const FarmAtlas = { tiles: {}, sites: [
       42.7
     ],
     "location": [
-      52.8386,
-      -1.251
+      52.83862,
+      -1.25095
     ]
   },
   {
@@ -131,8 +131,8 @@ const FarmAtlas = { tiles: {}, sites: [
       67.7
     ],
     "location": [
-      52.7802,
-      -2.4347
+      52.78024,
+      -2.43475
     ]
   },
   {
@@ -148,8 +148,8 @@ const FarmAtlas = { tiles: {}, sites: [
       38.2
     ],
     "location": [
-      53.92,
-      -1.166
+      53.91996,
+      -1.16597
     ]
   },
   {
@@ -165,8 +165,8 @@ const FarmAtlas = { tiles: {}, sites: [
       105.4
     ],
     "location": [
-      51.701,
-      -1.9011
+      51.70097,
+      -1.90109
     ]
   }
 ] };

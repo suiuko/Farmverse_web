@@ -6,6 +6,7 @@
 
 FarmVerse is an agricultural robotics simulation project. The interactive atlas covers ten farm sites in England. A recorded patrol follows a four-wheel rover from wheat rows to a pasture in NVIDIA Isaac Sim.
 
+- [Farm environment library](https://suiuko.github.io/Farmverse_web/platform.html?lang=en&site=lower_farm) · [中文地图与下载](https://suiuko.github.io/Farmverse_web/platform.html?lang=zh&site=lower_farm) · [Download the ten Isaac Sim archives](https://github.com/suiuko/Farmverse_web/releases/tag/farms-v1). Select a location, toggle layers or compare four seasonal renders. Extract an entire ZIP and open `Open.usda` in Isaac Sim 4.5. The other 37 windows are reference terrain. The package includes camera views, static stock, weather scenarios and relative asset paths.
 - [Farm atlas](https://suiuko.github.io/Farmverse_web/#atlas) — Select a farm and drag to rotate the 3D model. Keyboard controls include the arrow keys, plus, minus and Home. Static previews are available on devices without WebGL 2.
 - [Field mission](https://suiuko.github.io/Farmverse_web/#mission) — Watch a continuous 528 m simulated patrol at 9× speed. Switch between chase, onboard colour and depth cameras at the same point on the route.
 - [Gallery](https://suiuko.github.io/Farmverse_web/#gallery) — Browse Isaac Sim renders of crops, livestock and farm machinery.
@@ -14,9 +15,11 @@ The homepage loops slow-motion footage rendered in NVIDIA Isaac Sim 4.5 from two
 
 The patrol combines original footage with an Isaac Sim replay from the approach to the pasture onward. The replay follows the recorded rover positions and headings, with height and tilt derived from the terrain. Updated models of 18 sheep and six cattle follow their recorded movements. All three views share the same timeline. The replay illustrates the existing run and does not report a new navigation test.
 
-The atlas uses simplified meshes sampled at 2 m intervals from 1 m terrain grids. Vertical relief is exaggerated 2.25×. The elevation readout uses the original survey values. Buildings and vegetation are illustrative. Simulated animals, crops, weather and activities do not describe the current use of the named sites.
+The atlas uses simplified meshes sampled at 2 m intervals from 1 m terrain grids. Vertical relief is exaggerated 2.25×. The elevation readout uses the original survey values. Building outlines and paths use mapped features. Roof shapes, widths and vegetation are approximate. See [sources, attribution and limits](platform/SOURCES.md). Simulated animals, crops, weather and activities do not describe the current use of the named sites.
 
 ## Credits
+
+Contains OS data © Crown copyright and database right 2026. [UKFields](https://doi.org/10.5281/zenodo.11110206) by Samuel Bancroft and Jake Wilkins, CC BY 4.0. UKFields polygons are satellite estimates. The 12 gates and one cattle grid recorded in three areas do not form a complete access survey.
 
 © Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
