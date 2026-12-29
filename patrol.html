@@ -7,10 +7,10 @@
 <title>Meadow patrol · FarmVerse</title>
 <meta name="description" content="Explore ten English farms, replay a simulated rover and drone patrol, inspect axial depth and download each farm for Isaac Sim.">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="patrol.css">
+<link rel="stylesheet" href="patrol.css?v=2">
 <script defer src="assets/meadow/tracks.js"></script>
 <script defer src="assets/meadow/depth.js"></script>
-<script defer src="patrol.js"></script>
+<script defer src="patrol.js?v=2"></script>
 </head>
 <body>
 <header><nav>
@@ -49,7 +49,7 @@
 <div class="key">
 <div class="legend"><span class="car" data-zh="小车">Rover</span><span class="drone" data-zh="无人机">Drone</span><span class="cow" data-zh="牛">Cattle</span><span class="sheep" data-zh="羊">Sheep</span></div>
 <select id="follow" aria-label="Trail"></select><span id="activity"></span>
-<span id="sample"></span>
+<span id="sample"></span><button id="share" data-zh="复制链接">Copy link</button>
 </div>
 </section>
 <p class="hint" data-zh="拖动或缩放地图，点选牛羊查看轨迹。棕色虚线表示小车剩余路线。相机每 2.5 秒采样一次，地图每 0.25 秒更新。放大深度图后可点按读数。">Drag or zoom the map and select an animal to follow its trail. Brown dashes show the remaining rover route. Cameras sample every 2.5 s and the map updates every 0.25 s. Enlarge the depth image to inspect a point.</p>
@@ -61,8 +61,8 @@
 </div>
 <p class="hint" data-zh="四季预设用于对照同一地点的作物、草地和天气。上面的相机回放取自夏季。">Seasonal presets compare crops, pasture and weather at the same site. The synchronized cameras above replay summer.</p>
 </section>
-<section class="story movie">
-<video controls playsinline preload="none" poster="assets/meadow/poster.webp" src="assets/meadow/livestock.mp4"></video>
+<section class="story movie" id="motion">
+<video controls playsinline preload="none" poster="assets/meadow/poster.webp?v=2" src="assets/meadow/livestock.mp4?v=2"></video>
 <div><div class="kicker">North Wyke　/　24 fps</div><h2 data-zh="从迈步到卧休">Steps and rest</h2>
 <p data-zh="看牛羊如何交替落蹄、低头采食、屈腿卧下和起身。短片来自 North Wyke，十个农场均包含相同类型的骨骼动作。">Watch the herd plant each hoof, lower its head to graze, fold its legs and rise again. This film is from North Wyke. All ten farms include articulated livestock.</p>
 <a id="wyke" data-zh="查看 North Wyke 的巡检 ↗">Explore North Wyke ↗</a></div>

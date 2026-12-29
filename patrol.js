@@ -27,9 +27,11 @@ const id=i=>i<3?'C'+(i+1):'S'+(i-2);
 const packSize=p=>Math.round(p.bytes/1e6)+' MB';
 function remember(){
   const params=new URLSearchParams({lang,site,season});
+  if(tick)params.set('t',String(tick/4));
+  if(focus>=0)params.set('animal',id(focus));
   if(location.protocol!=='file:') history.replaceState(null,'','?'+params+location.hash);
   params.set('lang',t('zh','en'));
-  $('locale').href='?'+params;
+  $('locale').href='?'+params+location.hash;
   $('locale').textContent=t('中文','EN');
 }
 for(const k of keys){
@@ -71,7 +73,7 @@ function choose(k) {
 $('site').onchange=()=>choose($('site').value);
 $('previous').onclick=()=>choose(keys[(keys.indexOf(site)+keys.length-1)%keys.length]);
 $('next').onclick=()=>choose(keys[(keys.indexOf(site)+1)%keys.length]);
-$('follow').onchange=()=>{focus=Number($('follow').value);resetMap(true);seek(tick)};
+$('follow').onchange=()=>{focus=Number($('follow').value);resetMap(true);seek(tick);remember()};
 function seek(i){
   tick=Math.max(0,Math.min(Math.round(i),260));
   $('scrub').value=tick;
@@ -80,7 +82,7 @@ function seek(i){
   const target=Math.floor(tick/10)*60;
   if(target!==frame){
     frame=target;
-    for(const key of ['rgb','air','z']) $(key).src=folder+site+'_'+key+'_'+String(frame).padStart(4,'0')+(key==='z'?'.png':'.webp');
+    for(const key of ['rgb','air','z']) $(key).src=folder+site+'_'+key+'_'+String(frame).padStart(4,'0')+(key==='z'?'.png':'.webp')+'?v=2';
     $('sample').textContent=t('Camera · ','相机 · ')+(frame/24).toFixed(1)+' s';
   }
   paint();
@@ -98,12 +100,24 @@ function animate(now){
 function play(value){
   if(value===running)return;
   running=value;last=performance.now();
+  if(!running)remember();
   $('play').textContent=running?'Ⅱ':'▶';
   $('play').ariaLabel=running?t('Pause','暂停'):t('Play','播放');
   if(running){if(tick===260)seek(0);requestAnimationFrame(animate)}
 }
 $('play').onclick=()=>play(!running);
 $('play').ariaLabel=t('Play','播放');
+$('scrub').onchange=remember;
+$('share').onclick=async()=>{
+  play(false);remember();
+  try{
+    await navigator.clipboard.writeText(location.href);
+    $('share').textContent=t('Copied','已复制');
+  }catch{
+    $('share').textContent=t('Copy address bar','复制地址栏');
+  }
+  setTimeout(()=>$('share').textContent=t('Copy link','复制链接'),2000);
+};
 $('speed').onclick=()=>{rate=rate===4?1:rate*2;last=performance.now();$('speed').textContent=rate+'×'};
 $('scrub').oninput=()=>{play(false);seek(+$('scrub').value)};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)});
@@ -158,7 +172,7 @@ map.onpointerup=e=>{
     if(d<closest){closest=d;which=i}
   });
   focus=which===focus?-1:which;
-  $('follow').value=String(focus);seek(tick);
+  $('follow').value=String(focus);seek(tick);remember();
 };
 map.onlostpointercapture=map.onpointercancel=e=>pointers.delete(e.pointerId);
 map.onkeydown=e=>{
@@ -256,4 +270,12 @@ large.onpointermove=large.onpointerdown=measure;
 $('close').onclick=()=>box.close();
 box.onclick=e=>{if(e.target===box)box.close()};
 if(Object.hasOwn(seasons,args.get('season')))season=args.get('season');
+const requestedTime=Number(args.get('t'));
+if(Number.isFinite(requestedTime))tick=Math.min(260,Math.max(0,Math.round(requestedTime*4)));
 choose(keys.includes(args.get('site'))?args.get('site'):'north_wyke');
+const subject=farm.animals.findIndex((a,i)=>id(i)===args.get('animal'));
+if(subject!==-1){
+  focus=subject;
+  $('follow').value=String(subject);
+  seek(tick);remember();
+}
