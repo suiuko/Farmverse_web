@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="availability.css?v=4">
   <script defer src="assets/farms/index.js?v=5"></script>
   <script defer src="terrain.js"></script>
-  <script defer src="app.js?v=7"></script>
+  <script defer src="app.js?v=8"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -73,7 +73,7 @@
         <video id="cover" muted loop playsinline preload="none" poster="assets/scene/rothamsted-sun.webp"></video>
       </div>
       <div class="hero-text wide">
-        <p class="eyebrow" data-zh="农业机器人仿真平台　/　第三版">Agricultural robotics　/　V3</p>
+        <p class="eyebrow" data-zh="农业机器人仿真平台　/　十座农场">Agricultural robotics　/　Ten farms</p>
         <h1 id="title">FarmVerse</h1>
         <p class="intro" data-zh="在英格兰十处农场探索四季变化，&#10;从车载和空中视角观察麦田与牧场。">Explore ten English farm sites across four seasons. See fields and pastures from the ground and the air.</p>
         <div class="actions">
@@ -184,11 +184,11 @@
     <section id="mission" class="block dark" aria-labelledby="mission-title">
       <div class="wrap">
         <div class="herd-feature" id="livestock">
-          <video id="herd-film" playsinline controls preload="none" poster="assets/meadow/poster.webp?v=2" src="assets/meadow/livestock.mp4?v=2"></video>
+          <video id="herd-film" playsinline controls preload="none" poster="assets/herd/poster.webp" src="assets/herd/encounter.mp4" style="aspect-ratio:16/7;object-fit:contain"></video>
           <div><p class="eyebrow">North Wyke · Isaac Sim 4.5</p>
-            <h2 data-zh="牧场里的牛羊">At pasture</h2>
-            <p data-zh="看牛羊在草坡上迈步、采食、卧下和起身。打开巡检地图，跟随其中一只动物，比较同一时刻的车载彩色、深度和空中画面。">See cattle and sheep walk, graze, settle and rise. Follow an individual on the map and compare rover colour, depth and aerial views at the same time.</p>
-            <a class="patrol-link new-patrol" href="patrol.html" data-zh="打开巡检地图与下载 ↗">Open patrols and downloads ↗</a>
+            <h2 data-zh="当巡检车靠近牛羊">When the rover approaches</h2>
+            <p data-zh="对照车辆停车和靠近时的动物轨迹，查看草地被踩倒或采食后的变化。下载控制程序，在 Isaac Sim 里亲自驾驶。">Compare a parked and moving rover, follow the herd and inspect the grass left behind. Download the controller to drive in Isaac Sim.</p>
+            <a class="herd-link new-patrol" href="herd.html" data-zh="查看互动对照与下载 ↗">Compare encounters and download ↗</a>
           </div>
         </div>
         <div class="section-intro">

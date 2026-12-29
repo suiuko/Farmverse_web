@@ -202,6 +202,7 @@ function farmViews() {
     }
     el.href='platform.html?'+params+(anchor?'#'+anchor:'');
   }
+  for(const el of $$('.herd-link')) el.href='herd.html?'+new URLSearchParams({lang,site:s.id});
   for(const el of $$('.patrol-link')) {
     el.href='patrol.html?'+new URLSearchParams({lang,site:s.id,season})+(el.classList.contains('zip-button')?'#start':'');
   }

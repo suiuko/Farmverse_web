@@ -27,6 +27,7 @@ const archiveLink=k=>"https://github.com/suiuko/Farmverse_web/releases/download/
 function updatePackage(){
   const key=get('farm').value||site;
   get('package').href=archiveLink(key);
+  get('herd-link').href='herd.html?site='+key+'&lang='+lang;
   get('patrol-link').href='patrol.html?site='+key+'&lang='+lang;
 }
 function header() {

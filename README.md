@@ -6,6 +6,10 @@
 
 FarmVerse is an agricultural robotics simulation project. The interactive atlas covers ten farm sites across 7.36 km² in England. The home page links the selected farm to its seasonal crops, grazing curves and equipment views. A recorded patrol follows a four-wheel rover from wheat rows to a pasture in NVIDIA Isaac Sim.
 
+[**Herd encounters**](https://suiuko.github.io/Farmverse_web/herd.html?lang=en) · [**牛羊互动与草场变化**](https://suiuko.github.io/Farmverse_web/herd.html?lang=zh) · [**Isaac Sim controller & paired replays**](https://github.com/suiuko/Farmverse_web/releases/tag/herd-live-v1)
+
+Each farm has two 20-second summer runs that differ in the rover command. Select a cow or sheep and switch between parking and approaching at the same timestamp. The two final maps distinguish pressure from grazing. Download a complete v4 farm and the controller, then run `~/isaacsim/python.sh kit_pasture.py "/path/to/FarmVerse-north_wyke"` from the extracted controller directory. Use W / S, A / D and B to drive, turn and brake. PhysX advances simplified bodies on the terrain. The legs use inverse kinematics. The optional North Wyke overlay adds two viewable recordings. These scenes and traces are simulated.
+
 [**Patrol and downloads**](https://suiuko.github.io/Farmverse_web/patrol.html?lang=en) · [**牧场巡检与下载**](https://suiuko.github.io/Farmverse_web/patrol.html?lang=zh) · [All ten ZIPs and checksums](https://github.com/suiuko/Farmverse_web/releases/tag/farms-v4)
 
 Select a farm, drag the map, choose an animal or scrub through the synchronized rover RGB, axial depth and aerial views. The 65-second summer patrol covers a 40 × 40 m plot. Tracks update at 4 Hz and frames every 2.5 seconds. All four seasonal scenes replay the same motion for visual comparison.

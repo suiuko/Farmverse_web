@@ -63,6 +63,7 @@ function choose(k) {
   $('size').textContent='ZIP · '+packSize(farm.package);
   $('archive').textContent=farm.package.name+' · '+packSize(farm.package);
   for(const [el,link] of [['home','index'],['atlas','index'],['library','library']]) $(el).href=link+'.html?lang='+lang+'&site='+k+(el==='atlas'?'#atlas':'');
+  $('encounters').href='herd.html?site='+k+'&lang='+lang;
   $('wyke').href='?site=north_wyke&lang='+lang;
   $('follow').replaceChildren(new Option(t('All trails','全部轨迹'),-1));
   farm.animals.forEach((a,i)=>$('follow').add(new Option(id(i)+' · '+t(...breeds[a.breed]),i)));
