@@ -1,0 +1,95 @@
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans.woff2) format('woff2');font-display:swap}
+:root{--paper:#f6f6ef;--ink:#183a2c;--green:#246747;--rule:#ced6c7;--sub:#566b5f;--lime:#dbef88}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 DM,"PingFang SC","Microsoft YaHei",sans-serif}
+html{scroll-behavior:smooth}
+[hidden]{display:none!important}
+a{color:var(--green);text-decoration:none;font-weight:600}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,select{font:inherit;color:inherit;border:none;cursor:pointer;background:transparent;padding:0}button:focus-visible,a:focus-visible,canvas:focus-visible,h1:focus-within{outline:3px solid #e9982b;outline-offset:4px}
+main,nav,footer{width:min(92%,1440px);margin:auto}
+header{border-bottom:1px solid var(--rule)}
+nav,footer,.switch,.title,.legend,.key,.controls,.season-head,.primary,#seasons,dialog>div{display:flex;align-items:center;gap:20px}
+nav,footer{padding:17px 0;font-size:15px;gap:30px}nav a{color:var(--ink)}
+.logo{display:flex;gap:9px;align-items:center;margin-right:auto;font-size:24px;font-weight:700;letter-spacing:-1px}
+#locale,.switch button,#seasons button,#speed{border:1px solid var(--rule);border-radius:40px;padding:6px 14px}
+.title,.season-head{justify-content:space-between}
+.title{margin:clamp(30px,3.4vw,60px) 0 26px;flex-wrap:wrap}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.9px;text-transform:uppercase;color:var(--green)}
+.kicker span,.legend span:before{display:inline-block;content:"";height:10px;width:10px;border-radius:100%;margin-right:7px;background:#74a146}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:550;line-height:1.12;letter-spacing:-.048em}
+h1{position:relative;width:fit-content;max-width:100%;margin:9px 0 14px;font-size:clamp(37px,4.1vw,72px)}
+h1:after{content:'';display:inline-block;width:.22em;height:.22em;margin:0 .2em .24em .37em;border:solid var(--green);border-width:0 3px 3px 0;transform:rotate(45deg)}
+h1 select{position:absolute;inset:0;width:100%;opacity:0}
+h2{font-size:clamp(30px,3.3vw,50px);margin:12px 0 2px}
+:lang(zh) h2{letter-spacing:-.025em}
+.switch{gap:12px;font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
+.switch small{font-size:14px}.switch button{font-size:19px;width:32px;height:32px;padding:0}.switch button:hover,#locale:hover,#speed:hover{background:#e3eadc}
+.cta{text-align:right;flex-shrink:0;font-size:14px}.primary{background:var(--ink);color:white;gap:10px;padding:14px 22px;border-radius:32px;font-size:16px;margin:0 0 12px;justify-content:center;width:fit-content}
+.primary:hover{background:var(--green);text-decoration:none}.primary strong{color:var(--lime);font-size:22px;line-height:1}.primary small{color:#c0d7c6}
+.dashboard{background:#132e23;color:white;border-radius:19px;overflow:hidden;box-shadow:0 8px 32px #2438240c}
+.visuals{display:grid;grid-template-columns:1.12fr 1fr .5fr;gap:3px;grid-template-areas:"map rgb z" "map rgb air";aspect-ratio:3.46}
+.map{grid-area:map;position:relative;background:#adc898;overflow:hidden;min-height:0}
+#map{width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:grab}
+#map:active{cursor:grabbing}
+.maptools,.zoom,.north{position:absolute;display:flex;background:#fffffff2;color:var(--ink);padding:4px;border-radius:24px;box-shadow:0 1px 8px #0001;gap:2px;align-items:center;font-weight:600;font-size:13px}
+.maptools{left:14px;top:14px}.maptools button{border-radius:22px;padding:6px 13px}
+[aria-pressed=true]{background:var(--ink);color:white}
+.zoom{bottom:15px;right:14px;flex-direction:column}.zoom button{height:31px;width:31px;line-height:1;font-size:22px}
+.north{right:14px;top:14px;padding:7px 12px;pointer-events:none}
+.feed{overflow:hidden;position:relative;display:block;background:#20362a;min-width:0;min-height:0;width:100%;height:100%;text-align:left}
+.feed img{width:100%;height:100%;display:block;object-fit:fill;position:absolute;inset:0}
+.feed span,.feed i,.bar{position:absolute;background:#0d211bd9;color:white;font-size:13px;top:12px;left:12px;border-radius:9px;padding:5px 10px;font-weight:550;line-height:1.45}
+.feed i{left:auto;right:12px;font-style:normal}
+.feed:hover i{background:var(--lime);color:var(--ink)}
+.rgb{grid-area:rgb}.air{grid-area:air}.z{grid-area:z}
+.bar{display:flex;align-items:center;gap:6px;font-size:11px;top:auto;bottom:10px;left:10px;padding:3px 7px}
+.bar b{width:62px;height:7px;background:linear-gradient(to right,#ffe06f,#f19743 12%,#cb494c 24%,#7f3f80 36%,#3e4479 51%,#203853 71%,#0c1928)}
+.controls{padding:17px 24px;font-variant-numeric:tabular-nums;font-size:14px}
+#play{height:40px;width:40px;flex-shrink:0;border-radius:100%;color:var(--ink);background:var(--lime);font-size:17px}
+#scrub{width:100%;flex:1;min-width:30px;accent-color:var(--lime);cursor:pointer}
+#time{width:39px}#speed{width:56px;padding:4px 6px;border-color:#60806e}
+#speed:hover{color:var(--ink)}
+.key{border-top:1px solid #ffffff24;gap:15px;flex-wrap:wrap;padding:13px 24px;color:#dce7de;font-size:14px}
+.legend{gap:18px}.legend .car:before{background:#f37d34}.legend .cow:before{background:#6fd8fc}.legend .sheep:before{background:#fff}.legend .drone:before{background:#e8d1ff}
+#follow{color:white;background:#284637;border-radius:6px;padding:5px 10px}#sample{margin-left:auto}#activity{color:var(--lime)}
+.hint{font-size:15px;color:var(--sub);margin:16px 0 0;max-width:100ch}
+.story{margin-top:58px;padding-top:42px;border-top:1px solid var(--rule)}
+.season-head{margin-bottom:26px;flex-wrap:wrap}
+#seasons{gap:6px}#seasons button{font-size:15px}
+.pairs,.movie,.instructions{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pairs .feed,video{border-radius:15px;aspect-ratio:16/9;width:100%;display:block}
+.movie{grid-template-columns:1.45fr 1fr;gap:5%;align-items:center}
+.movie p{max-width:45ch;line-height:1.8;color:var(--sub);margin:18px 0}
+.instructions{grid-template-columns:repeat(3,1fr);gap:38px;margin:36px 0}
+article{border-left:1px solid var(--rule);padding:0 18px}
+article b{color:var(--green);font-size:14px}h3{font-size:21px;margin:8px 0}
+article p{color:var(--sub);margin-bottom:12px;overflow-wrap:anywhere}
+details{border-block:1px solid var(--rule);padding:18px 0}
+summary{cursor:pointer;font-weight:600}
+#all div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:13px 0;border-bottom:1px solid var(--rule)}
+code{font-size:13px;word-break:break-all}
+footer{margin-top:60px;padding:26px 0;border-top:1px solid var(--rule)}footer a:first-child{margin-right:auto}
+dialog{padding:0;max-width:94vw;border:none;border-radius:16px;background:var(--ink);color:white}
+dialog::backdrop{background:#071e17d9}
+dialog>div{padding:10px 20px}dialog button{font-size:27px;margin-left:auto}
+#large{display:block;width:min(90vw,1140px);max-height:78vh;object-fit:contain;cursor:crosshair}
+#error{padding:20px;background:#ffdec9;color:#712d00}
+@media(max-width:1000px){
+.visuals{grid-template-columns:1fr 1fr;grid-template-areas:"map rgb" "z air";aspect-ratio:1.33}
+.key{gap:12px}.legend{gap:12px}.instructions{gap:18px}.movie{grid-template-columns:1.2fr 1fr}
+}
+@media(max-width:720px){
+main,nav,footer{width:93%}nav,footer{gap:15px;font-size:13px}.logo{font-size:20px;gap:6px}.logo img{width:30px}#locale{padding:5px 10px}
+.title{gap:16px;margin:25px 0 20px}.kicker{font-size:11px;letter-spacing:1.3px}
+.cta{display:flex;align-items:center;gap:14px;font-size:12px;text-align:left}.primary{margin:0;white-space:nowrap;font-size:14px;padding:12px 15px;gap:7px}.primary small{font-size:11px}
+.visuals{grid-template-areas:"map map" "rgb rgb" "z air";aspect-ratio:auto;grid-template-rows:58vw 69vw 34.5vw}
+.controls{gap:10px;padding:12px}.key{padding:12px;font-size:12px;gap:10px}.legend{width:100%;justify-content:space-between;gap:6px}
+#follow{padding:5px 6px;max-width:38%}
+#play{height:34px;width:34px}.hint{font-size:14px}.feed span,.feed i{font-size:11px;top:8px;left:8px}.feed i{left:auto;right:8px}
+.story{margin-top:34px;padding-top:30px}#seasons button{font-size:14px;padding:6px 12px}.season-head{gap:16px;margin-bottom:18px}
+.pairs,.movie,.instructions{grid-template-columns:1fr;gap:16px}.movie div{grid-row:1}.movie p{margin:10px 0}
+.dialog strong,dialog output{font-size:13px}dialog>div{gap:10px}.instructions{margin:22px 0}.north{font-size:12px}
+}
+@media(max-width:420px){#library{display:none}.cta{gap:9px}.bar b{width:45px}#seasons button{padding:6px 10px}.title{margin-top:20px}#dims{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -202,6 +202,10 @@ function farmViews() {
     }
     el.href='platform.html?'+params+(anchor?'#'+anchor:'');
   }
+  for(const el of $$('.patrol-link')) {
+    el.href='patrol.html?'+new URLSearchParams({lang,site:s.id,season})+(el.classList.contains('zip-button')?'#start':'');
+  }
+  for(const el of $$('.farm-download')) el.href="https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-"+s.id+".zip";
   for(const el of $$('.library-link')) {
     const params = new URLSearchParams(el.dataset.extra);
     params.set('lang',lang);
@@ -262,6 +266,7 @@ function camera(view, time, play) {
   if (play) movie.play().catch(() => {});
 }
 function watch(time) {
+  $('#herd-film').pause();
   film.showModal();
   camera('chase', time, true);
 }
@@ -277,7 +282,11 @@ film.onclose = () => {
   movie.removeAttribute('src');
   movie.load();
 };
-$('#watch').onclick = $('#play-mission').onclick = () => watch(0);
+$('#watch').onclick = () => {
+  $('#livestock').scrollIntoView({block:'center'});
+  $('#herd-film').play().catch(()=>{});
+};
+$('#play-mission').onclick = () => watch(0);
 function chapterMenu() {
   $('#chapter-list').replaceChildren();
   for (const [time, en, cn] of chapters) {
