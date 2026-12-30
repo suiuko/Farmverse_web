@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f6ef">
 <title>Herd &amp; pasture · FarmVerse</title>
-<meta name="description" content="Compare two simulated encounters in ten English pasture plots. See how livestock react to a rover and try the controller in Isaac Sim.">
+<meta name="description" content="Select a grazing sector on ten English farm maps. See how livestock react to a rover and try the controller in Isaac Sim.">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="patrol.css?v=2">
-<link rel="stylesheet" href="herd.css?v=1">
+<link rel="stylesheet" href="herd.css?v=2">
 <script defer src="assets/herd/runs.js"></script>
-<script defer src="herd.js?v=1"></script>
+<script defer src="assets/grazing/atlas.js"></script>
+<script defer src="grazing.js"></script>
+<script defer src="herd.js?v=2"></script>
 </head>
 <body>
 <header><nav>
@@ -23,15 +25,47 @@
 <div>
 <div class="kicker"><span></span><b data-zh="牛羊与草场">Herd &amp; pasture</b>　/　Isaac Sim 4.5</div>
 <h1><label for="site" id="name">FarmVerse</label><select id="site" aria-label="Farm"></select></h1>
-<div class="switch"><button id="previous" aria-label="Previous farm">←</button><small id="counter"></small><button id="next" aria-label="Next farm">→</button><span data-zh="模拟片段 · 夏季 · 20 秒">Simulation · Summer · 20 s</span></div>
+<div class="switch"><button id="previous" aria-label="Previous farm">←</button><small id="counter"></small><button id="next" aria-label="Next farm">→</button><span data-zh="全场地图 · 模拟放牧">Farm map · Simulated grazing</span></div>
 </div>
 <div class="cta">
 <a class="primary" href="#run"><span data-zh="下载并运行">Download &amp; run</span><strong>↘</strong></a>
-<a href="#film" data-zh="看前后对比影片 ↘">Watch the comparison ↘</a>
+<a href="#upgrade" data-zh="看前后对比影片 ↘">Watch the comparison ↘</a>
 </div>
 </section>
 <p id="error" role="alert" hidden></p>
-<noscript><a href="#film">Watch the comparison</a> · <a href="#run">Downloads</a></noscript>
+<noscript><a href="#upgrade">Watch the comparison</a> · <a href="#run">Downloads</a></noscript>
+<section class="range" aria-labelledby="range-name">
+<div class="rangebox">
+<div class="cap"><span id="range-label">N ↑</span><div><button id="outward" aria-label="Zoom out">−</button><button id="inward" aria-label="Zoom in">+</button><button id="reset-map" data-zh="复位">Reset</button></div></div>
+<canvas id="whole" aria-label="Farm grass and herd starting areas" role="img"></canvas>
+<div class="cap mapkey"><span data-zh="留有通行空间">Clearance mask</span><span data-zh="其他草地">Other grass</span><span data-zh="放牧起点">Herd starts</span></div>
+</div>
+<div class="settings">
+<div class="kicker" data-zh="全场放牧　/　交互版 2">Live herd 02　/　whole farm</div>
+<h2 id="range-name" data-zh="从哪块草地出发？">Choose a starting field</h2>
+<p id="farm-size"></p>
+<div class="choices">
+<label><span data-zh="近景起点">Herd start</span><select id="sector"></select></label>
+<label><span data-zh="季节">Season</span><select id="season"><option value="spring" data-zh="春">Spring</option><option value="summer" selected data-zh="夏">Summer</option><option value="autumn" data-zh="秋">Autumn</option><option value="winter" data-zh="冬">Winter</option></select></label>
+<label><span data-zh="天气">Weather</span><select id="weather"><option value="clear" data-zh="晴天">Clear</option><option value="rain" data-zh="下雨">Rain</option><option value="overcast" data-zh="阴天">Overcast</option></select></label>
+<label><span data-zh="静置天数">Rest days</span><select id="days"><option>0</option><option>1</option><option selected>7</option><option>14</option><option>30</option></select></label>
+</div>
+<div class="balance"><b id="balance"></b><div><i id="water"></i></div><small data-zh="水分示例取自所选起点，假设新建存档。参数会写入下方的运行命令。">Moisture preview at the selected start for a fresh save. Settings update the launch command below.</small></div>
+<a href="#run" class="go" data-zh="查看启动命令与下载 ↓">Launch command &amp; downloads ↓</a>
+</div>
+</section>
+<p class="range-note" data-zh="拖动地图，点选圆点或从列表选择起点。浅绿表示按地形和障碍物留距筛选的草地。地图来自公开地理数据，分群和天气为模拟设定。近处 3 牛 5 羊分别计算每只蹄的接触，远处分群以简化方式移动和采食。">Drag the map and choose a dot or select a start from the list. Pale green areas pass terrain and obstacle filters. Public map data underlies the simulated groups and weather. Three cattle and five sheep use individual hoof contacts. Distant groups move and feed with a lighter model.</p>
+<section class="story" id="upgrade">
+<div class="kicker">North Wyke　/　Isaac Sim 4.5　/　RTX</div>
+<h2 data-zh="看牛羊如何落蹄、转弯和避让">Hoof contact, turns and avoidance</h2>
+<p data-zh="同一机位下对比两版控制器。路线会随接触和避让而变化。右侧受力条来自新版仿真，单位为牛顿。">Compare controller versions from matching cameras. Paths diverge as contact and avoidance change. Load bars show simulated forces in newtons for the new version.</p>
+<video controls playsinline preload="none" poster="assets/grazing/cover.webp" src="assets/grazing/contact.mp4"></video>
+</section>
+<section class="story" id="pair">
+<div class="kicker" data-zh="历史回放　/　交互版 1　·　40 × 40 米">Archive　/　Live herd 01　·　40 × 40 m</div>
+<h2 data-zh="停车，还是靠近？">Stop or approach?</h2>
+<p data-zh="以下是所选农场原样区的两段夏季记录，时长 20 秒。上方的设置只用于新版控制器。">These two summer recordings show the original paddock over 20 seconds. The controls above configure the new controller only.</p>
+</section>
 <section class="experiment">
 <div class="field">
 <div class="field-title"><b id="plot-title" data-zh="放牧样区">Pasture plot</b><span>▦ 4 m　N ↑</span></div>
@@ -74,15 +108,15 @@
 <h2 data-zh="在 Isaac Sim 里驾驶">Drive in Isaac Sim</h2>
 <p data-zh="已有第四版农场包时，只需下载运行包。两个 ZIP 分别完整解压，Linux 下进入运行包目录，修改路径后运行。">If you have a v4 farm, download just the controller. Extract both archives separately. On Linux, enter the controller folder and adjust these paths.</p>
 <div class="links"><a id="zip" href="https://github.com/suiuko/Farmverse_web/releases/tag/farms-v4" data-zh="下载所选农场 ↓">Selected farm ↓</a>
-<a id="code" href="https://github.com/suiuko/Farmverse_web/releases/download/herd-live-v1/FarmVerse-Live-Herd.zip" data-zh="下载交互运行包 ↓">Live controller ↓</a></div>
+<a id="code" href="https://github.com/suiuko/Farmverse_web/releases/download/herd-live-v2/FarmVerse-Live-Herd.zip" data-zh="下载交互版 2 ↓">Live Herd v2 ↓</a></div>
 <pre id="command"></pre>
-<p><a href="https://github.com/suiuko/Farmverse_web/releases/download/herd-live-v1/FarmVerse-North-Wyke-Replays.zip" data-zh="可选 · 下载 North Wyke 双回放包，204 MB ↓">Optional · North Wyke replays, 204 MB ↓</a>
+<p><a href="https://github.com/suiuko/Farmverse_web/releases/download/herd-live-v1/FarmVerse-North-Wyke-Replays.zip" data-zh="历史版 · 下载 North Wyke 双回放包，204 MB ↓">Archive · North Wyke replays, 204 MB ↓</a>
 <span data-zh="只适用于">For</span> <a href="https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-north_wyke.zip">North Wyke v4</a><span data-zh="。解压到 Open.usda 同级，打开 Open-Approach.usda 或 Open-Parked.usda，选择 /World/Crossing。"> only. Extract beside Open.usda. Choose Open-Approach.usda or Open-Parked.usda and select /World/Crossing.</span></p>
 <p data-zh="W / S 前进或倒车，A / D 转向，B 刹车，P 切换自动演示，F1–F6 切换视角。网页展示仿真记录。直接打开 Open.usda 会播放原有的 65 秒动画。">W / S drive, A / D turn, B brakes, P toggles the demo, F1–F6 switch views. This page replays recorded runs. Open.usda alone plays the original 65-second clip.</p>
-<p class="fine" data-zh="每座农场选取 40 × 40 米牧场样区。PhysX 计算主体运动与地面接触，腿部由逆运动学驱动。网页用样区中央的局部坐标展示轨迹。">Each farm uses a 40 × 40 m paddock. PhysX drives simplified bodies and terrain contacts. Inverse kinematics controls the legs. The plot shows local coordinates in the centre of the paddock.</p>
+<p class="fine" data-zh="再次使用相同存档目录会延续草地和土壤状态。近景的 8 厘米精细窗口随群体移动，远处分群使用 1 米网格。雨天参数影响土壤水分和光照。">Keep the same state folder to continue pasture changes. A moving 8 cm grid follows the close group within a 1 m farm grid. Rain changes soil moisture and sunlight.</p>
 <details><summary data-zh="SHA-256 校验与试验记录">SHA-256 &amp; run details</summary><pre id="hash"></pre><a href="assets/herd/results.csv" download data-zh="下载 20 次仿真汇总 ↓">Download 20 simulated runs ↓</a></details>
 </section>
 </main>
-<footer><a href="index.html">FarmVerse</a><a id="more" href="library.html" data-zh="资产图鉴 ↗">Asset library ↗</a></footer>
+<footer><a href="index.html">FarmVerse</a><a href="platform/SOURCES.md" data-zh="地图来源与署名">Map credits</a><a id="more" href="library.html" data-zh="资产图鉴 ↗">Asset library ↗</a></footer>
 </body>
 </html>
