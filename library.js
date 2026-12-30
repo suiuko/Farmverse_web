@@ -23,10 +23,8 @@ function options(id, names, selected) {
 const names = Object.fromEntries(Object.entries(sites).map(([id,s])=>[id, s.name]));
 const siteName = key => key==='sensors' ? 'RGB-D + IMU' : names[key];
 let site = Object.hasOwn(sites,query.get('site')) ? query.get('site') : 'rothamsted';
-const archiveLink=k=>"https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-"+k+".zip";
 function updatePackage(){
   const key=get('farm').value||site;
-  get('package').href=archiveLink(key);
   get('herd-link').href='herd.html?site='+key+'&lang='+lang;
   get('patrol-link').href='patrol.html?site='+key+'&lang='+lang;
 }
@@ -225,9 +223,6 @@ function listFiles(page=0) {
       && (key+' '+path+' '+siteName(key)).toLowerCase().includes(q));
   const limit=20;
   text('file-count',number(rows.length)+t(' files',' 个文件'));
-  const scene=Object.hasOwn(sites,archive);
-  get('get-archive').href=scene?archiveLink(archive):'patrol.html?lang='+lang+'&site='+site+'#start';
-  text('get-archive',scene?t('Download ZIP ↓','下载 ZIP ↓'):t('All farm ZIPs ↗','十个农场下载 ↗'));
   get('matches').replaceChildren(...rows.slice(filePage*limit,(filePage+1)*limit).map(([key,path,bytes])=>{
     const r=document.createElement('div');
     r.className='result';

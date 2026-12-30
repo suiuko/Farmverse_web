@@ -18,7 +18,8 @@
   <link rel="stylesheet" href="availability.css?v=4">
   <script defer src="assets/farms/index.js?v=5"></script>
   <script defer src="terrain.js"></script>
-  <script defer src="app.js?v=8"></script>
+  <script defer src="app.js?v=12"></script>
+<style>.soon{font-weight:600;display:inline-block;border:1px solid currentColor;border-radius:2em;padding:.48em 1em;cursor:default;opacity:.82;pointer-events:none}</style>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -70,7 +71,7 @@
   <main>
     <section id="overview" aria-labelledby="title">
       <div class="art" aria-hidden="true">
-        <video id="cover" muted loop playsinline preload="none" poster="assets/scene/rothamsted-sun.webp"></video>
+        <video controlslist="nodownload" id="cover" muted loop playsinline preload="none" poster="assets/scene/rothamsted-sun.webp"></video>
       </div>
       <div class="hero-text wide">
         <p class="eyebrow" data-zh="农业机器人仿真平台　/　十座农场">Agricultural robotics　/　Ten farms</p>
@@ -78,7 +79,7 @@
         <p class="intro" data-zh="在英格兰十处农场探索四季变化，&#10;从车载和空中视角观察麦田与牧场。">Explore ten English farm sites across four seasons. See fields and pastures from the ground and the air.</p>
         <div class="actions">
           <a class="pill primary" href="#atlas"><span data-zh="探索农场">Explore farms</span><svg><use href="#arrow"/></svg></a>
-          <a class="pill secondary patrol-link" href="patrol.html"><span data-zh="巡检与下载">Patrol &amp; ZIP</span><svg class="ne"><use href="#arrow"/></svg></a>
+          <a class="pill secondary patrol-link" href="patrol.html"><span data-zh="巡检回放">Patrol replay</span><svg class="ne"><use href="#arrow"/></svg></a>
           <button class="demo-link" id="watch"><svg><use href="#play"/></svg><span data-zh="看牛羊动作">Herd film</span></button>
         </div>
       </div>
@@ -171,7 +172,7 @@
           <p class="note" data-zh="四季画面来自 Isaac Sim 预设。机器人画面采自夏季装配测试，Go2、G1 使用固定支架，无人机按设定姿态放置。">Seasonal views use Isaac Sim presets. Equipment views come from summer sensor checks, with the Go2 and G1 on stands and the drone in a fixed pose.</p>
           <div class="data-shortcuts">
             <a class="patrol-link" href="patrol.html" data-zh="巡检轨迹与车载 RGB-D ↗">Patrol map and RGB-D ↗</a>
-            <a class="farm-download" data-zh="下载 Isaac Sim 场景 ↓">Download Isaac Sim ZIP ↓</a>
+            <span class="zip-button soon" aria-disabled="true">Coming soon</span>
             <a class="library-link" data-extra="tab=files&amp;archive=sensors" href="library.html?tab=files&amp;archive=sensors" data-zh="80 对 RGB-D 与 IMU ↗">80 RGB-D pairs + IMU ↗</a>
             <a class="platform-link" data-anchor="images" data-view="summer_Frontage" href="platform.html#images" data-zh="建筑同机位对比 ↗">Compare building renders ↗</a>
             <a class="platform-link" data-site="north_wyke" href="platform.html?site=north_wyke" data-zh="North Wyke 70 个实测点 ↗">70 North Wyke samples ↗</a>
@@ -184,11 +185,11 @@
     <section id="mission" class="block dark" aria-labelledby="mission-title">
       <div class="wrap">
         <div class="herd-feature" id="livestock">
-          <video id="herd-film" playsinline controls preload="none" poster="assets/grazing/cover.webp" src="assets/grazing/contact.mp4" style="aspect-ratio:16/7;object-fit:contain"></video>
+          <video controlslist="nodownload" id="herd-film" playsinline controls preload="none" poster="assets/grazing/cover.webp" src="assets/grazing/contact.mp4" style="aspect-ratio:16/7;object-fit:contain"></video>
           <div><p class="eyebrow">North Wyke · Isaac Sim 4.5</p>
             <h2 data-zh="从落蹄到全场放牧">From hoofprints to whole fields</h2>
             <p data-zh="在十座农场的地图上选择放牧起点和天气。观察牛羊转弯时四蹄怎样受力，保存踩踏和采食后的草地。">Choose a field and weather on ten farms. See how individual hooves bear weight in a turn and revisit the grass after grazing.</p>
-            <a class="herd-link new-patrol" href="herd.html" data-zh="查看草场地图与下载 ↗">Choose a field and download ↗</a>
+            <a class="herd-link new-patrol" href="herd.html" data-zh="查看全场放牧地图 ↗">Explore grazing fields ↗</a>
           </div>
         </div>
         <div class="section-intro">
@@ -271,7 +272,7 @@
             <p class="note" data-zh="可在线查看四季场景、三维模型和传感器样本。">Preview seasonal scenes, 3D models and sensor views online.</p>
           </div>
           <a class="library-link" data-extra="tab=files" href="library.html?tab=files" data-zh="查看文件清单 ↗">Browse file list ↗</a>
-          <a class="patrol-link zip-button" href="patrol.html#start" data-zh="巡检与下载 ↗">Patrol &amp; downloads ↗</a>
+          <span class="zip-button soon" aria-disabled="true">Coming soon</span>
         </div>
       </div>
     </section>
@@ -304,7 +305,7 @@
       <button autofocus class="circle close" aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button>
     </div>
     <div class="video-frame">
-      <video id="movie" playsinline muted preload="none" poster="assets/mission/pasture.webp" controls aria-label="Simulated robot patrol" data-label="机器人仿真巡检录像"></video>
+      <video controlslist="nodownload" id="movie" playsinline muted preload="none" poster="assets/mission/pasture.webp" controls aria-label="Simulated robot patrol" data-label="机器人仿真巡检录像"></video>
     </div>
     <div class="dialog-bar film-options">
       <div class="cameras" role="group" aria-label="Camera" data-label="切换视角">

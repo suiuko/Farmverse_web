@@ -2,7 +2,6 @@
   "arborfield": {
     "site": "arborfield",
     "name": "FarmVerse-arborfield.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-arborfield.zip",
     "sha256": "e8f53a7ef77ecf806dd7de579b7bee13b5b05a08fc2434010f74b7669f8132da",
     "bytes": 101322332,
     "files": 115,
@@ -11,12 +10,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "askham": {
     "site": "askham",
     "name": "FarmVerse-askham.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-askham.zip",
     "sha256": "138a8b942710c9756d3a02532902a12eedebefe7afd3042e5d18939398b1b6fe",
     "bytes": 103619245,
     "files": 115,
@@ -25,12 +24,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "cockle_park": {
     "site": "cockle_park",
     "name": "FarmVerse-cockle_park.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-cockle_park.zip",
     "sha256": "31ca622e0197063944ebd19f969510567badbca4ea4b258fc754d3ee0ab440d2",
     "bytes": 97420529,
     "files": 115,
@@ -39,12 +38,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "coombeshead": {
     "site": "coombeshead",
     "name": "FarmVerse-coombeshead.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-coombeshead.zip",
     "sha256": "e4a9ae0b7bf438c1d5dc5edfaee6eb49291a27a6dc31980a9201ba2fd57601d2",
     "bytes": 99650470,
     "files": 115,
@@ -53,12 +52,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "harper": {
     "site": "harper",
     "name": "FarmVerse-harper.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-harper.zip",
     "sha256": "7d852aa074178a3659430ca6b11785f189210be74d932869ae5715ebffd0043e",
     "bytes": 102197994,
     "files": 115,
@@ -67,12 +66,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "lower_farm": {
     "site": "lower_farm",
     "name": "FarmVerse-lower_farm.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-lower_farm.zip",
     "sha256": "f75b0928b1823bb40970f663f3e307d43e323a3ba87e9aba0f26ffbc02b82bf1",
     "bytes": 103233614,
     "files": 115,
@@ -81,12 +80,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "nafferton": {
     "site": "nafferton",
     "name": "FarmVerse-nafferton.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-nafferton.zip",
     "sha256": "f2f9522aeceac10d62d00078501669899a25f9d79d39580ab0052ca198db38a1",
     "bytes": 98668964,
     "files": 115,
@@ -95,12 +94,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "north_wyke": {
     "site": "north_wyke",
     "name": "FarmVerse-north_wyke.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-north_wyke.zip",
     "sha256": "1af36c6d5ca56f93c09398ab950762e0da8301a08e9552d63b8d0ed813aba590",
     "bytes": 119435052,
     "files": 115,
@@ -109,12 +108,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "rothamsted": {
     "site": "rothamsted",
     "name": "FarmVerse-rothamsted.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-rothamsted.zip",
     "sha256": "2305cb20ab4fa7da045eebc1f05f0c6a09122b0c5bc10c693b38c81c73f9c6c2",
     "bytes": 108125978,
     "files": 115,
@@ -123,12 +122,12 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   },
   "sutton": {
     "site": "sutton",
     "name": "FarmVerse-sutton.zip",
-    "url": "https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-sutton.zip",
     "sha256": "a8118311971afa03a4058ae291469d208fa34efc64a8aae814716a6424a941a2",
     "bytes": 98042059,
     "files": 115,
@@ -137,6 +136,7 @@
       "summer",
       "autumn",
       "winter"
-    ]
+    ],
+    "availability": "Coming soon"
   }
 }

@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="availability.css?v=4">
   <script defer src="assets/models/index.js?v=5"></script>
   <script defer src="model-viewer.js?v=1"></script>
-  <script defer src="library.js?v=4"></script>
+  <script defer src="library.js?v=12"></script>
+<style>.soon{font-weight:600;display:inline-block;border:1px solid currentColor;border-radius:2em;padding:.48em 1em;cursor:default;opacity:.82;pointer-events:none}</style>
 </head>
 <body>
   <header class="dark">
@@ -61,7 +62,7 @@
             <div><dt data-zh="来源">Source</dt><dd><a id="source" target="_blank" rel="noopener"></a></dd></div>
           </dl>
           <label for="farm" id="locations"></label>
-          <div class="toolbar"><select id="farm"></select><a id="package" class="zip-button" data-zh="下载 ZIP ↓">Download ZIP ↓</a></div>
+          <div class="toolbar"><select id="farm"></select><span class="zip-button soon" aria-disabled="true">Coming soon</span></div>
           <p class="note"><a id="herd-link" href="herd.html" data-zh="动物互动与草场变化 ↗">Herd encounters &amp; grass changes ↗</a></p>
           <p class="note"><a id="patrol-link" href="patrol.html" data-zh="查看牛羊动作和同步巡检 ↗">Explore livestock motion and patrols ↗</a></p>
         </div>
@@ -87,7 +88,7 @@
         <select id="format" aria-label="File type" data-label="文件类型"></select>
         <input type="search" id="query" aria-label="Search file paths" data-label="搜索文件路径" placeholder="Search paths, e.g. go2 or twin_winter">
         <button class="link" id="clear" data-zh="重置">Reset</button>
-        <div class="availability"><span data-zh="资产下载">Asset downloads</span><a id="get-archive" class="zip-button" href="patrol.html#start"></a></div>
+        <div class="availability"><span data-zh="资产下载">Asset downloads</span><span class="zip-button soon" aria-disabled="true">Coming soon</span></div>
       </div>
       <div id="file-count" role="status"></div>
       <div id="matches"></div>

@@ -114,14 +114,12 @@ function init(data){
     }
     byId('flat').textContent=run.area[0].toFixed(2)+' m²';
     byId('cut').textContent=run.area[1].toFixed(2)+' m²';
-    byId('zip').href=farm.url;
     if(typeof pastureAtlas!=='undefined'&&typeof prepareRange==='function'){
       if(byId("whole").dataset.key!==key){
         byId("whole").dataset.key=key;
         prepareRange(pastureAtlas,key,word,byId);
       }
     }else error();
-    byId('hash').textContent='FarmVerse-Live-Herd.zip\n'+((typeof pastureAtlas!=='undefined')?pastureAtlas.sha256:'—')+'\n\nFarmVerse-'+key+'.zip\n'+farm.sha256;
     resize();
   }
   for (const k of keys) byId('site').add(new Option(data.farms[k].name,k));

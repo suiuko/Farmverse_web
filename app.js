@@ -206,7 +206,6 @@ function farmViews() {
   for(const el of $$('.patrol-link')) {
     el.href='patrol.html?'+new URLSearchParams({lang,site:s.id,season})+(el.classList.contains('zip-button')?'#start':'');
   }
-  for(const el of $$('.farm-download')) el.href="https://github.com/suiuko/Farmverse_web/releases/download/farms-v4/FarmVerse-"+s.id+".zip";
   for(const el of $$('.library-link')) {
     const params = new URLSearchParams(el.dataset.extra);
     params.set('lang',lang);

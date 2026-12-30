@@ -4,7 +4,6 @@ Usage: python tools/build_library.py PATH_TO_ZIPS
 Requires Python 3.11+, numpy and usd-core. No farm source checkout is required.
 """
 import base64
-import csv
 import gzip
 import hashlib
 import json
@@ -163,11 +162,6 @@ def main(folder):
     catalog = dict(version=registry['version'], sites=sites, models=models, images=images,
                    files=files)
     (OUT / 'index.js').write_text('const FarmLibrary=' + js(catalog) + ';\n', encoding='utf-8')
-    with (OUT / 'files.csv').open('w', newline='', encoding='utf-8-sig') as stream:
-        writer = csv.writer(stream, lineterminator='\n')
-        writer.writerow(['archive', 'relative_path', 'bytes'])
-        for key, path, size in files:
-            writer.writerow([archives[key]['name'], path, size])
     print(len(sites), 'sites,', len(models), 'models,', len(images), 'images,', len(files), 'files')
 
 

@@ -24,7 +24,6 @@ const map=$('map'),ctx=map.getContext('2d');
 let site, farm, terrain, center, zoom=1, tick=0, running=false, rate=1, last, focus=-1, frame=-1, season='summer';
 const colors=['#f37d34','#e8d1ff','#6fd8fc','#ffffff'];
 const id=i=>i<3?'C'+(i+1):'S'+(i-2);
-const packSize=p=>Math.round(p.bytes/1e6)+' MB';
 function remember(){
   const params=new URLSearchParams({lang,site,season});
   if(tick)params.set('t',String(tick/4));
@@ -35,12 +34,9 @@ function remember(){
   $('locale').textContent=t('中文','EN');
 }
 for(const k of keys){
-  const entry=patrolSites[k],p=entry.package;
+  const entry=patrolSites[k];
   $('site').add(new Option(entry.name,k));
-  const row=document.createElement('div');
-  const a=document.createElement('a'), code=document.createElement('code');
-  a.href=p.url; a.textContent=entry.name+' · '+packSize(p)+' ↓';code.textContent=p.sha256;
-  row.append(a,code);$('all').append(row);
+
 }
 function seasonal(k){
   season=k;
@@ -59,9 +55,6 @@ function choose(k) {
   $('name').textContent=farm.name.split(' · ')[0];
   $('counter').textContent=String(keys.indexOf(k)+1).padStart(2,'0')+' / 10';
   $('dims').textContent=farm.size.join(' × ')+' m';
-  $('zip').href=$('second').href=farm.package.url;
-  $('size').textContent='ZIP · '+packSize(farm.package);
-  $('archive').textContent=farm.package.name+' · '+packSize(farm.package);
   for(const [el,link] of [['home','index'],['atlas','index'],['library','library']]) $(el).href=link+'.html?lang='+lang+'&site='+k+(el==='atlas'?'#atlas':'');
   $('encounters').href='herd.html?site='+k+'&lang='+lang;
   $('wyke').href='?site=north_wyke&lang='+lang;

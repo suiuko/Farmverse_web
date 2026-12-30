@@ -34,14 +34,13 @@ function prepareRange(catalog, key, word, byId) {
     }
   }
   function settings(){
-    const [id,,,,retention]=chosen();
+    const [,,,,retention]=chosen();
     const weather=byId('weather').value, season=byId('season').value, days=Number(byId('days').value);
     const rain=catalog.weather[weather], k=rain+catalog.seasons[season][1]+.28*(1-retention);
     const initial=.23+.26*retention+({rain:.31,clear:0,overcast:.09})[weather];
     const pct=Math.round(100*(rain/k+(initial-rain/k)*Math.exp(-days*k)));
     byId('water').style.width=pct+'%';
     byId('balance').textContent=word('Relative moisture','相对水分指数')+'　'+Math.round(initial*100)+'% → '+pct+'%';
-    byId('command').textContent='~/isaacsim/python.sh kit_pasture.py "/path/to/FarmVerse-'+key+'" \\\n  --sector '+id+' --season '+season+' --weather '+weather+' \\\n  --days '+days+' --state ./grass --quality interactive';
     draw();
   }
   input.onchange=()=>{if(zoom>1){panX=-chosen()[1]*scale;panY=chosen()[2]*scale;}settings()};
